@@ -1,482 +1,395 @@
-# 📊 Relatório Cifra Club - Brasil - 09/12/2026
+# 📊 Relatório Cifra Club - Brasil - 11/12/2026
 
 ## 🚨 🚨 EXPLOSÃO NO TOP: SUBIDAS ABSURDAS (+400 posições) 🚨 🚨
-> ### 💥 **Único** — *Fernandinho*
-> 🛑 **Subida histórica!** Saltou de 920º direto para **220º** (🔼 **+700** posições)
+> ### 💥 **Quão Grande É o Meu Deus** — *Soraya Moraes*
+> 🛑 **Subida histórica!** Saltou de 699º direto para **141º** (🔼 **+558** posições)
 
-> ### 💥 **Regaço Acolhedor** — *Irmã Kelly Patrícia*
-> 🛑 **Subida histórica!** Saltou de 868º direto para **373º** (🔼 **+495** posições)
+> ### 💥 **Oh! Chuva** — *Falamansa*
+> 🛑 **Subida histórica!** Saltou de 969º direto para **522º** (🔼 **+447** posições)
 
-> ### 💥 **Flor de Lis** — *Djavan*
-> 🛑 **Subida histórica!** Saltou de 998º direto para **534º** (🔼 **+464** posições)
+> ### 💥 **Foi Na Cruz** — *Jefferson & Suellen*
+> 🛑 **Subida histórica!** Saltou de 966º direto para **525º** (🔼 **+441** posições)
 
-> ### 💥 **Imaculada, Maria de Deus** — *Músicas Católicas*
-> 🛑 **Subida histórica!** Saltou de 602º direto para **140º** (🔼 **+462** posições)
+> ### 💥 **Adorador Por Excelência** — *Nani Azevedo*
+> 🛑 **Subida histórica!** Saltou de 986º direto para **547º** (🔼 **+439** posições)
 
-> ### 💥 **Toca Em Mim de Novo** — *Isadora Pompeo*
-> 🛑 **Subida histórica!** Saltou de 995º direto para **539º** (🔼 **+456** posições)
+> ### 💥 **Pra Falar Ao Teu Coração** — *Hinos Avulsos CCB*
+> 🛑 **Subida histórica!** Saltou de 990º direto para **551º** (🔼 **+439** posições)
 
-> ### 💥 **Amor Pra Recomeçar** — *Frejat*
-> 🛑 **Subida histórica!** Saltou de 970º direto para **516º** (🔼 **+454** posições)
+> ### 💥 **Chuva de Graça** — *Eliana Ribeiro*
+> 🛑 **Subida histórica!** Saltou de 982º direto para **544º** (🔼 **+438** posições)
 
-> ### 💥 **Still Loving You** — *Scorpions*
-> 🛑 **Subida histórica!** Saltou de 956º direto para **509º** (🔼 **+447** posições)
+> ### 💥 **Peão Todo Tatuado (Part. Jeninho)** — *Mariana Fagundes*
+> 🛑 **Subida histórica!** Saltou de 958º direto para **521º** (🔼 **+437** posições)
 
-> ### 💥 **Saudade Bandida** — *Zezé Di Camargo & Luciano*
-> 🛑 **Subida histórica!** Saltou de 972º direto para **527º** (🔼 **+445** posições)
+> ### 💥 **Meu Ex-Amor** — *Amado Batista*
+> 🛑 **Subida histórica!** Saltou de 954º direto para **518º** (🔼 **+436** posições)
 
-> ### 💥 **Livin' On A Prayer** — *Bon Jovi*
-> 🛑 **Subida histórica!** Saltou de 974º direto para **532º** (🔼 **+442** posições)
+> ### 💥 **Moisés** — *Fernandinho*
+> 🛑 **Subida histórica!** Saltou de 934º direto para **503º** (🔼 **+431** posições)
 
-> ### 💥 **Vem, Esta É a Hora** — *Vineyard*
-> 🛑 **Subida histórica!** Saltou de 971º direto para **531º** (🔼 **+440** posições)
+> ### 💥 **Noite Feliz** — *Músicas Católicas*
+> 🛑 **Subida histórica!** Saltou de 872º direto para **442º** (🔼 **+430** posições)
 
-> ### 💥 **Onde Anda Você** — *Vinicius de Moraes*
-> 🛑 **Subida histórica!** Saltou de 969º direto para **530º** (🔼 **+439** posições)
+> ### 💥 **Flash** — *Lucas e Higor*
+> 🛑 **Subida histórica!** Saltou de 981º direto para **552º** (🔼 **+429** posições)
 
-> ### 💥 **Bem Mais Que Tudo (Above All)** — *Aline Barros*
-> 🛑 **Subida histórica!** Saltou de 950º direto para **512º** (🔼 **+438** posições)
+> ### 💥 **Por Você** — *Barão Vermelho*
+> 🛑 **Subida histórica!** Saltou de 933º direto para **506º** (🔼 **+427** posições)
 
-> ### 💥 **Depois do Prazer** — *Só Pra Contrariar (SPC)*
-> 🛑 **Subida histórica!** Saltou de 961º direto para **524º** (🔼 **+437** posições)
+> ### 💥 **Diz Pro Meu Olhar** — *Zezé Di Camargo & Luciano*
+> 🛑 **Subida histórica!** Saltou de 950º direto para **523º** (🔼 **+427** posições)
 
-> ### 💥 **Trabalhai e Orai - 115** — *Harpa Cristã*
-> 🛑 **Subida histórica!** Saltou de 897º direto para **461º** (🔼 **+436** posições)
+> ### 💥 **Aos Pés da Cruz** — *Kleber Lucas*
+> 🛑 **Subida histórica!** Saltou de 960º direto para **534º** (🔼 **+426** posições)
 
-> ### 💥 **Liguei pra te dizer que eu te amo** — *Chico Rey e Paraná*
-> 🛑 **Subida histórica!** Saltou de 953º direto para **518º** (🔼 **+435** posições)
+> ### 💥 **O Papa É Pop** — *Engenheiros do Hawaii*
+> 🛑 **Subida histórica!** Saltou de 902º direto para **477º** (🔼 **+425** posições)
 
-> ### 💥 **Inventor Dos Amores** — *Gusttavo Lima*
-> 🛑 **Subida histórica!** Saltou de 916º direto para **487º** (🔼 **+429** posições)
+> ### 💥 **I'm Yours** — *Jason Mraz*
+> 🛑 **Subida histórica!** Saltou de 935º direto para **511º** (🔼 **+424** posições)
 
-> ### 💥 **Teatro Dos Vampiros** — *Legião Urbana*
-> 🛑 **Subida histórica!** Saltou de 931º direto para **503º** (🔼 **+428** posições)
+> ### 💥 **Eu Sei** — *Papas da Língua*
+> 🛑 **Subida histórica!** Saltou de 923º direto para **502º** (🔼 **+421** posições)
 
-> ### 💥 **Digno De Tudo + Te Exaltamos** — *Nívea Soares*
-> 🛑 **Subida histórica!** Saltou de 881º direto para **455º** (🔼 **+426** posições)
+> ### 💥 **O Velho e a Flor** — *Toquinho*
+> 🛑 **Subida histórica!** Saltou de 899º direto para **479º** (🔼 **+420** posições)
 
-> ### 💥 **Romaria** — *Renato Teixeira*
-> 🛑 **Subida histórica!** Saltou de 875º direto para **450º** (🔼 **+425** posições)
+> ### 💥 **Igual Não Há** — *Lauriete*
+> 🛑 **Subida histórica!** Saltou de 906º direto para **489º** (🔼 **+417** posições)
 
-> ### 💥 **Agnus Dei** — *Gabriela Rocha*
-> 🛑 **Subida histórica!** Saltou de 896º direto para **472º** (🔼 **+424** posições)
+> ### 💥 **Santidade** — *Aline Barros*
+> 🛑 **Subida histórica!** Saltou de 932º direto para **515º** (🔼 **+417** posições)
 
-> ### 💥 **Eu Juro** — *Armandinho*
-> 🛑 **Subida histórica!** Saltou de 924º direto para **500º** (🔼 **+424** posições)
+> ### 💥 **Que País É Este** — *Legião Urbana*
+> 🛑 **Subida histórica!** Saltou de 907º direto para **493º** (🔼 **+414** posições)
 
-> ### 💥 **Amigo Espírito Santo** — *Cassiane*
-> 🛑 **Subida histórica!** Saltou de 887º direto para **466º** (🔼 **+421** posições)
+> ### 💥 **Deus Tremendo** — *Shirley Carvalhaes*
+> 🛑 **Subida histórica!** Saltou de 868º direto para **456º** (🔼 **+412** posições)
 
-> ### 💥 **Meu amigo Pedro** — *Raul Seixas*
-> 🛑 **Subida histórica!** Saltou de 858º direto para **439º** (🔼 **+419** posições)
+> ### 💥 **Dois** — *Paulo Ricardo*
+> 🛑 **Subida histórica!** Saltou de 885º direto para **473º** (🔼 **+412** posições)
 
-> ### 💥 **Tudo Que Vai** — *Capital Inicial*
-> 🛑 **Subida histórica!** Saltou de 879º direto para **460º** (🔼 **+419** posições)
+> ### 💥 **Toda Forma de Amor** — *Lulu Santos*
+> 🛑 **Subida histórica!** Saltou de 821º direto para **410º** (🔼 **+411** posições)
 
-> ### 💥 **Nos Bares da Cidade** — *Rick & Renner*
-> 🛑 **Subida histórica!** Saltou de 871º direto para **453º** (🔼 **+418** posições)
+> ### 💥 **Quando Bate Aquela Saudade** — *Rubel*
+> 🛑 **Subida histórica!** Saltou de 846º direto para **436º** (🔼 **+410** posições)
 
-> ### 💥 **Me Namora** — *Edu Ribeiro*
-> 🛑 **Subida histórica!** Saltou de 841º direto para **427º** (🔼 **+414** posições)
-
-> ### 💥 **Nessas Horas** — *Matheus & Kauan*
-> 🛑 **Subida histórica!** Saltou de 885º direto para **471º** (🔼 **+414** posições)
-
-> ### 💥 **Jesus, Meu Primeiro Amor (Part. Arianne)** — *Fernanda Brum*
-> 🛑 **Subida histórica!** Saltou de 907º direto para **496º** (🔼 **+411** posições)
-
-> ### 💥 **Baqueado (part. Ícaro e Gilmar)** — *Panda (Sertanejo)*
-> 🛑 **Subida histórica!** Saltou de 828º direto para **419º** (🔼 **+409** posições)
-
-> ### 💥 **Farol Das Estrelas** — *Belo*
-> 🛑 **Subida histórica!** Saltou de 917º direto para **508º** (🔼 **+409** posições)
-
-> ### 💥 **Ela Vai Voltar (Todos Os Defeitos de Uma Mulher Perfeita)** — *Charlie Brown Jr.*
-> 🛑 **Subida histórica!** Saltou de 860º direto para **452º** (🔼 **+408** posições)
-
-> ### 💥 **Só Dá Você Na Minha Vida** — *João Paulo e Daniel*
-> 🛑 **Subida histórica!** Saltou de 849º direto para **442º** (🔼 **+407** posições)
-
-> ### 💥 **A Lenda** — *Sandy & Junior*
-> 🛑 **Subida histórica!** Saltou de 838º direto para **434º** (🔼 **+404** posições)
+> ### 💥 **No Céu não Entra Pecado - 422** — *Harpa Cristã*
+> 🛑 **Subida histórica!** Saltou de 870º direto para **463º** (🔼 **+407** posições)
 
 ## 🔥 Grandes Saltos (+200 a 400 posições)
-- **O Mundo É Um Moinho** (Cartola): Subiu de 815º para **421º** (🔥 +394 posições)
-- **Amei Te Ver** (TIAGO IORC): Subiu de 803º para **412º** (🔥 +391 posições)
-- **Amor I Love You** (Marisa Monte): Subiu de 800º para **411º** (🔥 +389 posições)
-- **Time** (Pink Floyd): Subiu de 767º para **380º** (🔥 +387 posições)
-- **Poderoso Deus** (Antônio Cirilo): Subiu de 782º para **395º** (🔥 +387 posições)
-- **Borbulhas de Amor** (Fagner): Subiu de 771º para **386º** (🔥 +385 posições)
-- **Pra Ser Sincero** (Engenheiros do Hawaii): Subiu de 723º para **349º** (🔥 +374 posições)
-- **Por Um Gole a Mais** (Bruno & Marrone): Subiu de 688º para **324º** (🔥 +364 posições)
-- **Cedo Ou Tarde** (NX Zero): Subiu de 734º para **372º** (🔥 +362 posições)
-- **Jesus, o Plano Perfeito** (Renascer Praise): Subiu de 718º para **360º** (🔥 +358 posições)
-- **Cada Volta É Um Recomeço** (Zezé Di Camargo & Luciano): Subiu de 720º para **362º** (🔥 +358 posições)
-- **Idas e Voltas** (Matogrosso & Mathias): Subiu de 722º para **365º** (🔥 +357 posições)
-- **Carla** (LS Jack): Subiu de 694º para **342º** (🔥 +352 posições)
-- **Boa Obra** (Valesca Mayssa): Subiu de 719º para **367º** (🔥 +352 posições)
-- **Pai Nosso** (Padre Marcelo Rossi): Subiu de 699º para **348º** (🔥 +351 posições)
-- **Jardim** (Fraternidade São João Paulo II): Subiu de 706º para **356º** (🔥 +350 posições)
-- **O Descobridor Dos Sete Mares** (Tim Maia): Subiu de 698º para **354º** (🔥 +344 posições)
-- **Notificação Preferida** (Zé Neto & Cristiano): Subiu de 689º para **346º** (🔥 +343 posições)
-- **Terra de Gigantes** (Engenheiros do Hawaii): Subiu de 681º para **339º** (🔥 +342 posições)
-- **Eu Juro** (Leandro & Leonardo): Subiu de 650º para **316º** (🔥 +334 posições)
-- **É Por Você Que Canto** (Leandro & Leonardo): Subiu de 663º para **331º** (🔥 +332 posições)
-- **Cordeiro de Deus** (Comunidade Católica Shalom): Subiu de 625º para **295º** (🔥 +330 posições)
-- **Briga Feia** (Henrique & Juliano): Subiu de 640º para **311º** (🔥 +329 posições)
-- **Eu Vou Orar (Ao Vivo)** (Nair Nany): Subiu de 669º para **341º** (🔥 +328 posições)
-- **A Face Adorada de Jesus - 304** (Harpa Cristã): Subiu de 674º para **347º** (🔥 +327 posições)
-- **Vou Ter Que Superar (part. Marília Mendonça)** (Matheus & Kauan): Subiu de 636º para **314º** (🔥 +322 posições)
-- **Whisky A Go Go** (Roupa Nova): Subiu de 634º para **313º** (🔥 +321 posições)
-- **Sem Radar** (LS Jack): Subiu de 605º para **285º** (🔥 +320 posições)
-- **Don't Look Back In Anger** (Oasis): Subiu de 654º para **334º** (🔥 +320 posições)
-- **More Than Words** (Extreme): Subiu de 627º para **310º** (🔥 +317 posições)
-- **Aquela Pessoa** (Henrique & Juliano): Subiu de 647º para **332º** (🔥 +315 posições)
-- **Como o Sol Nasce da Aurora** (Músicas Católicas): Subiu de 652º para **338º** (🔥 +314 posições)
-- **Equalize** (Pitty): Subiu de 608º para **296º** (🔥 +312 posições)
-- **Azul** (Djavan): Subiu de 611º para **303º** (🔥 +308 posições)
-- **Sobe a Jerusalém** (Músicas Católicas): Subiu de 433º para **128º** (🔥 +305 posições)
-- **Natal Todo Dia** (Roupa Nova): Subiu de 618º para **317º** (🔥 +301 posições)
-- **Maus Bocados** (Cristiano Araújo): Subiu de 622º para **321º** (🔥 +301 posições)
-- **Kyrie Eleison (JMJ 2013 - LITURGICO)** (JMJ RIO 2013): Subiu de 566º para **267º** (🔥 +299 posições)
-- **Esperando Na Janela** (Cogumelo Plutão): Subiu de 594º para **299º** (🔥 +295 posições)
-- **Quem Sabe Isso Quer Dizer Amor** (Milton Nascimento): Subiu de 597º para **302º** (🔥 +295 posições)
-- **Ressuscita-me** (Aline Barros): Subiu de 584º para **290º** (🔥 +294 posições)
-- **Que Sorte a Nossa** (Matheus & Kauan): Subiu de 575º para **283º** (🔥 +292 posições)
-- **Aviva-nos / A Terra Clama (Pot-pourri)** (Davi Fernandes): Subiu de 578º para **288º** (🔥 +290 posições)
-- **Minha Estrela Perdida** (João Paulo e Daniel): Subiu de 596º para **308º** (🔥 +288 posições)
-- **A Mensagem da Cruz - 291** (Harpa Cristã): Subiu de 549º para **265º** (🔥 +284 posições)
-- **Não Quero Dinheiro** (Tim Maia): Subiu de 573º para **289º** (🔥 +284 posições)
-- **A Loba** (Alcione): Subiu de 507º para **226º** (🔥 +281 posições)
-- **A Primeira Que Comungou** (Toca de Assis): Subiu de 850º para **571º** (🔥 +279 posições)
-- **Eu Navegarei** (Músicas Católicas): Subiu de 553º para **276º** (🔥 +277 posições)
-- **Caminho No Deserto** (Soraya Moraes): Subiu de 535º para **260º** (🔥 +275 posições)
-- **Jesus, Filho de Deus** (Fernandinho): Subiu de 554º para **280º** (🔥 +274 posições)
-- **Tu És o Centro** (Frei Gilson): Subiu de 543º para **270º** (🔥 +273 posições)
-- **É Preciso Saber Viver** (Titãs): Subiu de 538º para **266º** (🔥 +272 posições)
-- **Creio Que Tu És a Cura** (Gabriela Rocha): Subiu de 544º para **272º** (🔥 +272 posições)
-- **Da Cepa Brotou a Rama** (Músicas Católicas): Subiu de 558º para **286º** (🔥 +272 posições)
-- **Espumas Ao Vento** (Fagner): Subiu de 504º para **233º** (🔥 +271 posições)
-- **Sina** (Djavan): Subiu de 518º para **248º** (🔥 +270 posições)
-- **Do I Wanna Know** (Arctic Monkeys): Subiu de 522º para **254º** (🔥 +268 posições)
-- **Grandes Coisas** (Fernandinho): Subiu de 511º para **245º** (🔥 +266 posições)
-- **Dias Melhores** (Jota Quest): Subiu de 508º para **244º** (🔥 +264 posições)
-- **Tudo Que Você Quiser** (Luan Santana): Subiu de 525º para **261º** (🔥 +264 posições)
-- **Nothing Else Matters** (Metallica): Subiu de 494º para **231º** (🔥 +263 posições)
-- **Andei Só** (Natiruts): Subiu de 502º para **240º** (🔥 +262 posições)
-- **Pelo Sangue - 192** (Harpa Cristã): Subiu de 454º para **193º** (🔥 +261 posições)
-- **Que Santidade de Vida** (Monsenhor Jonas Abib): Subiu de 551º para **291º** (🔥 +260 posições)
-- **Maranata** (Alessandro Vilas Boas): Subiu de 476º para **224º** (🔥 +252 posições)
-- **Noites Traiçoeiras** (Padre Marcelo Rossi): Subiu de 480º para **229º** (🔥 +251 posições)
-- **Me Encontra** (Charlie Brown Jr.): Subiu de 461º para **211º** (🔥 +250 posições)
-- **Todas As Coisas** (Fernandinho): Subiu de 451º para **207º** (🔥 +244 posições)
-- **Jesus o Bom Amigo - 198** (Harpa Cristã): Subiu de 415º para **176º** (🔥 +239 posições)
-- **Estações (Part. Matheus Gonçalves e Mateus Brito)** (Dunamis Music): Subiu de 440º para **204º** (🔥 +236 posições)
-- **Trem das Onze** (Adoniran Barbosa): Subiu de 416º para **182º** (🔥 +234 posições)
-- **Por Onde Andei** (Nando Reis): Subiu de 411º para **178º** (🔥 +233 posições)
-- **Deus e Eu No Sertão** (Victor & Leo): Subiu de 398º para **171º** (🔥 +227 posições)
-- **Have You Ever Seen The Rain** (Creedence Clearwater Revival): Subiu de 399º para **177º** (🔥 +222 posições)
-- **Casa** (Colo de Deus): Subiu de 379º para **167º** (🔥 +212 posições)
-- **Conversão - 15** (Harpa Cristã): Subiu de 358º para **154º** (🔥 +204 posições)
-- **Hey Jude** (The Beatles): Subiu de 376º para **172º** (🔥 +204 posições)
-- **Na Hora de Amar** (Gusttavo Lima): Subiu de 360º para **157º** (🔥 +203 posições)
-- **Boys Don't Cry** (The Cure): Subiu de 393º para **190º** (🔥 +203 posições)
+- **Você Mudou** (Cristiano Araújo): Subiu de 808º para **408º** (🔥 +400 posições)
+- **Abraça-me** (David Quinlan): Subiu de 844º para **444º** (🔥 +400 posições)
+- **Sacramento da Comunhão** (Músicas Católicas): Subiu de 845º para **446º** (🔥 +399 posições)
+- **24 Horas De Amor / Só Dá Você Na Minha Vida / Pense Em Mim / Talismã (pot-pourri)** (Ícaro e Gilmar): Subiu de 824º para **426º** (🔥 +398 posições)
+- **Deus Proverá** (Gabriela Gomes): Subiu de 838º para **441º** (🔥 +397 posições)
+- **Tu És Tudo** (Alessandro Vilas Boas): Subiu de 830º para **437º** (🔥 +393 posições)
+- **Ouve-se Na Terra o Grito** (Músicas Católicas): Subiu de 834º para **443º** (🔥 +391 posições)
+- **A Dama de Vermelho** (Bruno & Marrone): Subiu de 809º para **419º** (🔥 +390 posições)
+- **Telegrama** (Zeca Baleiro): Subiu de 794º para **406º** (🔥 +388 posições)
+- **Love of My Life** (Queen): Subiu de 799º para **412º** (🔥 +387 posições)
+- **Cristo** (Get Worship): Subiu de 805º para **418º** (🔥 +387 posições)
+- **Nosso General É Cristo** (Comunidade Evangélica Internacional da Zona Sul (CEIZS)): Subiu de 790º para **404º** (🔥 +386 posições)
+- **Volta Pra Mim** (Roupa Nova): Subiu de 780º para **395º** (🔥 +385 posições)
+- **Essência da Adoração** (David Quinlan): Subiu de 781º para **398º** (🔥 +383 posições)
+- **Um Degrau Na Escada** (Chico Rey e Paraná): Subiu de 779º para **402º** (🔥 +377 posições)
+- **Que Se Chama Amor** (Só Pra Contrariar (SPC)): Subiu de 774º para **399º** (🔥 +375 posições)
+- **Preciso Me Encontrar** (Cartola): Subiu de 759º para **385º** (🔥 +374 posições)
+- **Someone Like You** (Adele): Subiu de 763º para **391º** (🔥 +372 posições)
+- **A Thousand Years** (Christina Perri): Subiu de 770º para **401º** (🔥 +369 posições)
+- **Eis Que Estou à Porta** (Fernandinho): Subiu de 757º para **393º** (🔥 +364 posições)
+- **Maria de Nazaré** (Padre Zezinho): Subiu de 712º para **353º** (🔥 +359 posições)
+- **Yellow** (Coldplay): Subiu de 738º para **380º** (🔥 +358 posições)
+- **Teus Planos** (Juninho Cassimiro): Subiu de 735º para **381º** (🔥 +354 posições)
+- **Como És Lindo** (Vida Reluz): Subiu de 726º para **373º** (🔥 +353 posições)
+- **Linger** (The Cranberries): Subiu de 729º para **378º** (🔥 +351 posições)
+- **Em Fervente Oração - 577** (Harpa Cristã): Subiu de 689º para **342º** (🔥 +347 posições)
+- **Somewhere Only We Know** (Keane): Subiu de 671º para **328º** (🔥 +343 posições)
+- **Smells Like Teen Spirit** (Nirvana): Subiu de 696º para **355º** (🔥 +341 posições)
+- **Eu Só Quero Tua Presença** (Theo Rubia): Subiu de 685º para **345º** (🔥 +340 posições)
+- **Por Enquanto** (Cássia Eller): Subiu de 706º para **367º** (🔥 +339 posições)
+- **Talismã** (Leandro & Leonardo): Subiu de 690º para **357º** (🔥 +333 posições)
+- **Stand By Me** (Ben E. King): Subiu de 676º para **344º** (🔥 +332 posições)
+- **Como Nossos Pais** (Elis Regina): Subiu de 673º para **343º** (🔥 +330 posições)
+- **Poema** (Ney Matogrosso): Subiu de 667º para **340º** (🔥 +327 posições)
+- **Uma Vez** (Florianópolis House Of Prayer (fhop music)): Subiu de 672º para **348º** (🔥 +324 posições)
+- **Todavia Me Alegrarei** (Samuel Messias): Subiu de 684º para **360º** (🔥 +324 posições)
+- **Sutilmente** (Skank): Subiu de 680º para **358º** (🔥 +322 posições)
+- **Alto Preço** (Asaph Borba): Subiu de 631º para **310º** (🔥 +321 posições)
+- **Zóio de Lula** (Charlie Brown Jr.): Subiu de 629º para **309º** (🔥 +320 posições)
+- **Folha Seca** (Amado Batista): Subiu de 632º para **313º** (🔥 +319 posições)
+- **Take On Me** (a-ha): Subiu de 645º para **326º** (🔥 +319 posições)
+- **Mania de Você** (Rita Lee): Subiu de 625º para **312º** (🔥 +313 posições)
+- **Mesmo Sem Entender** (Thalles Roberto): Subiu de 660º para **347º** (🔥 +313 posições)
+- **Infinita Highway** (Engenheiros do Hawaii): Subiu de 607º para **298º** (🔥 +309 posições)
+- **Apenas Mais Uma de Amor** (Lulu Santos): Subiu de 596º para **288º** (🔥 +308 posições)
+- **Consagrado ao Senhor - 432** (Harpa Cristã): Subiu de 535º para **232º** (🔥 +303 posições)
+- **Cadeira Cativa** (Zé Neto & Cristiano): Subiu de 611º para **308º** (🔥 +303 posições)
+- **Yeshua** (Colo de Deus): Subiu de 619º para **316º** (🔥 +303 posições)
+- **Shallow (feat. Bradley Cooper)** (Lady Gaga): Subiu de 620º para **317º** (🔥 +303 posições)
+- **Ainda É Cedo** (Legião Urbana): Subiu de 589º para **287º** (🔥 +302 posições)
+- **Fiel a Mim** (Eyshila): Subiu de 583º para **286º** (🔥 +297 posições)
+- **Deus Me Ama** (Thalles Roberto): Subiu de 555º para **262º** (🔥 +293 posições)
+- **Deixa Deus Sonhar Em Ti** (Frei Gilson): Subiu de 578º para **285º** (🔥 +293 posições)
+- **Minha Essência** (Thiago Brado): Subiu de 515º para **230º** (🔥 +285 posições)
+- **Nada Por Mim** (Kid Abelha): Subiu de 520º para **235º** (🔥 +285 posições)
+- **Vestido de Seda** (Teodoro e Sampaio): Subiu de 560º para **275º** (🔥 +285 posições)
+- **Vencendo Vem Jesus - 525** (Harpa Cristã): Subiu de 544º para **261º** (🔥 +283 posições)
+- **Flaca** (Andrés Calamaro): Subiu de 546º para **263º** (🔥 +283 posições)
+- **Lugar Ao Sol** (Charlie Brown Jr.): Subiu de 502º para **220º** (🔥 +282 posições)
+- **Não Pare** (Midian Lima): Subiu de 542º para **260º** (🔥 +282 posições)
+- **Losing My Religion** (R.E.M.): Subiu de 549º para **269º** (🔥 +280 posições)
+- **Isaías 53** (Projeto Sola): Subiu de 513º para **234º** (🔥 +279 posições)
+- **Preciso Ser Amado** (Zezé Di Camargo & Luciano): Subiu de 490º para **213º** (🔥 +277 posições)
+- **Trevo (Tu) (part. Tiago Iorc)** (ANAVITÓRIA): Subiu de 494º para **219º** (🔥 +275 posições)
+- **Medo da Chuva** (Raul Seixas): Subiu de 541º para **266º** (🔥 +275 posições)
+- **Lanterna Dos Afogados** (Os Paralamas do Sucesso): Subiu de 522º para **248º** (🔥 +274 posições)
+- **Imperfeito** (Rayssa Andreoli): Subiu de 501º para **228º** (🔥 +273 posições)
+- **Me Derramar** (Vineyard): Subiu de 498º para **227º** (🔥 +271 posições)
+- **Meu Abrigo** (Melim): Subiu de 486º para **216º** (🔥 +270 posições)
+- **A Alegria Está No Coração** (Corinhos Evangélicos): Subiu de 475º para **207º** (🔥 +268 posições)
+- **Ainda Gosto Dela** (Skank): Subiu de 499º para **231º** (🔥 +268 posições)
+- **Raridade** (Anderson Freire): Subiu de 493º para **226º** (🔥 +267 posições)
+- **O Sol** (Jota Quest): Subiu de 465º para **208º** (🔥 +257 posições)
+- **Um Sonhador** (Leandro & Leonardo): Subiu de 468º para **212º** (🔥 +256 posições)
+- **Águas Purificadoras** (Diante do Trono): Subiu de 464º para **209º** (🔥 +255 posições)
+- **Rendido Estou** (Fernandinho): Subiu de 438º para **185º** (🔥 +253 posições)
+- **Reacende a Chama** (Sued Silva): Subiu de 457º para **204º** (🔥 +253 posições)
+- **Será** (Legião Urbana): Subiu de 446º para **194º** (🔥 +252 posições)
+- **O Nosso General É Cristo** (Adhemar de Campos): Subiu de 432º para **191º** (🔥 +241 posições)
+- **Ruja o Leão / Que Se Abram Os Céus (part . Nívea Soares)** (Isaías Saad): Subiu de 410º para **174º** (🔥 +236 posições)
+- **Uma Vela Se Acende** (Músicas Católicas): Subiu de 425º para **190º** (🔥 +235 posições)
+- **Can't Help Falling In Love** (Elvis Presley): Subiu de 397º para **163º** (🔥 +234 posições)
+- **Lembranças de Amor** (Victor & Leo): Subiu de 403º para **169º** (🔥 +234 posições)
+- **À Sua Maneira** (Capital Inicial): Subiu de 398º para **166º** (🔥 +232 posições)
+- **Filho do Deus Vivo** (Nívea Soares): Subiu de 393º para **165º** (🔥 +228 posições)
+- **Quebrantado** (Vineyard): Subiu de 396º para **171º** (🔥 +225 posições)
+- **A Ele A Glória** (Gabriela Rocha): Subiu de 381º para **158º** (🔥 +223 posições)
+- **Parabéns Pra Você** (Cantigas Populares): Subiu de 382º para **159º** (🔥 +223 posições)
+- **Let It Be** (The Beatles): Subiu de 357º para **140º** (🔥 +217 posições)
+- **Hino da Vitória** (Cassiane): Subiu de 363º para **146º** (🔥 +217 posições)
+- **O Segundo Sol** (Cássia Eller): Subiu de 366º para **149º** (🔥 +217 posições)
+- **Dois Rios** (Skank): Subiu de 345º para **130º** (🔥 +215 posições)
+- **Meia Noite** (Florianópolis House Of Prayer (fhop music)): Subiu de 343º para **138º** (🔥 +205 posições)
+- **Tentei Te Esquecer** (Matogrosso & Mathias): Subiu de 337º para **133º** (🔥 +204 posições)
 
 ## 📈 Subidas Significativas (100 a 200 posições)
-- **Ligação Urbana** (Bruno & Marrone): Subiu de 331º para **133º** (📈 +198 posições)
-- **Me Atraiu** (Gabriela Rocha): Subiu de 357º para **159º** (📈 +198 posições)
-- **Cowboy Fora da Lei** (Raul Seixas): Subiu de 343º para **148º** (📈 +195 posições)
-- **Liberta-me de Mim** (Luma Elpidio): Subiu de 318º para **125º** (📈 +193 posições)
-- **Quero Ser Feliz Também** (Natiruts): Subiu de 339º para **147º** (📈 +192 posições)
-- **Glória a Deus Nas Alturas** (Eliana Ribeiro): Subiu de 925º para **734º** (📈 +191 posições)
-- **the cure** (Olivia Rodrigo): Subiu de 317º para **130º** (📈 +187 posições)
-- **Iris** (Goo Goo Dolls): Subiu de 323º para **136º** (📈 +187 posições)
-- **Medo Bobo** (Maiara & Maraisa): Subiu de 303º para **120º** (📈 +183 posições)
-- **Tua Alegria** (Drops INA): Subiu de 296º para **119º** (📈 +177 posições)
-- **Louca de Saudade** (Jorge & Mateus): Subiu de 297º para **121º** (📈 +176 posições)
-- **Uma Carta Viva** (Get Worship): Subiu de 292º para **117º** (📈 +175 posições)
-- **Ela é Demais** (Rick & Renner): Subiu de 289º para **115º** (📈 +174 posições)
-- **Chuva de Arroz** (Luan Santana): Subiu de 274º para **106º** (📈 +168 posições)
-- **Vitorioso És** (Gabriel Guedes): Subiu de 277º para **109º** (📈 +168 posições)
-- **Emaús** (MORADA): Subiu de 278º para **111º** (📈 +167 posições)
-- **Só Tu És Santo / Uma Coisa / Deixa Queimar / Quando Ele Vem (Pot-Pourri)** (MORADA): Subiu de 272º para **107º** (📈 +165 posições)
-- **Aleluia (Hallelujah)** (Gabriela Rocha): Subiu de 259º para **103º** (📈 +156 posições)
-- **Noite Feliz** (Natal): Subiu de 236º para **87º** (📈 +149 posições)
-- **Primeira Essência** (Aline Barros): Subiu de 237º para **89º** (📈 +148 posições)
-- **Pais e Filhos** (Legião Urbana): Subiu de 235º para **88º** (📈 +147 posições)
-- **Aquieta Minh'alma** (Ministério Zoe): Subiu de 239º para **92º** (📈 +147 posições)
-- **Deserto** (Maria Marçal): Subiu de 238º para **93º** (📈 +145 posições)
-- **Decida** (Milionário & José Rico): Subiu de 217º para **75º** (📈 +142 posições)
-- **As Colinas Vão Ser Abaixadas** (Músicas Católicas): Subiu de 240º para **98º** (📈 +142 posições)
-- **Lugar Secreto** (Gabriela Rocha): Subiu de 213º para **76º** (📈 +137 posições)
-- **Com Muito Louvor** (Cassiane): Subiu de 203º para **69º** (📈 +134 posições)
-- **Sonda-me, Usa-me** (Aline Barros): Subiu de 200º para **67º** (📈 +133 posições)
-- **Jesus Em Tua Presença** (MORADA): Subiu de 187º para **63º** (📈 +124 posições)
-- **Povo de Deus Foi Assim** (Músicas Católicas): Subiu de 586º para **462º** (📈 +124 posições)
-- **Você Vai Ver** (Zezé Di Camargo & Luciano): Subiu de 186º para **64º** (📈 +122 posições)
-- **Malandragem** (Cássia Eller): Subiu de 178º para **58º** (📈 +120 posições)
-- **Sweet Child O' Mine** (Guns N' Roses): Subiu de 179º para **59º** (📈 +120 posições)
-- **Em Espírito, Em verdade - 647** (Harpa Cristã): Subiu de 166º para **53º** (📈 +113 posições)
-- **Te Agradeço** (Diante do Trono): Subiu de 163º para **51º** (📈 +112 posições)
-- **A Escolhida** (Músicas Católicas): Subiu de 899º para **789º** (📈 +110 posições)
+- **Grandioso És Tu - 526** (Harpa Cristã): Subiu de 325º para **129º** (📈 +196 posições)
+- **Por Um Minuto** (Bruno & Marrone): Subiu de 305º para **118º** (📈 +187 posições)
+- **Ouço Uma Voz Lá No Deserto** (Músicas Católicas): Subiu de 312º para **125º** (📈 +187 posições)
+- **Aclame Ao Senhor** (Diante do Trono): Subiu de 298º para **119º** (📈 +179 posições)
+- **Vem Me Buscar** (Jefferson & Suellen): Subiu de 281º para **110º** (📈 +171 posições)
+- **João e Maria** (Chico Buarque): Subiu de 282º para **111º** (📈 +171 posições)
+- **Até Você Voltar** (Henrique & Juliano): Subiu de 275º para **105º** (📈 +170 posições)
+- **Anjos** (O Rappa): Subiu de 271º para **107º** (📈 +164 posições)
+- **Digno É o Senhor (Worthy Is The Lamb)** (Aline Barros): Subiu de 258º para **98º** (📈 +160 posições)
+- **Pra Mudar Minha Vida** (Zezé Di Camargo & Luciano): Subiu de 268º para **108º** (📈 +160 posições)
+- **Só Hoje** (Jota Quest): Subiu de 256º para **101º** (📈 +155 posições)
+- **A Boa Parte** (Florianópolis House Of Prayer (fhop music)): Subiu de 227º para **80º** (📈 +147 posições)
+- **Vem Cear - 301** (Harpa Cristã): Subiu de 210º para **65º** (📈 +145 posições)
+- **Ao Único** (Corinhos Evangélicos): Subiu de 221º para **76º** (📈 +145 posições)
+- **Poderoso Deus** (David Quinlan): Subiu de 222º para **77º** (📈 +145 posições)
+- **Aquarela** (Toquinho): Subiu de 225º para **83º** (📈 +142 posições)
+- **Preciso de Ti** (Diante do Trono): Subiu de 219º para **79º** (📈 +140 posições)
+- **Vim Para Adorar-Te** (Adoração & Adoradores): Subiu de 217º para **78º** (📈 +139 posições)
+- **Jeová Jireh** (Aline Barros): Subiu de 209º para **72º** (📈 +137 posições)
+- **Isaías 9** (Rodolfo Abrantes): Subiu de 196º para **60º** (📈 +136 posições)
+- **Clamo Jesus** (Paulo César Baruk): Subiu de 198º para **64º** (📈 +134 posições)
+- **Naquela Mesa** (Nelson Gonçalves): Subiu de 187º para **57º** (📈 +130 posições)
+- **Hotel California** (Eagles): Subiu de 191º para **61º** (📈 +130 posições)
+- **Pra Sempre** (Fernandinho): Subiu de 186º para **58º** (📈 +128 posições)
+- **Para Onde Eu Irei?** (MORADA): Subiu de 168º para **51º** (📈 +117 posições)
+- **Escape** (Renascer Praise): Subiu de 162º para **47º** (📈 +115 posições)
+- **Wonderwall** (Oasis): Subiu de 160º para **49º** (📈 +111 posições)
+- **Maranata** (Ministério Avivah): Subiu de 149º para **43º** (📈 +106 posições)
 
 ## 🌱 Pequenas Subidas (Abaixo de 100 posições)
 > Omitindo oscilações menores ou iguais a 2 posições.
 
-- **Quando Teu Pai Revelou** (Músicas Católicas): 250º → **151º** (+99)
-- **Galileu** (Fernandinho): 135º → **41º** (+94)
-- **Flor e o Beija-flor (part. Marília Mendonça)** (Henrique & Juliano): 113º → **29º** (+84)
-- **Só Tu És Santo** (MORADA): 110º → **28º** (+82)
-- **Eu Navegarei** (Gabriela Rocha): 111º → **30º** (+81)
-- **Um Novo Dia** (Get Worship): 95º → **24º** (+71)
-- **Colo de Mãe** (Frei Gilson): 980º → **909º** (+71)
-- **O Escudo** (Voz da Verdade): 84º → **20º** (+64)
-- **Burrito Sabanero** (Villancicos): 434º → **388º** (+46)
-- **California** (Los Vaguens): 727º → **682º** (+45)
-- **Eu Vou Construir** (Livres Para Adorar): 696º → **661º** (+35)
-- **Porque Ele Vive - 545** (Harpa Cristã): 50º → **17º** (+33)
-- **All I Want For Christmas Is You** (Mariah Carey): 249º → **216º** (+33)
-- **Firme Nas Promessas - 107** (Harpa Cristã): 757º → **727º** (+30)
-- **Sem Direção** (Rick & Renner): 679º → **650º** (+29)
-- **Santo** (Capella): 475º → **447º** (+28)
-- **É Tudo Sobre Você** (MORADA): 36º → **11º** (+25)
-- **Consagração À Nossa Senhora** (Músicas Católicas): 169º → **144º** (+25)
-- **Fim de Noite** (Adryana e a Rapaziada): 695º → **670º** (+25)
-- **Palavras Ao Vento** (Cássia Eller): 967º → **943º** (+24)
-- **Minha Alma** (O Rappa): 732º → **710º** (+22)
-- **Tanto Faz** (Luan Santana): 835º → **813º** (+22)
-- **Mas Que Nada** (Jorge Ben Jor): 637º → **617º** (+20)
-- **Postinho de Gasolina (part. Grelo)** (João Gustavo e Murilo): 617º → **598º** (+19)
-- **Caia Fogo** (Fernandinho): 773º → **754º** (+19)
-- **Vida Boa** (Victor & Leo): 901º → **882º** (+19)
-- **Há Poder** (Florianópolis House Of Prayer (fhop music)): 667º → **649º** (+18)
-- **Talismã** (Leandro & Leonardo): 708º → **690º** (+18)
-- **Um Dia de Domingo** (Tim Maia): 633º → **616º** (+17)
-- **Tropicana (Morena Tropicana)** (Alceu Valença): 709º → **692º** (+17)
-- **Quando Você Passa (Turu Turu)** (Sandy & Junior): 703º → **687º** (+16)
-- **Quando a Luz Se Apagar** (Ministério Zoe): 784º → **768º** (+16)
-- **Alma de Cristo** (Comunidade Católica Shalom): 807º → **791º** (+16)
-- **O Preço** (Engenheiros do Hawaii): 990º → **974º** (+16)
-- **Só Quero Ver Você** (Laura Souguellis): 991º → **975º** (+16)
-- **Cheiro de Rosas** (Colo de Deus): 157º → **142º** (+15)
-- **Como És Lindo** (Vida Reluz): 741º → **726º** (+15)
-- **Você Não Sabe Amar** (Chico Rey e Paraná): 743º → **728º** (+15)
-- **Você Me Vira a Cabeça** (Alcione): 269º → **255º** (+14)
-- **Mania de Você** (Rita Lee): 639º → **625º** (+14)
-- **Somewhere Only We Know** (Keane): 685º → **671º** (+14)
-- **Garoto de Aluguel** (Zé Ramalho): 730º → **716º** (+14)
-- **Pós** (Felipe & Rodrigo): 15º → **2º** (+13)
-- **Californication** (Red Hot Chili Peppers): 588º → **575º** (+13)
-- **Take On Me** (a-ha): 658º → **645º** (+13)
-- **Deus É Deus** (Delino Marçal): 666º → **653º** (+13)
-- **Uma Coisa Peço Ao Senhor** (Fernandinho): 692º → **679º** (+13)
-- **Perdoa-me** (Comunidade Católica Shalom): 563º → **551º** (+12)
-- **La Noche Sin Ti** (Los Huayra): 763º → **751º** (+12)
-- **Is This Love** (Whitesnake): 997º → **985º** (+12)
-- **Promessa Maior (Há Um Homem Acima)** (Florianópolis House Of Prayer (fhop music)): 108º → **97º** (+11)
-- **Knockin' On Heaven's Door** (Guns N' Roses): 585º → **574º** (+11)
-- **Sutilmente** (Skank): 691º → **680º** (+11)
-- **Casinha Branca** (José Augusto): 705º → **694º** (+11)
-- **Como Eu Quero** (Kid Abelha): 92º → **82º** (+10)
-- **Garçom** (Reginaldo Rossi): 587º → **577º** (+10)
-- **Amado** (Vanessa da Mata): 643º → **633º** (+10)
-- **A Carta** (Eduardo Costa): 729º → **719º** (+10)
-- **Conselho** (Almir Guineto): 733º → **723º** (+10)
-- **Linger** (The Cranberries): 739º → **729º** (+10)
-- **Quase Um Segundo** (Gal Costa): 752º → **742º** (+10)
-- **Eu Sou Teu Pai** (Valesca Mayssa): 762º → **752º** (+10)
-- **Preciso Me Encontrar** (Cartola): 769º → **759º** (+10)
-- **O Amor do Nosso Deus** (Diante do Trono): 772º → **762º** (+10)
-- **A Raposa e as Uvas** (Reginaldo Rossi): 796º → **786º** (+10)
-- **Eu Disse Não** (Di Paullo e Paulino): 958º → **948º** (+10)
-- **Exagerado** (Cazuza): 93º → **84º** (+9)
-- **Yeshua** (José Jr): 99º → **90º** (+9)
-- **Tente Outra Vez** (Raul Seixas): 672º → **663º** (+9)
-- **Na Terra Como no Céu (part. Joane Rodrigues)** (Get Worship): 726º → **717º** (+9)
-- **Every Breath You Take** (The Police): 791º → **782º** (+9)
-- **O Papa É Pop** (Engenheiros do Hawaii): 911º → **902º** (+9)
-- **Era Um Garoto Que Como Eu Amava Os Beatles e Os Rolling Stones** (Engenheiros do Hawaii): 660º → **652º** (+8)
-- **500 Graus** (Cassiane): 676º → **668º** (+8)
-- **Eis-me Aqui** (Valesca Mayssa): 683º → **675º** (+8)
-- **Eu Te louvarei, meu bom Jesus** (Ronaldo Bezerra): 826º → **818º** (+8)
-- **Um Certo Alguém** (Lulu Santos): 978º → **970º** (+8)
-- **Era Eu** (Casa Worship): 90º → **83º** (+7)
-- **Primeira Essência - Ministração Ao Vivo** (Felipe Rodrigues): 609º → **602º** (+7)
-- **Não Mais Escravos** (Fernandinho): 700º → **693º** (+7)
-- **Faroeste Caboclo** (Legião Urbana): 754º → **747º** (+7)
-- **Adorador Por Excelência** (Nani Azevedo): 993º → **986º** (+7)
-- **Dou a Vida Por Um Beijo** (Zezé Di Camargo & Luciano): 54º → **48º** (+6)
-- **Outra Vida** (Armandinho): 86º → **80º** (+6)
-- **Deus de Obras Completas** (Kemilly Santos): 97º → **91º** (+6)
-- **É Com Ela Que Eu Estou** (Cristiano Araújo): 119º → **113º** (+6)
-- **Alfa e Omega** (Marine Friesen): 657º → **651º** (+6)
-- **Coração Partido** (Grupo Menos É Mais): 713º → **707º** (+6)
-- **Programa de Fim de Semana** (Bruno & Marrone): 715º → **709º** (+6)
-- **What's Up** (4 Non Blondes): 731º → **725º** (+6)
-- **Jireh (Part. Melk Villar, Jael Caroline e Leticia Rezende)** (Get Worship): 810º → **804º** (+6)
-- **Trem Bala** (Kell Smith): 854º → **848º** (+6)
-- **Avôhai** (Zé Ramalho): 867º → **861º** (+6)
-- **Soldado Ferido** (Voz da Verdade): 945º → **939º** (+6)
-- **Arranhão** (Henrique & Juliano): 983º → **977º** (+6)
-- **Foi Pensando Em Você** (Matogrosso & Mathias): 986º → **980º** (+6)
-- **Nada Além do Sangue** (Fernandinho): 65º → **60º** (+5)
-- **O Fogo Arderá** (Alexsander Lúcio): 101º → **96º** (+5)
-- **Fada** (Victor & Leo): 257º → **252º** (+5)
-- **Eu Navegarei - 652** (Harpa Cristã): 644º → **639º** (+5)
-- **Something** (The Beatles): 646º → **641º** (+5)
-- **Bom Perfume** (Gabi Sampaio): 648º → **643º** (+5)
-- **Acalma o Meu Coração** (Anderson Freire): 651º → **646º** (+5)
-- **Nada Além do Sangue / Alvo Mais Que a Neve (Pot-Pourri)** (Fernandinho): 670º → **665º** (+5)
-- **Mega Sena** (Pablo): 753º → **748º** (+5)
-- **A Carta** (Exaltasamba): 821º → **816º** (+5)
-- **De Tanto Amor** (Roberto Carlos): 921º → **916º** (+5)
-- **Take Me Home, Country Roads** (John Denver): 964º → **959º** (+5)
-- **Rosas, Versos e Vinhos** (Gusttavo Lima): 992º → **987º** (+5)
-- **Convite de Casamento** (Gian e Giovani): 53º → **49º** (+4)
-- **Que Nem Maré** (Jorge Vercillo): 72º → **68º** (+4)
-- **Eu Te Seguro** (Panda (Sertanejo)): 77º → **73º** (+4)
-- **Além do Rio Azul** (Voz da Verdade): 85º → **81º** (+4)
-- **Cristo** (Alessandro Vilas Boas): 89º → **85º** (+4)
-- **Consagração** (Aline Barros): 103º → **99º** (+4)
-- **De Tanto Te Querer** (Jorge & Mateus): 405º → **401º** (+4)
-- **Amar Como Jesus Amou** (Padre Zezinho): 607º → **603º** (+4)
-- **Vou Deixar Na Cruz** (Kleber Lucas): 668º → **664º** (+4)
-- **Poema** (Ney Matogrosso): 671º → **667º** (+4)
-- **Renovo** (Sarah Farias): 690º → **686º** (+4)
-- **A Dama de Vermelho** (Bruno & Marrone): 813º → **809º** (+4)
-- **Onde Você Mora?** (Cidade Negra): 839º → **835º** (+4)
-- **Pai Nosso** (Pedras Vivas): 58º → **55º** (+3)
-- **Primeiros Erros** (Capital Inicial): 68º → **65º** (+3)
-- **Ainda Bem** (Marisa Monte): 69º → **66º** (+3)
-- **A Ele a Glória** (Diante do Trono): 74º → **71º** (+3)
-- **O Que Sua Glória Fez Comigo** (Fernanda Brum): 75º → **72º** (+3)
-- **Resposta** (Skank): 82º → **79º** (+3)
-- **Enquanto o Sol Brilhar** (Matogrosso & Mathias): 115º → **112º** (+3)
-- **Na Sua Estante** (Pitty): 126º → **123º** (+3)
-- **Sou Um Milagre** (Voz da Verdade): 130º → **127º** (+3)
-- **Fio de Cabelo** (Chitãozinho & Xororó): 209º → **206º** (+3)
-- **Infinita Highway** (Engenheiros do Hawaii): 610º → **607º** (+3)
-- **Folha Seca** (Amado Batista): 635º → **632º** (+3)
-- **Menino Bonito** (Rita Lee): 744º → **741º** (+3)
-- **Vou Seguir Com Fé** (Kleber Lucas): 823º → **820º** (+3)
-- **Eu Te Amo Tanto** (Irmão Lázaro): 886º → **883º** (+3)
-- **Que País É Este** (Legião Urbana): 910º → **907º** (+3)
-- **Thinking Out Loud** (Ed Sheeran): 968º → **965º** (+3)
+- **Alvo Mais Que a Neve - 39** (Harpa Cristã): 129º → **36º** (+93)
+- **Aonde Quer Que Eu Vá** (Os Paralamas do Sucesso): 126º → **37º** (+89)
+- **Aliança** (Tribalistas): 110º → **31º** (+79)
+- **Santo Espírito** (Laura Souguellis): 101º → **27º** (+74)
+- **Apenas Um Rapaz Latino-Americano** (Belchior): 732º → **675º** (+57)
+- **Quem É Esse?** (Julliany Souza): 77º → **21º** (+56)
+- **Não Me Deixe Esquecer** (Valesca Mayssa): 359º → **314º** (+45)
+- **Nada Além do Sangue** (Fernandinho): 60º → **19º** (+41)
+- **Tu És / Águas Purificadoras (Pot-pourri)** (Florianópolis House Of Prayer (fhop music)): 40º → **12º** (+28)
+- **Burrito Sabanero** (Villancicos): 388º → **364º** (+24)
+- **All I Want For Christmas Is You** (Mariah Carey): 216º → **193º** (+23)
+- **A Carta** (Exaltasamba): 816º → **798º** (+18)
+- **Consolador** (Damares): 328º → **311º** (+17)
+- **Você Me Vira a Cabeça** (Alcione): 255º → **239º** (+16)
+- **Niño** (Milo j): 507º → **492º** (+15)
+- **Amigo Apaixonado** (Victor & Leo): 812º → **797º** (+15)
+- **Minh'alma Engrandece Ao Senhor / Adorado (Part. Thamires Garcia)** (Rachel Novaes): 857º → **842º** (+15)
+- **Carla** (LS Jack): 342º → **330º** (+12)
+- **Então É Natal** (Simone): 491º → **480º** (+11)
+- **Aí Já Era** (Jorge & Mateus): 953º → **942º** (+11)
+- **Acaso Não Sabeis** (Colo de Deus): 445º → **435º** (+10)
+- **Minha Estrela Perdida** (João Paulo e Daniel): 308º → **299º** (+9)
+- **É Por Você Que Canto** (Leandro & Leonardo): 331º → **322º** (+9)
+- **Amor Pra Recomeçar** (Frejat): 516º → **507º** (+9)
+- **Pão e Vinho** (Ministério Amor e Adoração): 315º → **307º** (+8)
+- **Sem Radar** (LS Jack): 285º → **278º** (+7)
+- **Da Cepa Brotou a Rama** (Músicas Católicas): 286º → **279º** (+7)
+- **Quando Ele Vem** (André Aquino): 301º → **294º** (+7)
+- **Que Sorte a Nossa** (Matheus & Kauan): 283º → **277º** (+6)
+- **Ressuscita-me** (Aline Barros): 290º → **284º** (+6)
+- **Página de Amigos** (Chitãozinho & Xororó): 306º → **300º** (+6)
+- **Jingle Bell Rock** (Natal): 371º → **365º** (+6)
+- **Agnus Dei** (David Quinlan): 158º → **153º** (+5)
+- **Equalize** (Pitty): 296º → **291º** (+5)
+- **Faz Chover** (Fernandinho): 307º → **302º** (+5)
+- **More Than Words** (Extreme): 310º → **305º** (+5)
+- **Bete Balanço** (Cazuza): 536º → **531º** (+5)
+- **Digno É o Senhor** (Felipe Rodrigues): 42º → **38º** (+4)
+- **Promessa Maior (Há Um Homem Acima)** (Florianópolis House Of Prayer (fhop music)): 97º → **93º** (+4)
+- **Cowboy Fora da Lei** (Raul Seixas): 148º → **144º** (+4)
+- **Nada Mais** (Florianópolis House Of Prayer (fhop music)): 164º → **160º** (+4)
+- **Fidelidade** (Danielle Cristina): 165º → **161º** (+4)
+- **Pelo Sangue - 192** (Harpa Cristã): 193º → **189º** (+4)
+- **24 Horas de Amor** (Bruno & Marrone): 249º → **245º** (+4)
+- **Menina Veneno** (Ritchie): 300º → **296º** (+4)
+- **Seu Sangue** (Fernandinho): 340º → **336º** (+4)
+- **California** (Los Vaguens): 682º → **678º** (+4)
+- **Em Nome do Pai** (Músicas Católicas): 683º → **679º** (+4)
+- **Os Que Olham Para Ti** (Florianópolis House Of Prayer (fhop music)): 994º → **990º** (+4)
+- **Alívio** (Jessé Aguiar): 999º → **995º** (+4)
+- **Dou a Vida Por Um Beijo** (Zezé Di Camargo & Luciano): 48º → **45º** (+3)
+- **Amo Noite e Dia** (Jorge & Mateus): 139º → **136º** (+3)
+- **Canção de Simeão** (Drops INA): 170º → **167º** (+3)
+- **Bate o Sino** (Natal): 213º → **210º** (+3)
+- **Bênçãos Que Não Têm Fim** (Isadora Pompeo): 259º → **256º** (+3)
+- **Digno de Tudo** (Fernanda Ferro): 262º → **259º** (+3)
+- **Jesus Meu Esposo** (Colo de Deus): 318º → **315º** (+3)
+- **De Quem É a Culpa?** (Marília Mendonça): 335º → **332º** (+3)
+- **Temporal de Amor** (Leandro & Leonardo): 355º → **352º** (+3)
+- **Um Certo Alguém** (Lulu Santos): 970º → **967º** (+3)
 
 ## 🚀 Novas Entradas no Top
-- **Bete Balanço** (Cazuza) - Apareceu direto na posição **536º**
-- **Idiota** (Jão) - Apareceu direto na posição **545º**
-- **Meu Lugar** (Arlindo Cruz) - Apareceu direto na posição **548º**
-- **Tu És Soberano** (Asaph Borba) - Apareceu direto na posição **554º**
-- **Deus Me Livre** (Raça Negra) - Apareceu direto na posição **558º**
-- **Under The Bridge** (Red Hot Chili Peppers) - Apareceu direto na posição **561º**
-- **Maravilhado** (Nívea Soares) - Apareceu direto na posição **563º**
-- **Conselho** (Grupo Revelação) - Apareceu direto na posição **565º**
-- **Cheiro de Shampoo** (Chrystian & Ralf) - Apareceu direto na posição **569º**
-- **Abraça-me** (André Valadão) - Apareceu direto na posição **572º**
-- **Amor e Fé** (Hungria) - Apareceu direto na posição **573º**
-- **Primavera** (Tim Maia) - Apareceu direto na posição **580º**
-- **Não Precisa (part. Victor e Léo)** (Paula Fernandes) - Apareceu direto na posição **586º**
-- **Senhor Deus do Universo** (Músicas Católicas) - Apareceu direto na posição **587º**
-- **Realidade Ou Fantasia** (Henrique & Juliano) - Apareceu direto na posição **592º**
-- **Senhor, Te Quero** (Vineyard) - Apareceu direto na posição **595º**
-- **Águas Profundas** (David Quinlan) - Apareceu direto na posição **601º**
-- **Mudando de Assunto** (Henrique & Juliano) - Apareceu direto na posição **609º**
-- **Filha** (Rick & Renner) - Apareceu direto na posição **612º**
-- **Estou Contigo** (Shirley Carvalhaes) - Apareceu direto na posição **615º**
-- **Santo** (Frei Gilson) - Apareceu direto na posição **621º**
-- **Nova York** (Chrystian & Ralf) - Apareceu direto na posição **623º**
-- **Algo Novo** (Lukas Agustinho) - Apareceu direto na posição **624º**
-- **O amigo** (Sérgio Lopes) - Apareceu direto na posição **627º**
-- **Eu Sei Que Vou Te Amar** (Tom Jobim) - Apareceu direto na posição **634º**
-- **Deixa Eu Te Amar (part. Jorge e Mateus)** (Edson & Hudson) - Apareceu direto na posição **636º**
-- **Ó Vinde Adoremos** (Projeto Sola) - Apareceu direto na posição **637º**
-- **Na Unção de Deus** (Elaine de Jesus) - Apareceu direto na posição **638º**
-- **Incensário** (Laura Souguellis) - Apareceu direto na posição **640º**
-- **Abba** (Laura Souguellis) - Apareceu direto na posição **642º**
-- **Vontade Dividida** (Milionário & José Rico) - Apareceu direto na posição **648º**
-- **Redenção** (Fernanda Brum) - Apareceu direto na posição **677º**
-- **Ruja o Leão** (Florianópolis House Of Prayer (fhop music)) - Apareceu direto na posição **678º**
-- **Em Nome do Pai** (Músicas Católicas) - Apareceu direto na posição **683º**
-- **Questiona Ou Adora** (Flordelis) - Apareceu direto na posição **691º**
-- **Aleluia** (Capella) - Apareceu direto na posição **697º**
-- **Deus de Promessas  (part. Simone Mendes)** (Davi Sacer) - Apareceu direto na posição **698º**
-- **Plush** (Stone Temple Pilots) - Apareceu direto na posição **701º**
-- **Vivendo Aqui No Mato** (Trio Parada Dura) - Apareceu direto na posição **703º**
-- **Nunca Pare de Lutar** (Ludmila Ferber) - Apareceu direto na posição **705º**
-- **Faz Parte do Meu Show** (Cazuza) - Apareceu direto na posição **708º**
-- **Propaganda** (Jorge & Mateus) - Apareceu direto na posição **711º**
-- **Maria de Nazaré** (Padre Zezinho) - Apareceu direto na posição **712º**
-- **Porta Retrato** (Edson & Hudson) - Apareceu direto na posição **715º**
-- **Além do Impossível** (Felipe Rodrigues) - Apareceu direto na posição **720º**
-- **Construção** (Chico Buarque) - Apareceu direto na posição **724º**
-- **Princesa** (Amado Batista) - Apareceu direto na posição **730º**
-- **Atrai o Meu Coração** (Filhos do Homem) - Apareceu direto na posição **731º**
-- **Apenas Um Rapaz Latino-Americano** (Belchior) - Apareceu direto na posição **732º**
-- **Domingo de Manhã** (Marcos & Belutti) - Apareceu direto na posição **736º**
-- **Wherever You Will Go** (The Calling) - Apareceu direto na posição **743º**
-- **Único** (Florianópolis House Of Prayer (fhop music)) - Apareceu direto na posição **749º**
-- **Cristo + Tudo É Teu** (Florianópolis House Of Prayer (fhop music)) - Apareceu direto na posição **750º**
-- **O Que É, O Que É** (Gonzaguinha) - Apareceu direto na posição **753º**
-- **Pela Última Vez (part. NATTAN)** (Grupo Menos É Mais) - Apareceu direto na posição **758º**
-- **Era Eu** (Melk Villar) - Apareceu direto na posição **761º**
-- **Mais Uma Vez** (Renato Russo) - Apareceu direto na posição **764º**
-- **A Dois Passos do Paraíso** (Blitz) - Apareceu direto na posição **771º**
-- **Seresteiro Das Noites** (Amado Batista) - Apareceu direto na posição **773º**
-- **Toda Sorte de Benção** (Davi Sacer) - Apareceu direto na posição **787º**
-- **Entre Ela e Eu (Sou Eu)** (Chrystian & Ralf) - Apareceu direto na posição **788º**
-- **De Música Ligera** (Soda Stereo) - Apareceu direto na posição **796º**
-- **Tudo Vai Dar Certo** (Natiruts) - Apareceu direto na posição **802º**
-- **Eu Também (100 Bilhões X)** (Isaías Saad) - Apareceu direto na posição **807º**
-- **Erro Gostoso** (Simone Mendes) - Apareceu direto na posição **817º**
-- **Presente De Um Beija-Flor** (Natiruts) - Apareceu direto na posição **825º**
-- **Nem Dormindo Consigo Te Esquecer** (Gian e Giovani) - Apareceu direto na posição **829º**
-- **Estrela da Manhã** (Corinhos Evangélicos) - Apareceu direto na posição **831º**
-- **Na Terra Como No Céu / Que Se Abram Os Cêus / Pai Nosso** (Gabi Sampaio) - Apareceu direto na posição **836º**
-- **Nosso Quadro** (Ana Castela) - Apareceu direto na posição **841º**
-- **Duas Vezes Você** (Cezar & Paulinho) - Apareceu direto na posição **850º**
-- **Eu Vou Orar / Lindo Momento** (Yasmin Teixeira) - Apareceu direto na posição **855º**
-- **Príncipe encantado** (Banda Calypso) - Apareceu direto na posição **856º**
-- **Minh'alma Engrandece Ao Senhor / Adorado (Part. Thamires Garcia)** (Rachel Novaes) - Apareceu direto na posição **857º**
-- **Seguindo No Trem Azul** (Roupa Nova) - Apareceu direto na posição **860º**
-- **Andar Com Fé** (Gilberto Gil) - Apareceu direto na posição **862º**
-- **Pra Melhorar** (Marisa Monte) - Apareceu direto na posição **875º**
-- **Saudade** (Chrystian & Ralf) - Apareceu direto na posição **876º**
-- **Santificação** (Elaine Martins) - Apareceu direto na posição **879º**
-- **Me Ama** (John Dias) - Apareceu direto na posição **881º**
-- **Labareda** (Jefferson & Suellen) - Apareceu direto na posição **884º**
-- **Cinco Pães e Dois Peixinhos** (Quatro Por Um) - Apareceu direto na posição **886º**
-- **Promessas (part. Samuel Messias)** (Sarah Beatriz) - Apareceu direto na posição **892º**
-- **Milagre de Amor** (Juliana de Paula) - Apareceu direto na posição **893º**
-- **Retratos e Canções** (Sandra de Sá) - Apareceu direto na posição **895º**
-- **Faz Morada** (Sulamita Alves) - Apareceu direto na posição **897º**
-- **Seu Amor Ainda É Tudo** (Bruno & Marrone) - Apareceu direto na posição **898º**
-- **Do outro lado da cidade** (Guilherme & Santiago) - Apareceu direto na posição **900º**
-- **A Alegria** (3 Palavrinhas) - Apareceu direto na posição **901º**
-- **O Céu Se Abre** (Walmir Alencar) - Apareceu direto na posição **913º**
-- **Um Mundo Ideal** (Disney) - Apareceu direto na posição **915º**
-- **Buscar-me-eis e Me Achareis** (Alexsander Lúcio) - Apareceu direto na posição **922º**
-- **Agenda Rabiscada** (Eduardo Costa) - Apareceu direto na posição **925º**
-- **Casa Amarela** (Guilherme & Santiago) - Apareceu direto na posição **926º**
-- **A Tua Mesa Cura** (Thamires Garcia) - Apareceu direto na posição **929º**
-- **Começo, Meio e Fim** (Julia Vitória) - Apareceu direto na posição **931º**
-- **Digno de Tudo** (Emaus Music) - Apareceu direto na posição **936º**
-- **Sufoco** (Alcione) - Apareceu direto na posição **937º**
-- **Retrovisor** (Gusttavo Lima) - Apareceu direto na posição **940º**
-- **Deus, Tu És Santo** (Danielle Cristina) - Apareceu direto na posição **942º**
-- **Amigos Pela Fé** (Anjos de Resgate) - Apareceu direto na posição **945º**
-- **Back To Black** (Amy Winehouse) - Apareceu direto na posição **946º**
-- **Riqueza Eterna** (Colo de Deus) - Apareceu direto na posição **947º**
-- **Cheia de Charme** (Guilherme Arantes) - Apareceu direto na posição **955º**
-- **Coração Bandido** (Leonardo) - Apareceu direto na posição **956º**
-- **Eu Vejo a Glória** (Corinhos Evangélicos) - Apareceu direto na posição **967º**
-- **Canarinho Prisioneiro** (Chico Rey e Paraná) - Apareceu direto na posição **971º**
-- **Meteoro** (Luan Santana) - Apareceu direto na posição **972º**
-- **Sapato Velho** (Roupa Nova) - Apareceu direto na posição **973º**
-- **No Meio Dos Louvores** (Israel Salazar) - Apareceu direto na posição **983º**
-- **Por Mil Noches** (AIRBAG) - Apareceu direto na posição **988º**
-- **Tears in Heaven** (Eric Clapton) - Apareceu direto na posição **989º**
-- **Só Por Ti Jesus** (Padre Marcelo Rossi) - Apareceu direto na posição **996º**
-- **Índia** (Leandro & Leonardo) - Apareceu direto na posição **997º**
-- **Vem, Vem, Vem, Espírito Santo** (Músicas Católicas) - Apareceu direto na posição **998º**
-- **With Or Without You** (U2) - Apareceu direto na posição **1000º**
+- **Um Amor Puro** (Djavan) - Apareceu direto na posição **539º**
+- **Simple Man** (Lynyrd Skynyrd) - Apareceu direto na posição **556º**
+- **Quando a Alma Necessita** (Hinos Avulsos CCB) - Apareceu direto na posição **558º**
+- **Camila, Camila** (Nenhum de Nós) - Apareceu direto na posição **559º**
+- **Tremenda Graça** (Fred Arrais) - Apareceu direto na posição **561º**
+- **De Valor Em Valor - 186** (Harpa Cristã) - Apareceu direto na posição **564º**
+- **Adorarei** (Fabiana Anastácio) - Apareceu direto na posição **572º**
+- **O Rei Está Voltando - 547** (Harpa Cristã) - Apareceu direto na posição **573º**
+- **Só Pro Meu Prazer** (Bruno & Marrone) - Apareceu direto na posição **574º**
+- **Sinto Sua Falta** (Ferrugem) - Apareceu direto na posição **576º**
+- **Doa a Tua Vida** (Músicas Católicas) - Apareceu direto na posição **579º**
+- **Sobre As Águas** (Dunamis Music) - Apareceu direto na posição **581º**
+- **Água Com Açúcar** (Luan Santana) - Apareceu direto na posição **584º**
+- **Colossenses 1** (Projeto Sola) - Apareceu direto na posição **594º**
+- **Você É Especial** (Daniel & Samuel) - Apareceu direto na posição **599º**
+- **Reina Em Mim** (Vineyard) - Apareceu direto na posição **600º**
+- **Não Olhe Assim** (Leandro & Leonardo) - Apareceu direto na posição **604º**
+- **De Ti Preciso** (Frei Gilson) - Apareceu direto na posição **610º**
+- **Oh! Jesus Me Ama - 169** (Harpa Cristã) - Apareceu direto na posição **620º**
+- **Don't Let Me Down** (The Beatles) - Apareceu direto na posição **626º**
+- **Grande É o Senhor** (Eli Soares) - Apareceu direto na posição **630º**
+- **Eternos Amigos** (Anjos de Resgate) - Apareceu direto na posição **631º**
+- **O Que Tua Glória Fez Comigo** (Ministério Voz de Muitas Águas) - Apareceu direto na posição **632º**
+- **Como Uma Onda** (Lulu Santos) - Apareceu direto na posição **635º**
+- **O Carpinteiro** (Alessandro Vilas Boas) - Apareceu direto na posição **638º**
+- **Horizonte Azul** (Leandro & Leonardo) - Apareceu direto na posição **639º**
+- **Poder Pra Salvar** (Aline Barros) - Apareceu direto na posição **640º**
+- **Sangue Latino** (Secos & Molhados) - Apareceu direto na posição **646º**
+- **Fé** (Florianópolis House Of Prayer (fhop music)) - Apareceu direto na posição **647º**
+- **Valerie** (Amy Winehouse) - Apareceu direto na posição **648º**
+- **Se Não For Pra Te Adorar** (Fernandinho) - Apareceu direto na posição **656º**
+- **A Ele A Glória / Porque Ele Vive (Pot-Pourri)** (Gabriela Rocha) - Apareceu direto na posição **658º**
+- **Redenção** (Projeto Sola) - Apareceu direto na posição **663º**
+- **Dois Gumes** (Felipe & Rodrigo) - Apareceu direto na posição **666º**
+- **Dias Atrás** (CPM 22) - Apareceu direto na posição **686º**
+- **Sou Peregrino** (Silvan Santos) - Apareceu direto na posição **690º**
+- **Tem Que Ser Você** (Victor & Leo) - Apareceu direto na posição **698º**
+- **Boa Sorte / Good Luck** (Vanessa da Mata) - Apareceu direto na posição **700º**
+- **Oh Quão Lindo Esse Nome É - Ministração Ao Vivo** (Felipe Rodrigues) - Apareceu direto na posição **701º**
+- **La Flaca** (Jarabe de Palo) - Apareceu direto na posição **703º**
+- **Canção do Céu** (Anderson Freire) - Apareceu direto na posição **708º**
+- **Ao Estrugir a Trombeta - 469** (Harpa Cristã) - Apareceu direto na posição **709º**
+- **Chalana** (Almir Sater) - Apareceu direto na posição **713º**
+- **À Primeira Vista** (Chico César) - Apareceu direto na posição **715º**
+- **Vigiai, Ficai Atentos!** (Salmos e Cifras) - Apareceu direto na posição **719º**
+- **Sinais de Fogo** (teste 3) - Apareceu direto na posição **733º**
+- **A Solidão É Uma Ressaca** (Bruno & Marrone) - Apareceu direto na posição **739º**
+- **Cenáculo de Amor** (Walmir Alencar) - Apareceu direto na posição **745º**
+- **Dueles** (Jesse & Joy) - Apareceu direto na posição **749º**
+- **Meu Universo** (PG) - Apareceu direto na posição **753º**
+- **Aleluia, Aleluia, Aleluia, Alelu...u...u...uia** (Músicas Católicas) - Apareceu direto na posição **756º**
+- **Jesus É o Caminho** (Heloísa Rosa) - Apareceu direto na posição **760º**
+- **Mal Acostumado** (Ara Ketu) - Apareceu direto na posição **763º**
+- **Solta o Cabo da Nau** (Corinhos Evangélicos) - Apareceu direto na posição **765º**
+- **Always Remember Us This Way** (Lady Gaga) - Apareceu direto na posição **769º**
+- **Yahweh Se Manifestará (Part. Julliany Souza e Léo Brandão)** (Marcos Freire) - Apareceu direto na posição **777º**
+- **Telegrama** (Exaltasamba) - Apareceu direto na posição **785º**
+- **Jesus Cristo** (Roberto Carlos) - Apareceu direto na posição **800º**
+- **A Mais Pedida** (Raimundos) - Apareceu direto na posição **806º**
+- **Falta Você** (Thiaguinho) - Apareceu direto na posição **814º**
+- **O Espírito de Deus Está Aqui** (Arianne (Gospel)) - Apareceu direto na posição **816º**
+- **Pra Dizer Adeus** (Titãs) - Apareceu direto na posição **817º**
+- **Venho, Senhor, Minha Vida Oferecer** (Corinhos Evangélicos) - Apareceu direto na posição **818º**
+- **Açaí** (Djavan) - Apareceu direto na posição **819º**
+- **Assino Com X** (Gilberto e Gilmar) - Apareceu direto na posição **823º**
+- **Nem Um Dia** (Djavan) - Apareceu direto na posição **824º**
+- **O Passageiro** (Capital Inicial) - Apareceu direto na posição **825º**
+- **Doce Presença** (Florianópolis House Of Prayer (fhop music)) - Apareceu direto na posição **827º**
+- **Mil Horas** (Los Abuelos de La Nada) - Apareceu direto na posição **830º**
+- **Divino Companheiro** (Luiz de Carvalho) - Apareceu direto na posição **831º**
+- **Vigiai, Vigiai, Eu Vos Digo** (Músicas Católicas) - Apareceu direto na posição **835º**
+- **Coração Radiante** (Grupo Revelação) - Apareceu direto na posição **839º**
+- **Celebrai Com Júbilo** (Corinhos Evangélicos) - Apareceu direto na posição **843º**
+- **Quando um grande amor se faz** (Cleiton e Camargo) - Apareceu direto na posição **846º**
+- **Dama de Vermelho** (Milionário & José Rico) - Apareceu direto na posição **854º**
+- **Bem Querer** (Maurício Manieri) - Apareceu direto na posição **855º**
+- **Desejado Das Nações** (Colo de Deus) - Apareceu direto na posição **856º**
+- **Burguesinha** (Seu Jorge) - Apareceu direto na posição **858º**
+- **Nos Braços da Batucada** (Arlindo Cruz) - Apareceu direto na posição **861º**
+- **Oração de São Francisco** (Fagner) - Apareceu direto na posição **867º**
+- **Ainda Lembro** (Marisa Monte) - Apareceu direto na posição **869º**
+- **Leão de Judá (Medley)** (MORADA) - Apareceu direto na posição **880º**
+- **Último Romance** (Los Hermanos) - Apareceu direto na posição **885º**
+- **Uma Brasileira** (Os Paralamas do Sucesso) - Apareceu direto na posição **888º**
+- **honeybee** (Olivia Rodrigo) - Apareceu direto na posição **890º**
+- **Ah! Como Eu Amei** (Benito Di Paula) - Apareceu direto na posição **891º**
+- **Eu Nasci Há 10 Mil Anos Atrás** (Raul Seixas) - Apareceu direto na posição **893º**
+- **Mil Motivos Para Agradecer** (Rachel Novaes) - Apareceu direto na posição **897º**
+- **Vejam Eu Andei Pelas Vilas** (Músicas Católicas) - Apareceu direto na posição **900º**
+- **Digno de Tudo** (Florianópolis House Of Prayer (fhop music)) - Apareceu direto na posição **908º**
+- **Perfume** (Fraternidade São João Paulo II) - Apareceu direto na posição **909º**
+- **Lugar Santo** (Bruna Karla) - Apareceu direto na posição **911º**
+- **Traidor** (Paula Fernandes) - Apareceu direto na posição **916º**
+- **Boa Noite** (Djavan) - Apareceu direto na posição **925º**
+- **Dependente** (Canção & Louvor) - Apareceu direto na posição **928º**
+- **Cheiro de Shampoo / Estrela Perdida (Pot-Pourri)** (Ícaro e Gilmar) - Apareceu direto na posição **929º**
+- **Senhor Vem Salvar Teu Povo** (Pe. José Weber) - Apareceu direto na posição **933º**
+- **Domingo** (Só Pra Contrariar (SPC)) - Apareceu direto na posição **935º**
+- **Te Quero Pra Mim** (Edson & Hudson) - Apareceu direto na posição **941º**
+- **Vai Matar Papai** (Igor Ferrari) - Apareceu direto na posição **944º**
+- **Sê Valente - 225** (Harpa Cristã) - Apareceu direto na posição **945º**
+- **Casa do Sol** (Armandinho) - Apareceu direto na posição **948º**
+- **Olhos Coloridos** (Sandra de Sá) - Apareceu direto na posição **950º**
+- **Jingle Bells** (Natal) - Apareceu direto na posição **962º**
+- **Dancing Queen** (ABBA) - Apareceu direto na posição **963º**
+- **Sem Você** (Rosa de Saron) - Apareceu direto na posição **965º**
+- **Será Que É Amor** (Arlindo Cruz) - Apareceu direto na posição **968º**
+- **Fly Me To The Moon** (Frank Sinatra) - Apareceu direto na posição **969º**
+- **Dream On** (Aerosmith) - Apareceu direto na posição **976º**
+- **Amor Incomparável** (Colo de Deus) - Apareceu direto na posição **977º**
+- **Algo Novo (part. Lukas Agustinho)** (Kemuel) - Apareceu direto na posição **978º**
+- **Para Que Entre o Rei** (MORADA) - Apareceu direto na posição **981º**
+- **24 Horas de Amor** (Matogrosso & Mathias) - Apareceu direto na posição **982º**
+- **Santo, Senhor Deus Do Universo** (Músicas Católicas) - Apareceu direto na posição **983º**
+- **Bom É Estarmos Aqui** (Corinhos Evangélicos) - Apareceu direto na posição **986º**
+- **Aviva-nos / a Terra Clama / Fogo e Glória** (Kaleb & Josh) - Apareceu direto na posição **987º**
+- **Eu e Minha Casa** (André Valadão) - Apareceu direto na posição **988º**
+- **Tu Misterioso Alguien** (Miranda!) - Apareceu direto na posição **989º**
+- **Dependo de Ti** (Paulo César Baruk) - Apareceu direto na posição **993º**
+- **Vida Cigana** (Raça Negra) - Apareceu direto na posição **994º**
+- **Desculpe o auê** (Rita Lee) - Apareceu direto na posição **996º**
+- **Fale Com Jesus** (Shirley Carvalhaes) - Apareceu direto na posição **998º**
+- **Faz Chover** (Ministério Apascentar de Louvor (Toque No Altar)) - Apareceu direto na posição **999º**
