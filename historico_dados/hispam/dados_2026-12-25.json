@@ -1,0 +1,6002 @@
+{
+    "593967": {
+        "posicao": 1,
+        "nome": "Burrito Sabanero",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/burrito-sabanero/"
+    },
+    "594065": {
+        "posicao": 2,
+        "nome": "Noche de Paz",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/noche-de-paz/"
+    },
+    "3430735": {
+        "posicao": 3,
+        "nome": "California",
+        "artista": "Los Vaguens",
+        "url": "https://www.cifraclub.com/los-vaguens/california/"
+    },
+    "594054": {
+        "posicao": 4,
+        "nome": "Los Peces En El Río",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/los-peces-en-el-rio/"
+    },
+    "593968": {
+        "posicao": 5,
+        "nome": "Campana Sobre Campana",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/campana-sobre-campana/"
+    },
+    "4824": {
+        "posicao": 6,
+        "nome": "Creep",
+        "artista": "Radiohead",
+        "url": "https://www.cifraclub.com/radiohead/creep/"
+    },
+    "482652": {
+        "posicao": 7,
+        "nome": "Hasta Donde Te Quiero",
+        "artista": "La Rondalla de Saltillo",
+        "url": "https://www.cifraclub.com/la-rondalla-de-saltillo/hasta-donde-te-quiero/"
+    },
+    "621021": {
+        "posicao": 8,
+        "nome": "Feliz Navidad",
+        "artista": "José Feliciano",
+        "url": "https://www.cifraclub.com/jose-feliciano/feliz-navidad/"
+    },
+    "42526": {
+        "posicao": 9,
+        "nome": "Flaca",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/flaca/"
+    },
+    "1037583": {
+        "posicao": 10,
+        "nome": "Santa La Noche",
+        "artista": "Majo y Dan",
+        "url": "https://www.cifraclub.com/majo-y-dan/santa-la-noche/"
+    },
+    "703225": {
+        "posicao": 11,
+        "nome": "Bondad de Dios",
+        "artista": "Bethel Music",
+        "url": "https://www.cifraclub.com/bethel-music/bondad-de-dios/"
+    },
+    "3263415": {
+        "posicao": 12,
+        "nome": "Niño",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/nino/"
+    },
+    "3128731": {
+        "posicao": 13,
+        "nome": "Santo Por Siempre",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/santo-por-siempre/"
+    },
+    "63979": {
+        "posicao": 14,
+        "nome": "Loco (Tu Forma de Ser)",
+        "artista": "Los Auténticos Decadentes",
+        "url": "https://www.cifraclub.com/los-autenticos-decadentes/loco-me-volvio-loco/"
+    },
+    "650162": {
+        "posicao": 15,
+        "nome": "Es Navidad",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/es-navidad/"
+    },
+    "594009": {
+        "posicao": 16,
+        "nome": "El Tamborilero",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/el-tamborilero/"
+    },
+    "20965": {
+        "posicao": 17,
+        "nome": "Lamento Boliviano",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/lamento-boliviano/"
+    },
+    "422894": {
+        "posicao": 18,
+        "nome": "Chachachá",
+        "artista": "Jósean Log",
+        "url": "https://www.cifraclub.com/josean-log/chachacha/"
+    },
+    "311529": {
+        "posicao": 19,
+        "nome": "Alabanzas Al Rey",
+        "artista": "Marcela Gandara",
+        "url": "https://www.cifraclub.com/marcela-gandara/alabanzas-al-rey/"
+    },
+    "389568": {
+        "posicao": 20,
+        "nome": "Tu Falta de Querer",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/tu-falta-de-querer/"
+    },
+    "3144087": {
+        "posicao": 21,
+        "nome": "Palillos Y Panderos",
+        "artista": "Niña Pastori",
+        "url": "https://www.cifraclub.com/nina-pastori/palillos-y-panderos/"
+    },
+    "594099": {
+        "posicao": 22,
+        "nome": "Ven a Nuestras Almas",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/ven-ven-ven/"
+    },
+    "447720": {
+        "posicao": 23,
+        "nome": "La Noche Sin Ti",
+        "artista": "Los Huayra",
+        "url": "https://www.cifraclub.com/los-huayra/la-noche-sin-ti/"
+    },
+    "12921": {
+        "posicao": 24,
+        "nome": "All I Want For Christmas Is You",
+        "artista": "Mariah Carey",
+        "url": "https://www.cifraclub.com/mariah-carey/all-want-for-christmas-is-you/"
+    },
+    "1420": {
+        "posicao": 25,
+        "nome": "Wonderwall",
+        "artista": "Oasis",
+        "url": "https://www.cifraclub.com/oasis/wonderwall/"
+    },
+    "648777": {
+        "posicao": 26,
+        "nome": "Eterno Amor",
+        "artista": "Los Manseros Santiagueños",
+        "url": "https://www.cifraclub.com/los-manseros-santiagueos/eterno-amor/"
+    },
+    "3104876": {
+        "posicao": 27,
+        "nome": "Quiero Conocer a Jesús (Yeshua) / Nuestro Dios (part. Sofía Mancipe)",
+        "artista": "Generación 12",
+        "url": "https://www.cifraclub.com/generacion-12/quiero-conocer-a-jesus-yeshua-nuestro-dios-part-sofia-mancipe/"
+    },
+    "99294": {
+        "posicao": 28,
+        "nome": "Last Christmas",
+        "artista": "Wham!",
+        "url": "https://www.cifraclub.com/wham/last-christmas/"
+    },
+    "3159433": {
+        "posicao": 29,
+        "nome": "Es Él (part. Marcos Brunet)",
+        "artista": "Felipe S. Santos",
+        "url": "https://www.cifraclub.com/felipe-s-santos/es-el-part-marcos-brunet/"
+    },
+    "41631": {
+        "posicao": 30,
+        "nome": "La Flaca",
+        "artista": "Jarabe de Palo",
+        "url": "https://www.cifraclub.com/jarabe-de-palo/la-flaca/"
+    },
+    "42114": {
+        "posicao": 31,
+        "nome": "De Música Ligera",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/de-musica-ligera/"
+    },
+    "590198": {
+        "posicao": 32,
+        "nome": "Angeles cantando están",
+        "artista": "Ingrid Rosario",
+        "url": "https://www.cifraclub.com/ingrid-rosario/angeles-cantando-estan/"
+    },
+    "11084": {
+        "posicao": 33,
+        "nome": "En El Muelle de San Blas",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/en-el-muelle-de-san-blas/"
+    },
+    "855": {
+        "posicao": 34,
+        "nome": "Hotel California",
+        "artista": "Eagles",
+        "url": "https://www.cifraclub.com/the-eagles/hotel-california/"
+    },
+    "271566": {
+        "posicao": 35,
+        "nome": "Al Que Está Sentado En El Trono",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/al-que-esta-sentado-en-el-trono/"
+    },
+    "5690": {
+        "posicao": 36,
+        "nome": "Corazón Partio",
+        "artista": "Alejandro Sanz",
+        "url": "https://www.cifraclub.com/alejandro-sanz/corazon-partio/"
+    },
+    "463134": {
+        "posicao": 37,
+        "nome": "Zamba Para Olvidar",
+        "artista": "Abel Pintos",
+        "url": "https://www.cifraclub.com/abel-pintos/zamba-para-olvidar/"
+    },
+    "466209": {
+        "posicao": 38,
+        "nome": "Fuentes de Ortiz",
+        "artista": "Ed Maverick",
+        "url": "https://www.cifraclub.com/ed-maverick/fuentes-de-ortiz/"
+    },
+    "398371": {
+        "posicao": 39,
+        "nome": "Por Mil Noches",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/por-mil-noches/"
+    },
+    "438182": {
+        "posicao": 40,
+        "nome": "Mi Historia Entre Tus Dedos",
+        "artista": "Gianluca Grignani",
+        "url": "https://www.cifraclub.com/gianluca-grignani/mi-historia-entre-tus-dedos/"
+    },
+    "185255": {
+        "posicao": 41,
+        "nome": "Dulce Jesus Mio",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/dulce-jesus-mio/"
+    },
+    "367278": {
+        "posicao": 42,
+        "nome": "Mil Horas",
+        "artista": "Los Abuelos de La Nada",
+        "url": "https://www.cifraclub.com/los-abuelos-de-la-nada/mil-horas/"
+    },
+    "54559": {
+        "posicao": 43,
+        "nome": "Tu Cárcel",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/tu-carcel/"
+    },
+    "1529": {
+        "posicao": 44,
+        "nome": "Wish You Were Here",
+        "artista": "Pink Floyd",
+        "url": "https://www.cifraclub.com/pink-floyd/wish-you-were-here/"
+    },
+    "468": {
+        "posicao": 45,
+        "nome": "Hey Jude",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/hey-jude/"
+    },
+    "398123": {
+        "posicao": 46,
+        "nome": "Dueles",
+        "artista": "Jesse & Joy",
+        "url": "https://www.cifraclub.com/jesse-joy/dueles/"
+    },
+    "328123": {
+        "posicao": 47,
+        "nome": "Digno",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/digno/"
+    },
+    "433564": {
+        "posicao": 48,
+        "nome": "Gracia Sublime Es",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/gracia-sublime-es/"
+    },
+    "48946": {
+        "posicao": 49,
+        "nome": "Que Lloro",
+        "artista": "Sin Bandera",
+        "url": "https://www.cifraclub.com/sin-bandera/que-lloro/"
+    },
+    "429651": {
+        "posicao": 50,
+        "nome": "Mi Buen Amor",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/mi-buen-amor/"
+    },
+    "594087": {
+        "posicao": 51,
+        "nome": "Tutaina",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/tutaina/"
+    },
+    "167125": {
+        "posicao": 52,
+        "nome": "Seminare",
+        "artista": "Serú Girán",
+        "url": "https://www.cifraclub.com/seru-giran/seminare/"
+    },
+    "43939": {
+        "posicao": 53,
+        "nome": "Mujer Amante",
+        "artista": "Rata Blanca",
+        "url": "https://www.cifraclub.com/rata-blanca/mujer-amante/"
+    },
+    "6802": {
+        "posicao": 54,
+        "nome": "Can't Help Falling In Love",
+        "artista": "Elvis Presley",
+        "url": "https://www.cifraclub.com/elvis-presley/cant-help-falling-in-love/"
+    },
+    "29357": {
+        "posicao": 55,
+        "nome": "Tu Fidelidad",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/tu-fidelidad/"
+    },
+    "3266453": {
+        "posicao": 56,
+        "nome": "Luciérnagas (Part. Silvio Rodríguez)",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/luciernagas-part-silvio-rodriguez/"
+    },
+    "619455": {
+        "posicao": 57,
+        "nome": "Al mundo paz",
+        "artista": "Job Gonzalez",
+        "url": "https://www.cifraclub.com/job-gonzalez/al-mundo-paz/"
+    },
+    "704755": {
+        "posicao": 58,
+        "nome": "Al mundo paz / hay libertad",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/al-mundo-paz-hay-libertad/"
+    },
+    "599386": {
+        "posicao": 59,
+        "nome": "San Lucas",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/san-lucas/"
+    },
+    "61468": {
+        "posicao": 60,
+        "nome": "Crimen",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/crimen/"
+    },
+    "432500": {
+        "posicao": 61,
+        "nome": "Snowman",
+        "artista": "Sia",
+        "url": "https://www.cifraclub.com/sia/snowman/"
+    },
+    "815": {
+        "posicao": 62,
+        "nome": "Have You Ever Seen The Rain",
+        "artista": "Creedence Clearwater Revival",
+        "url": "https://www.cifraclub.com/creedence-clearwater-revival/have-you-ever-seen-the-rain/"
+    },
+    "27549": {
+        "posicao": 63,
+        "nome": "Gracias",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/gracias/"
+    },
+    "71045": {
+        "posicao": 64,
+        "nome": "Nunca Quise",
+        "artista": "Intoxicados",
+        "url": "https://www.cifraclub.com/intoxicados/nunca-quise/"
+    },
+    "313646": {
+        "posicao": 65,
+        "nome": "Cuán Grande Es Dios",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/cuan-grande-es-dios/"
+    },
+    "247012": {
+        "posicao": 66,
+        "nome": "Luna",
+        "artista": "Zoé",
+        "url": "https://www.cifraclub.com/zoe/luna/"
+    },
+    "20139": {
+        "posicao": 67,
+        "nome": "Hallelujah",
+        "artista": "Leonard Cohen",
+        "url": "https://www.cifraclub.com/leonard-cohen/hallelujah/"
+    },
+    "5706": {
+        "posicao": 68,
+        "nome": "Amiga Mía",
+        "artista": "Alejandro Sanz",
+        "url": "https://www.cifraclub.com/alejandro-sanz/amiga-mia/"
+    },
+    "594079": {
+        "posicao": 69,
+        "nome": "Rodolfo El Reno",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/rodolfo-el-reno/"
+    },
+    "504232": {
+        "posicao": 70,
+        "nome": "Doma",
+        "artista": "Jósean Log",
+        "url": "https://www.cifraclub.com/josean-log/doma/"
+    },
+    "505470": {
+        "posicao": 71,
+        "nome": "Tu Misterioso Alguien",
+        "artista": "Miranda!",
+        "url": "https://www.cifraclub.com/miranda/tu-misterioso-alguien/"
+    },
+    "123738": {
+        "posicao": 72,
+        "nome": "Te Quiero",
+        "artista": "Hombres G",
+        "url": "https://www.cifraclub.com/hombres-g/te-quiero/"
+    },
+    "159903": {
+        "posicao": 73,
+        "nome": "Jingle Bell Rock",
+        "artista": "Bobby Helms",
+        "url": "https://www.cifraclub.com/bobby-helms/jingle-bell-rock/"
+    },
+    "4135": {
+        "posicao": 74,
+        "nome": "Zombie",
+        "artista": "The Cranberries",
+        "url": "https://www.cifraclub.com/the-cranberries/zombie/"
+    },
+    "410375": {
+        "posicao": 75,
+        "nome": "Perfect",
+        "artista": "Ed Sheeran",
+        "url": "https://www.cifraclub.com/ed-sheeran/perfect/"
+    },
+    "473486": {
+        "posicao": 76,
+        "nome": "Hosanna",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/hossana/"
+    },
+    "470201": {
+        "posicao": 77,
+        "nome": "Tus Cuerdas De Amor (part. Lowsan Melgar)",
+        "artista": "Julio Melgar",
+        "url": "https://www.cifraclub.com/julio-melgar/cuerdas-de-amor/"
+    },
+    "75704": {
+        "posicao": 78,
+        "nome": "Eres",
+        "artista": "Café Tacvba",
+        "url": "https://www.cifraclub.com/cafe-tacuba/eres/"
+    },
+    "165990": {
+        "posicao": 79,
+        "nome": "Let It Be",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/let-it-be/"
+    },
+    "937": {
+        "posicao": 80,
+        "nome": "Sweet Child O' Mine",
+        "artista": "Guns N' Roses",
+        "url": "https://www.cifraclub.com/guns-n-roses/sweet-child-omine/"
+    },
+    "447371": {
+        "posicao": 81,
+        "nome": "Como Eran Las Cosas",
+        "artista": "Babasónicos",
+        "url": "https://www.cifraclub.com/babasonicos/como-eran-las-cosas/"
+    },
+    "33424": {
+        "posicao": 82,
+        "nome": "Arrancacorazones",
+        "artista": "Attaque 77",
+        "url": "https://www.cifraclub.com/attaque-77/arrancacorazones/"
+    },
+    "594040": {
+        "posicao": 83,
+        "nome": "Hacia Belén va una burra",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/hacia-belen-va-una-burra/"
+    },
+    "380999": {
+        "posicao": 84,
+        "nome": "Hasta La Raíz",
+        "artista": "Natalia Lafourcade",
+        "url": "https://www.cifraclub.com/natalia-lafourcade/hasta-la-raiz/"
+    },
+    "3105758": {
+        "posicao": 85,
+        "nome": "Seguir Viviendo Sin Tu Amor",
+        "artista": "Luis Alberto Spinetta",
+        "url": "https://www.cifraclub.com/luis-alberto-spinetta/seguir-viviendo-sin-tu-amor/"
+    },
+    "42119": {
+        "posicao": 86,
+        "nome": "Trátame Suavemente",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/tratame-suavemente/"
+    },
+    "316299": {
+        "posicao": 87,
+        "nome": "Do I Wanna Know",
+        "artista": "Arctic Monkeys",
+        "url": "https://www.cifraclub.com/arctic-monkeys/do-i-wanna-know/"
+    },
+    "3382663": {
+        "posicao": 88,
+        "nome": "the cure",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/the-cure/"
+    },
+    "594101": {
+        "posicao": 89,
+        "nome": "Ven a cantar",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/ven-a-cantar/"
+    },
+    "729741": {
+        "posicao": 90,
+        "nome": "Pensamientos",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/pensamientos/"
+    },
+    "48502": {
+        "posicao": 91,
+        "nome": "Así Fué",
+        "artista": "Juan Gabriel",
+        "url": "https://www.cifraclub.com/juan-gabriel/asi-fue/"
+    },
+    "478662": {
+        "posicao": 92,
+        "nome": "Creo",
+        "artista": "Callejeros",
+        "url": "https://www.cifraclub.com/callejeros/creo/"
+    },
+    "211232": {
+        "posicao": 93,
+        "nome": "Canción Para Mi Muerte",
+        "artista": "Sui Generis",
+        "url": "https://www.cifraclub.com/sui-generis/cancion-para-mi-muerte/"
+    },
+    "787": {
+        "posicao": 94,
+        "nome": "Yellow",
+        "artista": "Coldplay",
+        "url": "https://www.cifraclub.com/coldplay/yellow/"
+    },
+    "463": {
+        "posicao": 95,
+        "nome": "Yesterday",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/yesterday/"
+    },
+    "485349": {
+        "posicao": 96,
+        "nome": "Vámonos a Marte",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/vamonos-a-marte/"
+    },
+    "3302364": {
+        "posicao": 97,
+        "nome": "La Marimorena",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/la-marimorena/"
+    },
+    "474458": {
+        "posicao": 98,
+        "nome": "Colapso",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/colapso/"
+    },
+    "37338": {
+        "posicao": 99,
+        "nome": "Un Beso Y Una Flor",
+        "artista": "Nino Bravo",
+        "url": "https://www.cifraclub.com/nino-bravo/un-beso-una-flor/"
+    },
+    "626407": {
+        "posicao": 100,
+        "nome": "La Gata Bajo La Lluvia",
+        "artista": "Rocío Durcal",
+        "url": "https://www.cifraclub.com/rocio-durcal/la-gata-bajo-la-lluvia/"
+    },
+    "613805": {
+        "posicao": 101,
+        "nome": "Venid y adoremos",
+        "artista": "Banda Horizonte",
+        "url": "https://www.cifraclub.com/banda-horizonte/venid-y-adoremos/"
+    },
+    "3212168": {
+        "posicao": 102,
+        "nome": "COQUETA (part. Grupo Frontera)",
+        "artista": "Fuerza Regida",
+        "url": "https://www.cifraclub.com/fuerza-regida/coqueta-part-grupo-frontera/"
+    },
+    "374947": {
+        "posicao": 103,
+        "nome": "No Hay Lugar Mas Grande",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/no-hay-lugar-mas-grande/"
+    },
+    "696486": {
+        "posicao": 104,
+        "nome": "Cumpleaños Feliz",
+        "artista": "Canciones Populares",
+        "url": "https://www.cifraclub.com/canciones-populares/cumpleanos-feliz/"
+    },
+    "469": {
+        "posicao": 105,
+        "nome": "Something",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/something/"
+    },
+    "3133254": {
+        "posicao": 106,
+        "nome": "Yo Ya No Soy El Mismo",
+        "artista": "Alex Márquez",
+        "url": "https://www.cifraclub.com/alex-marquez/yo-ya-no-soy-el-mismo/"
+    },
+    "330108": {
+        "posicao": 107,
+        "nome": "No Te Apartes de Mi",
+        "artista": "Vicentico",
+        "url": "https://www.cifraclub.com/vicentico/no-te-apartes-de-mi/"
+    },
+    "3458693": {
+        "posicao": 108,
+        "nome": "Ocarina",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/ocarina/"
+    },
+    "1194": {
+        "posicao": 109,
+        "nome": "Nothing Else Matters",
+        "artista": "Metallica",
+        "url": "https://www.cifraclub.com/metallica/nothing-else-matters/"
+    },
+    "650315": {
+        "posicao": 110,
+        "nome": "Venid fieles todos",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/venid-fieles-todos/"
+    },
+    "434131": {
+        "posicao": 111,
+        "nome": "Saturno",
+        "artista": "Pablo Alborán",
+        "url": "https://www.cifraclub.com/pablo-alboran/saturno/"
+    },
+    "3458681": {
+        "posicao": 112,
+        "nome": "Tumbas Del Ayer",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/tumbas-del-ayer/"
+    },
+    "594076": {
+        "posicao": 113,
+        "nome": "Salve Reina y Madre",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/salve-reina-y-madre/"
+    },
+    "457037": {
+        "posicao": 114,
+        "nome": "Hermoso Nombre",
+        "artista": "Hillsong en Español",
+        "url": "https://www.cifraclub.com/hillsong-en-espaol/hermoso-nombre/"
+    },
+    "3444021": {
+        "posicao": 115,
+        "nome": "Volver a Comenzar (Part. Macha Y El Bloque Depresivo)",
+        "artista": "Kidd Voodoo",
+        "url": "https://www.cifraclub.com/kidd-voodoo/volver-a-comenzar-part-macha-y-el-bloque-depresivo/"
+    },
+    "51192": {
+        "posicao": 116,
+        "nome": "Rezo Por Vos",
+        "artista": "Charly García",
+        "url": "https://www.cifraclub.com/charly-garcia/rezo-por-vos/"
+    },
+    "3390727": {
+        "posicao": 117,
+        "nome": "cigarette smoke",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/cigarette-smoke/"
+    },
+    "308721": {
+        "posicao": 118,
+        "nome": "A Las Nueve",
+        "artista": "No Te Va Gustar",
+        "url": "https://www.cifraclub.com/no-te-va-gustar/a-las-nueve/"
+    },
+    "340904": {
+        "posicao": 119,
+        "nome": "Riptide",
+        "artista": "Vance Joy",
+        "url": "https://www.cifraclub.com/vance-joy/riptide/"
+    },
+    "118085": {
+        "posicao": 120,
+        "nome": "Francés Limón",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/frances-limon/"
+    },
+    "593974": {
+        "posicao": 121,
+        "nome": "Campanas de Belén",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/campanas-de-belen/"
+    },
+    "39784": {
+        "posicao": 122,
+        "nome": "Tan Solo",
+        "artista": "Los Piojos",
+        "url": "https://www.cifraclub.com/los-piojos/tan-solo/"
+    },
+    "54670": {
+        "posicao": 123,
+        "nome": "11 y 6",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/11-6/"
+    },
+    "60274": {
+        "posicao": 124,
+        "nome": "Devuélveme A Mi Chica",
+        "artista": "Hombres G",
+        "url": "https://www.cifraclub.com/hombres-g/devuelveme-mi-chica/"
+    },
+    "303513": {
+        "posicao": 125,
+        "nome": "When I Was Your Man",
+        "artista": "Bruno Mars",
+        "url": "https://www.cifraclub.com/bruno-mars/when-i-was-your-man/"
+    },
+    "29074": {
+        "posicao": 126,
+        "nome": "Día de Enero",
+        "artista": "Shakira",
+        "url": "https://www.cifraclub.com/shakira/dia-de-enero/"
+    },
+    "408728": {
+        "posicao": 127,
+        "nome": "Amor Completo",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/amor-completo/"
+    },
+    "598469": {
+        "posicao": 128,
+        "nome": "Si Te Vas...",
+        "artista": "Extremoduro",
+        "url": "https://www.cifraclub.com/extremoduro/si-te-vas/"
+    },
+    "1416": {
+        "posicao": 129,
+        "nome": "Don't Look Back In Anger",
+        "artista": "Oasis",
+        "url": "https://www.cifraclub.com/oasis/dont-look-back-in-anger/"
+    },
+    "21134": {
+        "posicao": 130,
+        "nome": "Somewhere Only We Know",
+        "artista": "Keane",
+        "url": "https://www.cifraclub.com/keane/somewhere-only-we-know/"
+    },
+    "1249": {
+        "posicao": 131,
+        "nome": "Come As You Are",
+        "artista": "Nirvana",
+        "url": "https://www.cifraclub.com/nirvana/come-as-you-are/"
+    },
+    "3116515": {
+        "posicao": 132,
+        "nome": "Me Va a Costar",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/me-va-a-costar/"
+    },
+    "3117273": {
+        "posicao": 133,
+        "nome": "Nos Ha Nacido Un Niño / Abre Mis Ojos / Tú Eres Santo (Prínicpe de Paz)",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/nos-ha-nacido-un-nino-abre-mis-ojos-tu-eres-santo-prinicpe-de-paz/"
+    },
+    "74075": {
+        "posicao": 134,
+        "nome": "Limón Y Sal",
+        "artista": "Julieta Venegas",
+        "url": "https://www.cifraclub.com/venegas-julieta/limon-sal/"
+    },
+    "71025": {
+        "posicao": 135,
+        "nome": "Caraluna",
+        "artista": "Bacilos",
+        "url": "https://www.cifraclub.com/bacilos/caraluna/"
+    },
+    "630257": {
+        "posicao": 136,
+        "nome": "Piel Canela",
+        "artista": "Los Panchos",
+        "url": "https://www.cifraclub.com/trio-los-panchos/piel-canela/"
+    },
+    "686479": {
+        "posicao": 137,
+        "nome": "Cuan Grande Es El",
+        "artista": "Cristal Lewis",
+        "url": "https://www.cifraclub.com/cristal-lewis/cuan-grande-es-el/"
+    },
+    "400853": {
+        "posicao": 138,
+        "nome": "Creo En Ti",
+        "artista": "Julio Melgar",
+        "url": "https://www.cifraclub.com/julio-melgar/creo-en-ti/"
+    },
+    "261452": {
+        "posicao": 139,
+        "nome": "Un Pacto",
+        "artista": "Bersuit Vergarabat",
+        "url": "https://www.cifraclub.com/bersuit-vergarabat/un-pacto-para-vivir/"
+    },
+    "9385": {
+        "posicao": 140,
+        "nome": "Rayando El Sol",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/rayando-el-sol/"
+    },
+    "664081": {
+        "posicao": 141,
+        "nome": "Los Continentales",
+        "artista": "Chico Trujillo",
+        "url": "https://www.cifraclub.com/chico-trujillo/los-continentales/"
+    },
+    "396218": {
+        "posicao": 142,
+        "nome": "Hay Libertad",
+        "artista": "Art Aguilera",
+        "url": "https://www.cifraclub.com/art-aguilera/hay-libertad/"
+    },
+    "6817": {
+        "posicao": 143,
+        "nome": "What's Up",
+        "artista": "4 Non Blondes",
+        "url": "https://www.cifraclub.com/4-non-blondes/whats-up/"
+    },
+    "52842": {
+        "posicao": 144,
+        "nome": "La Nave Del Olvido",
+        "artista": "José José",
+        "url": "https://www.cifraclub.com/jose-jose/la-nave-del-olvido/"
+    },
+    "126139": {
+        "posicao": 145,
+        "nome": "19 Dias Y 500 Noches",
+        "artista": "Joaquín Sabina",
+        "url": "https://www.cifraclub.com/joaquin-sabina/19-dias-500-noches/"
+    },
+    "907": {
+        "posicao": 146,
+        "nome": "Iris",
+        "artista": "Goo Goo Dolls",
+        "url": "https://www.cifraclub.com/goo-goo-dolls/iris/"
+    },
+    "452076": {
+        "posicao": 147,
+        "nome": "Grande Y Fuerte",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/grande-y-fuerte/"
+    },
+    "3314780": {
+        "posicao": 148,
+        "nome": "Solo Hay Uno (Part. Enoc Parra)",
+        "artista": "Joel Rocco",
+        "url": "https://www.cifraclub.com/joel-rocco/solo-hay-uno/"
+    },
+    "593138": {
+        "posicao": 149,
+        "nome": "Las Mañanitas",
+        "artista": "Vicente Fernández",
+        "url": "https://www.cifraclub.com/vicente-fernandez/las-mananitas/"
+    },
+    "7069": {
+        "posicao": 150,
+        "nome": "Imagine",
+        "artista": "John Lennon",
+        "url": "https://www.cifraclub.com/john-lennon/imagine/"
+    },
+    "237990": {
+        "posicao": 151,
+        "nome": "Yo Quiero Mas de Ti",
+        "artista": "Jaime Murrell",
+        "url": "https://www.cifraclub.com/jaime-murrel/yo-quiero-mas-de-ti/"
+    },
+    "3129901": {
+        "posicao": 152,
+        "nome": "Alaba (part. Intimidad Worship)",
+        "artista": "Evan Craft",
+        "url": "https://www.cifraclub.com/evan-craft/alaba-part-intimidad-worship/"
+    },
+    "3116934": {
+        "posicao": 153,
+        "nome": "Nunca Lo Olvides",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/nunca-lo-olvides/"
+    },
+    "70709": {
+        "posicao": 154,
+        "nome": "Abre Mis Ojos Oh Cristo",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/abre-mis-ojos-oh-cristo/"
+    },
+    "3116489": {
+        "posicao": 155,
+        "nome": "M.A.I",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/m-a-i/"
+    },
+    "255634": {
+        "posicao": 156,
+        "nome": "Someone Like You",
+        "artista": "Adele",
+        "url": "https://www.cifraclub.com/adele/someone-like-you/"
+    },
+    "247083": {
+        "posicao": 157,
+        "nome": "Oración Del Remanso",
+        "artista": "Jorge Fandermole",
+        "url": "https://www.cifraclub.com/jorge-fandermole/oracion-del-remanso/"
+    },
+    "594038": {
+        "posicao": 158,
+        "nome": "Hoy Es Navidad",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/hoy-es-navidad/"
+    },
+    "314148": {
+        "posicao": 159,
+        "nome": "Vamos a Cantar",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/vamos-a-cantar/"
+    },
+    "173640": {
+        "posicao": 160,
+        "nome": "Soldadito Marinero",
+        "artista": "Fito & Fitipaldis",
+        "url": "https://www.cifraclub.com/fito-fitipaldis/soldadito-marinero-173640/"
+    },
+    "3304947": {
+        "posicao": 161,
+        "nome": "Ebrio de Amor",
+        "artista": "Efecto Elegante",
+        "url": "https://www.cifraclub.com/efecto-elegante/ebrio-de-amor/"
+    },
+    "56855": {
+        "posicao": 162,
+        "nome": "En La Ciudad de La Furia",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/en-la-ciudad-de-la-furia/"
+    },
+    "5482": {
+        "posicao": 163,
+        "nome": "Bohemian Rhapsody",
+        "artista": "Queen",
+        "url": "https://www.cifraclub.com/queen/bohemian-rhapsody/"
+    },
+    "397795": {
+        "posicao": 164,
+        "nome": "Indudablemente",
+        "artista": "Rescate",
+        "url": "https://www.cifraclub.com/rescate/indudablemente/"
+    },
+    "42406": {
+        "posicao": 165,
+        "nome": "Para No Verte Mas",
+        "artista": "La Mosca Tsé-Tsé",
+        "url": "https://www.cifraclub.com/la-mosca/para-no-verte-mas/"
+    },
+    "314150": {
+        "posicao": 166,
+        "nome": "Te Doy Gloria",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/te-doy-gloria/"
+    },
+    "410747": {
+        "posicao": 167,
+        "nome": "Agnus Dei",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/agnus-dei/"
+    },
+    "370987": {
+        "posicao": 168,
+        "nome": "Adeste Fideles",
+        "artista": "Luciano Pavarotti",
+        "url": "https://www.cifraclub.com/luciano-pavarotti/adeste-fideles/"
+    },
+    "438179": {
+        "posicao": 169,
+        "nome": "Por Amarte Así",
+        "artista": "Cristian Castro",
+        "url": "https://www.cifraclub.com/castro-cristian/por-amarte-asi/"
+    },
+    "8954": {
+        "posicao": 170,
+        "nome": "Stand By Me",
+        "artista": "Ben E. King",
+        "url": "https://www.cifraclub.com/king-ben-e/stand-by-me/"
+    },
+    "722534": {
+        "posicao": 171,
+        "nome": "Yahweh Se Manifestara",
+        "artista": "Oasis Ministry",
+        "url": "https://www.cifraclub.com/oasis-ministry/yahweh-se-manifestara/"
+    },
+    "313645": {
+        "posicao": 172,
+        "nome": "Cristo Yo Te Amo",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/cristo-yo-te-amo/"
+    },
+    "391158": {
+        "posicao": 173,
+        "nome": "Enciende Una Luz",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/enciende-una-luz/"
+    },
+    "287820": {
+        "posicao": 174,
+        "nome": "Fuiste Tú (Part. Gaby Moreno)",
+        "artista": "Ricardo Arjona",
+        "url": "https://www.cifraclub.com/arjona-ricardo/fuiste-tu/"
+    },
+    "3102646": {
+        "posicao": 175,
+        "nome": "Santo Es El Que Vive",
+        "artista": "Montesanto",
+        "url": "https://www.cifraclub.com/montesanto/santo-es-el-que-vive/"
+    },
+    "739929": {
+        "posicao": 176,
+        "nome": "Te Quiero Tanto",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/te-quiero-tanto/"
+    },
+    "247962": {
+        "posicao": 177,
+        "nome": "Vine a Adorarte",
+        "artista": "Marcela Gandara",
+        "url": "https://www.cifraclub.com/marcela-gandara/vine-adorarte/"
+    },
+    "654341": {
+        "posicao": 178,
+        "nome": "Alma Misionera",
+        "artista": "Canciones Religiosas",
+        "url": "https://www.cifraclub.com/canciones-religiosas/alma-misionera/"
+    },
+    "432620": {
+        "posicao": 179,
+        "nome": "Tú Jardín Con Enanitos",
+        "artista": "Melendi",
+        "url": "https://www.cifraclub.com/melendi/tu-jardin-con-enanitos/"
+    },
+    "10924": {
+        "posicao": 180,
+        "nome": "Like a Stone",
+        "artista": "Audioslave",
+        "url": "https://www.cifraclub.com/audioslave/like-stone/"
+    },
+    "48854": {
+        "posicao": 181,
+        "nome": "Y Cómo Es El?",
+        "artista": "José Luis Perales",
+        "url": "https://www.cifraclub.com/jose-luis-perales/y-como-es-el/"
+    },
+    "595785": {
+        "posicao": 182,
+        "nome": "La Bendición",
+        "artista": "Elevation Worship",
+        "url": "https://www.cifraclub.com/elevation-worship/la-bendicion/"
+    },
+    "457953": {
+        "posicao": 183,
+        "nome": "Shallow (feat. Bradley Cooper)",
+        "artista": "Lady Gaga",
+        "url": "https://www.cifraclub.com/lady-gaga/shallow/"
+    },
+    "3321033": {
+        "posicao": 184,
+        "nome": "Solifican12",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/solifican12/"
+    },
+    "665497": {
+        "posicao": 185,
+        "nome": "Digno de Adorar",
+        "artista": "Conquistando Fronteras",
+        "url": "https://www.cifraclub.com/conquistando-fronteras/eres-digno-de-adorar/"
+    },
+    "438672": {
+        "posicao": 186,
+        "nome": "No Hay Nadie Más",
+        "artista": "Sebastian Yatra",
+        "url": "https://www.cifraclub.com/sebastian-yatra/no-hay-nadie-mas/"
+    },
+    "432815": {
+        "posicao": 187,
+        "nome": "Cae El Sol",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/cae-el-sol/"
+    },
+    "402223": {
+        "posicao": 188,
+        "nome": "Cicatrices",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/cicatrices/"
+    },
+    "57813": {
+        "posicao": 189,
+        "nome": "Pasos Al Costado",
+        "artista": "Turf",
+        "url": "https://www.cifraclub.com/turf/pasos-al-costado/"
+    },
+    "446427": {
+        "posicao": 190,
+        "nome": "Te Amo Y Más",
+        "artista": "Diego Luna",
+        "url": "https://www.cifraclub.com/diego-luna/te-amo-y-mas/"
+    },
+    "1287": {
+        "posicao": 191,
+        "nome": "The Man Who Sold The World",
+        "artista": "Nirvana",
+        "url": "https://www.cifraclub.com/nirvana/the-man-who-sold-the-world/"
+    },
+    "594946": {
+        "posicao": 192,
+        "nome": "Ven a mi casa esta navidad",
+        "artista": "Voz Veis",
+        "url": "https://www.cifraclub.com/vos-veis/ven-a-mi-casa-esta-navidad/"
+    },
+    "38687": {
+        "posicao": 193,
+        "nome": "Balada Del Diablo Y La Muerte",
+        "artista": "La Renga",
+        "url": "https://www.cifraclub.com/la-renga/la-balada-del-diablo-la-muerte/"
+    },
+    "49381": {
+        "posicao": 194,
+        "nome": "Yo Quisiera",
+        "artista": "Reik",
+        "url": "https://www.cifraclub.com/reik/yo-quisiera/"
+    },
+    "3133416": {
+        "posicao": 195,
+        "nome": "Die With A Smile (feat. Bruno Mars)",
+        "artista": "Lady Gaga",
+        "url": "https://www.cifraclub.com/lady-gaga/die-with-a-smile-feat-bruno-mars/"
+    },
+    "54182": {
+        "posicao": 196,
+        "nome": "Como Camarón",
+        "artista": "Estopa",
+        "url": "https://www.cifraclub.com/estopa/como-camaron/"
+    },
+    "656167": {
+        "posicao": 197,
+        "nome": "Alaba a Dios",
+        "artista": "Danny Berrios",
+        "url": "https://www.cifraclub.com/danny-berrios/alaba-a-dios/"
+    },
+    "437737": {
+        "posicao": 198,
+        "nome": "Si Te Tengo a Ti, Lo Tengo Todo",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/se-te-tengo-a-ti/"
+    },
+    "472711": {
+        "posicao": 199,
+        "nome": "Me Gusta",
+        "artista": "Ciro y los Persas",
+        "url": "https://www.cifraclub.com/ciro-los-persas/me-gusta/"
+    },
+    "3241225": {
+        "posicao": 200,
+        "nome": "Como David (Part. Jairo High)",
+        "artista": "Montesanto",
+        "url": "https://www.cifraclub.com/montesanto/como-david/"
+    },
+    "158962": {
+        "posicao": 201,
+        "nome": "Té Para Tres",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/te-para-tres/"
+    },
+    "416664": {
+        "posicao": 202,
+        "nome": "Si Tú Me Quisieras",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/si-tu-me-quisieras/"
+    },
+    "43710": {
+        "posicao": 203,
+        "nome": "Rosas",
+        "artista": "La Oreja de Van Gogh",
+        "url": "https://www.cifraclub.com/la-oreja-de-van-gogh-musicas/rosas/"
+    },
+    "615772": {
+        "posicao": 204,
+        "nome": "Desvelado",
+        "artista": "Bobby Pulido",
+        "url": "https://www.cifraclub.com/bobby-pulido/desvelado/"
+    },
+    "612872": {
+        "posicao": 205,
+        "nome": "Santa Claus llegó a la ciudad",
+        "artista": "Luis Miguel",
+        "url": "https://www.cifraclub.com/luis-miguel/santa-claus-llego-a-la-ciudad/"
+    },
+    "593963": {
+        "posicao": 206,
+        "nome": "Anton Tiruliru Liru",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/anton-tiruliru-liru/"
+    },
+    "605786": {
+        "posicao": 207,
+        "nome": "Obsesionario en La Mayor",
+        "artista": "Tan Bionica",
+        "url": "https://www.cifraclub.com/tan-bionica/obsesionario-en-la-mayor/"
+    },
+    "4880": {
+        "posicao": 208,
+        "nome": "Back In Black",
+        "artista": "AC/DC",
+        "url": "https://www.cifraclub.com/ac-dc/back-in-black/"
+    },
+    "3435421": {
+        "posicao": 209,
+        "nome": "Bondadoso Dios",
+        "artista": "Barak",
+        "url": "https://www.cifraclub.com/barak/bondadoso-dios/"
+    },
+    "85006": {
+        "posicao": 210,
+        "nome": "Fuego",
+        "artista": "Intoxicados",
+        "url": "https://www.cifraclub.com/intoxicados/fuego/"
+    },
+    "5233": {
+        "posicao": 211,
+        "nome": "Linger",
+        "artista": "The Cranberries",
+        "url": "https://www.cifraclub.com/the-cranberries/linger/"
+    },
+    "423002": {
+        "posicao": 212,
+        "nome": "And I Love Her",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/and-i-love-her/"
+    },
+    "1472": {
+        "posicao": 213,
+        "nome": "Black",
+        "artista": "Pearl Jam",
+        "url": "https://www.cifraclub.com/pearl-jam/black/"
+    },
+    "479213": {
+        "posicao": 214,
+        "nome": "Ya No Soy Esclavo",
+        "artista": "Julio Melgar",
+        "url": "https://www.cifraclub.com/julio-melgar/ya-no-soy-esclavo/"
+    },
+    "3139673": {
+        "posicao": 215,
+        "nome": "Quién Más (part. Waleska Morales)",
+        "artista": "Gateway Worship Español",
+        "url": "https://www.cifraclub.com/gateway-worship-espanol/quien-mas/"
+    },
+    "712552": {
+        "posicao": 216,
+        "nome": "Encuentro Con Un Ángel Amateur",
+        "artista": "Indio Solari",
+        "url": "https://www.cifraclub.com/indio-solari/encuentro-con-un-angel-amateur/"
+    },
+    "3374007": {
+        "posicao": 217,
+        "nome": "El Nombre de Jesús",
+        "artista": "Elevation Worship",
+        "url": "https://www.cifraclub.com/elevation-worship/el-nombre-de-jesus/"
+    },
+    "4340": {
+        "posicao": 218,
+        "nome": "Sparks",
+        "artista": "Coldplay",
+        "url": "https://www.cifraclub.com/coldplay/sparks/"
+    },
+    "442464": {
+        "posicao": 219,
+        "nome": "Recuérdame",
+        "artista": "Disney",
+        "url": "https://www.cifraclub.com/disney/recuerdame/"
+    },
+    "3106579": {
+        "posicao": 220,
+        "nome": "Hermoso Momento",
+        "artista": "Kairo Worship",
+        "url": "https://www.cifraclub.com/kairo-worship/hermoso-momento/"
+    },
+    "510040": {
+        "posicao": 221,
+        "nome": "Enamorado Tuyo",
+        "artista": "El Cuarteto de Nos",
+        "url": "https://www.cifraclub.com/cuarteto-de-nos/enamorado-tuyo/"
+    },
+    "3125848": {
+        "posicao": 222,
+        "nome": "Amado de Mi Alma",
+        "artista": "Alex Márquez",
+        "url": "https://www.cifraclub.com/alex-marquez/amado-de-mi-alma/"
+    },
+    "588590": {
+        "posicao": 223,
+        "nome": "Si Tu Presencia Conmigo No Va (part. Marcos Yaroide)",
+        "artista": "Oasis Ministry",
+        "url": "https://www.cifraclub.com/oasis-ministry/si-tu-presencia-conmigo-no-va/"
+    },
+    "91361": {
+        "posicao": 224,
+        "nome": "Campanas En La Noche",
+        "artista": "Los Tipitos",
+        "url": "https://www.cifraclub.com/los-tipitos/campanas-en-la-noche/"
+    },
+    "169831": {
+        "posicao": 225,
+        "nome": "Renuévame",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/renuevame/"
+    },
+    "594046": {
+        "posicao": 226,
+        "nome": "La Mula",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/la-mula/"
+    },
+    "7064": {
+        "posicao": 227,
+        "nome": "Happy Xmas (War Is Over)",
+        "artista": "John Lennon",
+        "url": "https://www.cifraclub.com/john-lennon/happy-xmas-war-is-over/"
+    },
+    "3137800": {
+        "posicao": 228,
+        "nome": "Amiga",
+        "artista": "Macha y El Bloque Depresivo",
+        "url": "https://www.cifraclub.com/bloque-depresivo/amiga/"
+    },
+    "335407": {
+        "posicao": 229,
+        "nome": "Aleluya",
+        "artista": "Centro Mundial de Avivamiento",
+        "url": "https://www.cifraclub.com/centro-mundial-de-avivamiento/aleluya/"
+    },
+    "630150": {
+        "posicao": 230,
+        "nome": "Contigo",
+        "artista": "Los Panchos",
+        "url": "https://www.cifraclub.com/trio-los-panchos/contigo/"
+    },
+    "3278290": {
+        "posicao": 231,
+        "nome": "SUPERESTRELLA",
+        "artista": "Aitana",
+        "url": "https://www.cifraclub.com/aitana/superestrella/"
+    },
+    "446588": {
+        "posicao": 232,
+        "nome": "El Triste",
+        "artista": "José José",
+        "url": "https://www.cifraclub.com/jose-jose/el-triste/"
+    },
+    "6899": {
+        "posicao": 233,
+        "nome": "Boys Don't Cry",
+        "artista": "The Cure",
+        "url": "https://www.cifraclub.com/the-cure/boys-dont-cry/"
+    },
+    "299300": {
+        "posicao": 234,
+        "nome": "Un Monton de Estrellas",
+        "artista": "Polo Montañez",
+        "url": "https://www.cifraclub.com/polo-montaez/un-monton-de-estrellas/"
+    },
+    "595138": {
+        "posicao": 235,
+        "nome": "Ropa De Bazar",
+        "artista": "Ed Maverick",
+        "url": "https://www.cifraclub.com/ed-maverick/ropa-de-bazar/"
+    },
+    "625731": {
+        "posicao": 236,
+        "nome": "Que bueno llegó la navidad",
+        "artista": "Ricardo Rodriguez",
+        "url": "https://www.cifraclub.com/ricardo-rodriguez/que-bueno-llego-la-navidad/"
+    },
+    "3441253": {
+        "posicao": 237,
+        "nome": "La Nieve (Original song from the film La Bola Negra)",
+        "artista": "Guitarricadelafuente",
+        "url": "https://www.cifraclub.com/guitarricadelafuente/la-nieve-original-song-from-the-film-la-bola-negra/"
+    },
+    "408139": {
+        "posicao": 238,
+        "nome": "Barro Tal Vez",
+        "artista": "Luis Alberto Spinetta",
+        "url": "https://www.cifraclub.com/luis-alberto-spinetta/barro-tal-vez/"
+    },
+    "1592": {
+        "posicao": 239,
+        "nome": "Losing My Religion",
+        "artista": "R.E.M.",
+        "url": "https://www.cifraclub.com/rem/losing-my-religion/"
+    },
+    "403682": {
+        "posicao": 240,
+        "nome": "La Carretera",
+        "artista": "Prince Royce",
+        "url": "https://www.cifraclub.com/prince-royce/la-carretera/"
+    },
+    "390352": {
+        "posicao": 241,
+        "nome": "Adiós",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/adios/"
+    },
+    "43657": {
+        "posicao": 242,
+        "nome": "Labios Compartidos",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/labios-compartidos/"
+    },
+    "35784": {
+        "posicao": 243,
+        "nome": "Alfonsina Y El Mar",
+        "artista": "Mercedes Sosa",
+        "url": "https://www.cifraclub.com/mercedes-sosa/alfonsina-el-mar/"
+    },
+    "3320618": {
+        "posicao": 244,
+        "nome": "Cuando El Agua Hirviendo",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/cuando-el-agua-hirviendo/"
+    },
+    "3447833": {
+        "posicao": 245,
+        "nome": "La Medalla (Part. Evaluna Montaner)",
+        "artista": "Camilo",
+        "url": "https://www.cifraclub.com/camilo-echeverry/la-medalla-part-evaluna-montaner/"
+    },
+    "430087": {
+        "posicao": 246,
+        "nome": "Al Estar Aquí",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/al-estar-aqui/"
+    },
+    "3140137": {
+        "posicao": 247,
+        "nome": "Se Oye Un Son En Alta Esfera",
+        "artista": "Jonathan y Sarah Jerez",
+        "url": "https://www.cifraclub.com/jonathan-y-sarah-jerez/se-oye-un-son-en-alta-esfera/"
+    },
+    "616390": {
+        "posicao": 248,
+        "nome": "Dama y Vagabundo",
+        "artista": "Bromas Aparte",
+        "url": "https://www.cifraclub.com/bromas-aparte/dama-y-vagabundo/"
+    },
+    "448007": {
+        "posicao": 249,
+        "nome": "Si No Te Hubieras Ido",
+        "artista": "Marco Antonio Solís",
+        "url": "https://www.cifraclub.com/marco-antonio-solis/si-no-te-hubieras-ido/"
+    },
+    "57281": {
+        "posicao": 250,
+        "nome": "Mi Viejo",
+        "artista": "Piero",
+        "url": "https://www.cifraclub.com/piero/mi-viejo/"
+    },
+    "954": {
+        "posicao": 251,
+        "nome": "Knockin' On Heaven's Door",
+        "artista": "Guns N' Roses",
+        "url": "https://www.cifraclub.com/guns-n-roses/knocking-on-heavens-door/"
+    },
+    "402546": {
+        "posicao": 252,
+        "nome": "Bajan",
+        "artista": "Luis Alberto Spinetta",
+        "url": "https://www.cifraclub.com/luis-alberto-spinetta/bajan/"
+    },
+    "12481": {
+        "posicao": 253,
+        "nome": "Wicked Game",
+        "artista": "Chris Isaak",
+        "url": "https://www.cifraclub.com/chris-isaak/wicked-game/"
+    },
+    "144903": {
+        "posicao": 254,
+        "nome": "Entre Canibales",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/entre-canibales/"
+    },
+    "4638": {
+        "posicao": 255,
+        "nome": "Jingle Bells",
+        "artista": "Natal",
+        "url": "https://www.cifraclub.com/natal/jingle-bells/"
+    },
+    "451623": {
+        "posicao": 256,
+        "nome": "Zamba de Amor En Vuelo",
+        "artista": "Tamara Castro",
+        "url": "https://www.cifraclub.com/tamara-castro/zamba-de-amor-en-vuelo/"
+    },
+    "67122": {
+        "posicao": 257,
+        "nome": "Algo Contigo",
+        "artista": "Vicentico",
+        "url": "https://www.cifraclub.com/vicentico/algo-contigo/"
+    },
+    "35402": {
+        "posicao": 258,
+        "nome": "Dios ha Sido Bueno",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/dios-ha-sido-bueno/"
+    },
+    "317797": {
+        "posicao": 259,
+        "nome": "Puente",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/puente/"
+    },
+    "314168": {
+        "posicao": 260,
+        "nome": "Perfume a Tus Pies",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/perfume-a-tus-pies/"
+    },
+    "3116513": {
+        "posicao": 261,
+        "nome": "Medley Coritos de Navidad",
+        "artista": "Maverick City Music",
+        "url": "https://www.cifraclub.com/maverick-city-music/medley-coritos-de-navidad/"
+    },
+    "8608": {
+        "posicao": 262,
+        "nome": "Mariposa Tecknicolor",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/mariposa-tecknicolor/"
+    },
+    "597583": {
+        "posicao": 263,
+        "nome": "Un hombre normal",
+        "artista": "Espinoza Paz",
+        "url": "https://www.cifraclub.com/espinoza-paz/un-hombre-normal/"
+    },
+    "3320438": {
+        "posicao": 264,
+        "nome": "Jangadero (Part. Mercedes Sosa)",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/jangadero-part-mercedes-sosa/"
+    },
+    "41509": {
+        "posicao": 265,
+        "nome": "Lover, You Should've Come Over",
+        "artista": "Jeff Buckley",
+        "url": "https://www.cifraclub.com/jeff-buckley/lover-you-shouldve-come-over/"
+    },
+    "626821": {
+        "posicao": 266,
+        "nome": "No Puedo Vivir Sin Tí",
+        "artista": "Los Ronaldos",
+        "url": "https://www.cifraclub.com/los-ronaldos/no-puedo-vivir-sin-ti/"
+    },
+    "704683": {
+        "posicao": 267,
+        "nome": "Santa la noche",
+        "artista": "Hillsong UNITED",
+        "url": "https://www.cifraclub.com/hillsong-united/santa-la-noche/"
+    },
+    "4732": {
+        "posicao": 268,
+        "nome": "Antología",
+        "artista": "Shakira",
+        "url": "https://www.cifraclub.com/shakira/antologia/"
+    },
+    "43036": {
+        "posicao": 269,
+        "nome": "Ojalá",
+        "artista": "Silvio Rodriguez",
+        "url": "https://www.cifraclub.com/silvio-rodriguez/ojala/"
+    },
+    "205170": {
+        "posicao": 270,
+        "nome": "Colgando En Tus Manos (Part. Marta Sanchez)",
+        "artista": "Carlos Baute",
+        "url": "https://www.cifraclub.com/carlos-baute/colgando-en-tus-manos/"
+    },
+    "67213": {
+        "posicao": 271,
+        "nome": "Persiana Americana",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/persiana-americana-67213/"
+    },
+    "3325827": {
+        "posicao": 272,
+        "nome": "Risk It All",
+        "artista": "Bruno Mars",
+        "url": "https://www.cifraclub.com/bruno-mars/risk-it-all/"
+    },
+    "469169": {
+        "posicao": 273,
+        "nome": "Amor Sin Condición",
+        "artista": "TWICE",
+        "url": "https://www.cifraclub.com/twice-musica/amor-sin-condicion/"
+    },
+    "433408": {
+        "posicao": 274,
+        "nome": "Como En El Cielo",
+        "artista": "Elevation Worship",
+        "url": "https://www.cifraclub.com/elevation-worship/como-en-el-cielo/"
+    },
+    "317765": {
+        "posicao": 275,
+        "nome": "Como Dijiste",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/como-dijiste/"
+    },
+    "617191": {
+        "posicao": 276,
+        "nome": "Ángel Para Un Final",
+        "artista": "Los Bunkers",
+        "url": "https://www.cifraclub.com/los-bunkers/angel-para-un-final/"
+    },
+    "948": {
+        "posicao": 277,
+        "nome": "November Rain",
+        "artista": "Guns N' Roses",
+        "url": "https://www.cifraclub.com/guns-n-roses/november-rain/"
+    },
+    "630645": {
+        "posicao": 278,
+        "nome": "Glorioso Día (part. Kristian Stanfill)",
+        "artista": "Passion",
+        "url": "https://www.cifraclub.com/passion/glorioso-dia/"
+    },
+    "157912": {
+        "posicao": 279,
+        "nome": "La Llave",
+        "artista": "Abel Pintos",
+        "url": "https://www.cifraclub.com/abel-pintos/la-llave/"
+    },
+    "594034": {
+        "posicao": 280,
+        "nome": "Gloria in excelsis deo",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/gloria-in-excelsis-deo/"
+    },
+    "2650": {
+        "posicao": 281,
+        "nome": "No Surprises",
+        "artista": "Radiohead",
+        "url": "https://www.cifraclub.com/radiohead/no-surprises/"
+    },
+    "685130": {
+        "posicao": 282,
+        "nome": "La Taleñita",
+        "artista": "Chaqueño Palavecino",
+        "url": "https://www.cifraclub.com/chaqueno-palavecino/la-talenita/"
+    },
+    "3273551": {
+        "posicao": 283,
+        "nome": "Como Un Pájaro",
+        "artista": "Silvana Estrada",
+        "url": "https://www.cifraclub.com/silvana-estrada/como-un-pajaro/"
+    },
+    "49859": {
+        "posicao": 284,
+        "nome": "Nuestro Juramento",
+        "artista": "Julio Jaramillo",
+        "url": "https://www.cifraclub.com/julio-jaramillo/nuestro-juramento/"
+    },
+    "432271": {
+        "posicao": 285,
+        "nome": "Besos En Guerra (feat. Juanes)",
+        "artista": "Morat",
+        "url": "https://www.cifraclub.com/morat/besos-en-guerra-feat-juanes/"
+    },
+    "195031": {
+        "posicao": 286,
+        "nome": "Stairway To Heaven",
+        "artista": "Led Zeppelin",
+        "url": "https://www.cifraclub.com/led-zeppelin/stairway-to-heaven/"
+    },
+    "3436243": {
+        "posicao": 287,
+        "nome": "Un Hogar Sin Ti (Part. Grupo Grace)",
+        "artista": "Emanuel Deliser",
+        "url": "https://www.cifraclub.com/emanuel-deliser/un-hogar-sin-ti/"
+    },
+    "43957": {
+        "posicao": 288,
+        "nome": "Spaghetti Del Rock",
+        "artista": "Divididos",
+        "url": "https://www.cifraclub.com/divididos/spaghetti-del-rock/"
+    },
+    "26772": {
+        "posicao": 289,
+        "nome": "House of The Rising Sun",
+        "artista": "The Animals",
+        "url": "https://www.cifraclub.com/the-animals/house-of-the-rising-sun/"
+    },
+    "73706": {
+        "posicao": 290,
+        "nome": "Quiero Levantar Mis Manos",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/quiero-levantar-mis-manos/"
+    },
+    "469624": {
+        "posicao": 291,
+        "nome": "Beso",
+        "artista": "Jósean Log",
+        "url": "https://www.cifraclub.com/josean-log/beso/"
+    },
+    "3400219": {
+        "posicao": 292,
+        "nome": "(Tu) El Único Rey",
+        "artista": "Hakuna Group Music",
+        "url": "https://www.cifraclub.com/hakuna-group-music/tu-el-unico-rey/"
+    },
+    "3126884": {
+        "posicao": 293,
+        "nome": "WILDFLOWER",
+        "artista": "Billie Eilish",
+        "url": "https://www.cifraclub.com/billie-eilish/wildflower/"
+    },
+    "711219": {
+        "posicao": 294,
+        "nome": "Deja Vu",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/deja-vu/"
+    },
+    "645206": {
+        "posicao": 295,
+        "nome": "Cancion Del Mariachi",
+        "artista": "Antonio Banderas",
+        "url": "https://www.cifraclub.com/antonio-banderas/cancion-del-mariachi/"
+    },
+    "21143": {
+        "posicao": 296,
+        "nome": "Oye Mi Amor",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/oye-mi-amor/"
+    },
+    "409923": {
+        "posicao": 297,
+        "nome": "El Dios Que Adoramos",
+        "artista": "Sovereign Grace Music",
+        "url": "https://www.cifraclub.com/sovereign-grace-music/el-dios-que-adoramos/"
+    },
+    "3446037": {
+        "posicao": 298,
+        "nome": "Agradecido Estoy",
+        "artista": "Evan Craft",
+        "url": "https://www.cifraclub.com/evan-craft/agradecido-estoy/"
+    },
+    "1246": {
+        "posicao": 299,
+        "nome": "Smells Like Teen Spirit",
+        "artista": "Nirvana",
+        "url": "https://www.cifraclub.com/nirvana/smells-like-teen-spirit/"
+    },
+    "3121839": {
+        "posicao": 300,
+        "nome": "Socorro",
+        "artista": "Un Corazón",
+        "url": "https://www.cifraclub.com/un-corazon/socorro/"
+    },
+    "476": {
+        "posicao": 301,
+        "nome": "Blackbird",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/blackbird/"
+    },
+    "649480": {
+        "posicao": 302,
+        "nome": "Navidad sin ti",
+        "artista": "Marco Antonio Solís",
+        "url": "https://www.cifraclub.com/marco-antonio-solis/navidad-sin-ti/"
+    },
+    "595780": {
+        "posicao": 303,
+        "nome": "Digno (Worthy)",
+        "artista": "Elevation Worship",
+        "url": "https://www.cifraclub.com/elevation-worship/digno/"
+    },
+    "626736": {
+        "posicao": 304,
+        "nome": "Ven a mi corazón oh Cristo",
+        "artista": "Rojo",
+        "url": "https://www.cifraclub.com/rojo/ven-a-mi-corazon-oh-cristo/"
+    },
+    "468018": {
+        "posicao": 305,
+        "nome": "Acurrucar",
+        "artista": "Ed Maverick",
+        "url": "https://www.cifraclub.com/ed-maverick/acurrucar/"
+    },
+    "630271": {
+        "posicao": 306,
+        "nome": "Sabor A Mí",
+        "artista": "Los Panchos",
+        "url": "https://www.cifraclub.com/trio-los-panchos/sabor-a-mi/"
+    },
+    "3390061": {
+        "posicao": 307,
+        "nome": "honeybee",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/honeybee/"
+    },
+    "22312": {
+        "posicao": 308,
+        "nome": "My Way",
+        "artista": "Frank Sinatra",
+        "url": "https://www.cifraclub.com/frank-sinatra/my-way/"
+    },
+    "593980": {
+        "posicao": 309,
+        "nome": "Cholito Jesús",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/cholito-jesus/"
+    },
+    "349351": {
+        "posicao": 310,
+        "nome": "De Gloria En Gloria",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/de-gloria-en-gloria/"
+    },
+    "594027": {
+        "posicao": 311,
+        "nome": "Feliz Navidad",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/feliz-navidad/"
+    },
+    "661419": {
+        "posicao": 312,
+        "nome": "Lagrimas de amor",
+        "artista": "Los Carabajal",
+        "url": "https://www.cifraclub.com/los-carabajal/lagrimas-de-amor/"
+    },
+    "437385": {
+        "posicao": 313,
+        "nome": "Levanto Mis Manos",
+        "artista": "Samuel Hernandez",
+        "url": "https://www.cifraclub.com/samuel-hernandez/levanto-mis-manos/"
+    },
+    "503331": {
+        "posicao": 314,
+        "nome": "Había Una Vez",
+        "artista": "Indio Solari",
+        "url": "https://www.cifraclub.com/indio-solari/habia-una-vez/"
+    },
+    "880": {
+        "posicao": 315,
+        "nome": "More Than Words",
+        "artista": "Extreme",
+        "url": "https://www.cifraclub.com/extreme/more-than-words/"
+    },
+    "403089": {
+        "posicao": 316,
+        "nome": "Blanca Navidad",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/blanca-navidad/"
+    },
+    "594103": {
+        "posicao": 317,
+        "nome": "Zagalillo",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/zagalillo/"
+    },
+    "185455": {
+        "posicao": 318,
+        "nome": "Bicho de Ciudad",
+        "artista": "Los Piojos",
+        "url": "https://www.cifraclub.com/los-piojos/bicho-de-ciudad/"
+    },
+    "631154": {
+        "posicao": 319,
+        "nome": "Un Ángel Para Tu Soledad",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/un-angel-para-tu-soledad/"
+    },
+    "50535": {
+        "posicao": 320,
+        "nome": "Hijo de La Luna",
+        "artista": "Mecano (ES)",
+        "url": "https://www.cifraclub.com/mecano/hijo-de-la-luna/"
+    },
+    "3138475": {
+        "posicao": 321,
+        "nome": "Tu Boda (part. Fuerza Regida)",
+        "artista": "Oscar Maydon",
+        "url": "https://www.cifraclub.com/oscar-maydon/tu-boda-part-fuerza-regida/"
+    },
+    "454637": {
+        "posicao": 322,
+        "nome": "Rocanroles Sin Destino",
+        "artista": "Callejeros",
+        "url": "https://www.cifraclub.com/callejeros/rocanroles-sin-destino/"
+    },
+    "4109": {
+        "posicao": 323,
+        "nome": "All My Loving",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/all-my-loving/"
+    },
+    "627569": {
+        "posicao": 324,
+        "nome": "Quién Va A Cantar",
+        "artista": "Rubén Rada",
+        "url": "https://www.cifraclub.com/ruben-rada/quien-va-a-cantar/"
+    },
+    "413630": {
+        "posicao": 325,
+        "nome": "Sign Of The Times",
+        "artista": "Harry Styles",
+        "url": "https://www.cifraclub.com/harry-styles/sign-of-the-times/"
+    },
+    "598440": {
+        "posicao": 326,
+        "nome": "La Vereda De La Puerta De Atrás",
+        "artista": "Extremoduro",
+        "url": "https://www.cifraclub.com/extremoduro/la-vereda-de-la-puerta-de-atras/"
+    },
+    "237934": {
+        "posicao": 327,
+        "nome": "Cien Años",
+        "artista": "Pedro Infante",
+        "url": "https://www.cifraclub.com/pedro-infante/cien-aos/"
+    },
+    "723932": {
+        "posicao": 328,
+        "nome": "Derramo El Perfume",
+        "artista": "Montesanto",
+        "url": "https://www.cifraclub.com/montesanto/derramo-el-perfume/"
+    },
+    "6746": {
+        "posicao": 329,
+        "nome": "My Sweet Lord",
+        "artista": "George Harrison",
+        "url": "https://www.cifraclub.com/george-harrison/my-sweet-lord/"
+    },
+    "299679": {
+        "posicao": 330,
+        "nome": "The End Of The World",
+        "artista": "Skeeter Davis",
+        "url": "https://www.cifraclub.com/skeeter-davis/the-end-of-the-world/"
+    },
+    "94370": {
+        "posicao": 331,
+        "nome": "Mientes Tan Bien",
+        "artista": "Sin Bandera",
+        "url": "https://www.cifraclub.com/sin-bandera/mientes-tan-bien/"
+    },
+    "41802": {
+        "posicao": 332,
+        "nome": "El Sol No Regresa",
+        "artista": "La Quinta Estación",
+        "url": "https://www.cifraclub.com/la-quinta-estacion/el-sol-no-regresa/"
+    },
+    "3139214": {
+        "posicao": 333,
+        "nome": "Mi Gozo",
+        "artista": "Barak",
+        "url": "https://www.cifraclub.com/barak/mi-gozo/"
+    },
+    "8799": {
+        "posicao": 334,
+        "nome": "The Scientist",
+        "artista": "Coldplay",
+        "url": "https://www.cifraclub.com/coldplay/the-scientist/"
+    },
+    "731982": {
+        "posicao": 335,
+        "nome": "Arrancarmelo",
+        "artista": "WOS",
+        "url": "https://www.cifraclub.com/wos/arrancarmelo/"
+    },
+    "5219": {
+        "posicao": 336,
+        "nome": "Every Breath You Take",
+        "artista": "The Police",
+        "url": "https://www.cifraclub.com/the-police/every-breath-you-take/"
+    },
+    "18080": {
+        "posicao": 337,
+        "nome": "The Reason",
+        "artista": "Hoobastank",
+        "url": "https://www.cifraclub.com/hoobastank/the-reason/"
+    },
+    "157785": {
+        "posicao": 338,
+        "nome": "Inconsciente Colectivo",
+        "artista": "Charly García",
+        "url": "https://www.cifraclub.com/charly-garcia/inconciente-colectivo/"
+    },
+    "737071": {
+        "posicao": 339,
+        "nome": "La Sunamita (part. Alex Marquez)",
+        "artista": "Montesanto",
+        "url": "https://www.cifraclub.com/montesanto/la-sunamita-part-alex-marquez/"
+    },
+    "14784": {
+        "posicao": 340,
+        "nome": "El Loco",
+        "artista": "Babasónicos",
+        "url": "https://www.cifraclub.com/babasonicos/el-loco/"
+    },
+    "539": {
+        "posicao": 341,
+        "nome": "How Deep Is Your Love",
+        "artista": "Bee Gees",
+        "url": "https://www.cifraclub.com/bee-gees/how-deep-is-your-love/"
+    },
+    "353644": {
+        "posicao": 342,
+        "nome": "Esta Cayendo",
+        "artista": "José Luis Reyes",
+        "url": "https://www.cifraclub.com/jose-luis-reyes/algo-esta-cayendo-aqui/"
+    },
+    "465304": {
+        "posicao": 343,
+        "nome": "Guantanamera",
+        "artista": "Guitarricadelafuente",
+        "url": "https://www.cifraclub.com/guitarricadelafuente/guantanamera/"
+    },
+    "5117": {
+        "posicao": 344,
+        "nome": "Heaven",
+        "artista": "Bryan Adams",
+        "url": "https://www.cifraclub.com/bryan-adams/heaven/"
+    },
+    "40741": {
+        "posicao": 345,
+        "nome": "En Algún Lugar",
+        "artista": "Duncan Dhu",
+        "url": "https://www.cifraclub.com/duncan-dhu/en-algun-lugar/"
+    },
+    "49311": {
+        "posicao": 346,
+        "nome": "Luz De Dia",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/luz-de-dia/"
+    },
+    "460623": {
+        "posicao": 347,
+        "nome": "Way Maker (Versión En Español)",
+        "artista": "Priscilla & Luis Bueno",
+        "url": "https://www.cifraclub.com/priscilla-e-luis-bueno/way-maker/"
+    },
+    "23430": {
+        "posicao": 348,
+        "nome": "Somewhere Over The Rainbow",
+        "artista": "Israel Kamakawiwo'ole",
+        "url": "https://www.cifraclub.com/isreal-kamakawiwoole/somewhere-over-the-rainbow/"
+    },
+    "455116": {
+        "posicao": 349,
+        "nome": "Jesús Es El Centro",
+        "artista": "Israel & New Breed",
+        "url": "https://www.cifraclub.com/israel-houghton-new-breed/jesus-es-el-centro/"
+    },
+    "619271": {
+        "posicao": 350,
+        "nome": "Tatuajes",
+        "artista": "Joan Sebastian",
+        "url": "https://www.cifraclub.com/joan-sebastian/tatuajes/"
+    },
+    "632080": {
+        "posicao": 351,
+        "nome": "Será",
+        "artista": "Las Pelotas",
+        "url": "https://www.cifraclub.com/las-pelotas/sera/"
+    },
+    "663201": {
+        "posicao": 352,
+        "nome": "Zamba de mi Esperanza",
+        "artista": "Los Chalchaleros",
+        "url": "https://www.cifraclub.com/los-chalchaleros/zamba-de-mi-esperanza/"
+    },
+    "17747": {
+        "posicao": 353,
+        "nome": "Tu Mirada",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/tu-mirada/"
+    },
+    "247755": {
+        "posicao": 354,
+        "nome": "Digno Es El Señor",
+        "artista": "Marcela Gandara",
+        "url": "https://www.cifraclub.com/marcela-gandara/digno-es-el-seor/"
+    },
+    "4679": {
+        "posicao": 355,
+        "nome": "Love of My Life",
+        "artista": "Queen",
+        "url": "https://www.cifraclub.com/queen/love-of-my-life/"
+    },
+    "455627": {
+        "posicao": 356,
+        "nome": "Jesucristo Basta (Part. Living)",
+        "artista": "Un Corazón",
+        "url": "https://www.cifraclub.com/un-corazon/jesucristo-basta/"
+    },
+    "944": {
+        "posicao": 357,
+        "nome": "Don't Cry",
+        "artista": "Guns N' Roses",
+        "url": "https://www.cifraclub.com/guns-n-roses/dont-cry/"
+    },
+    "426144": {
+        "posicao": 358,
+        "nome": "Luna Cautiva",
+        "artista": "Los Chalchareros",
+        "url": "https://www.cifraclub.com/los-chalchareros/luna-cautiva/"
+    },
+    "315484": {
+        "posicao": 359,
+        "nome": "Somos El Pueblo de Dios",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/somos-el-pueblo-de-dios/"
+    },
+    "5691": {
+        "posicao": 360,
+        "nome": "Y si fuera ella",
+        "artista": "Alejandro Sanz",
+        "url": "https://www.cifraclub.com/alejandro-sanz/y-si-fuera-ella/"
+    },
+    "6887": {
+        "posicao": 361,
+        "nome": "Don't Let Me Down",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/dont-let-me-down/"
+    },
+    "49549": {
+        "posicao": 362,
+        "nome": "Te Vi Venir",
+        "artista": "Sin Bandera",
+        "url": "https://www.cifraclub.com/sin-bandera/te-vi-venir/"
+    },
+    "56794": {
+        "posicao": 363,
+        "nome": "La Parte de Adelante",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/la-parte-de-adelante/"
+    },
+    "7814": {
+        "posicao": 364,
+        "nome": "The Winner Takes It All",
+        "artista": "ABBA",
+        "url": "https://www.cifraclub.com/abba/the-winner-takes-it-all/"
+    },
+    "275976": {
+        "posicao": 365,
+        "nome": "Corre",
+        "artista": "Jesse & Joy",
+        "url": "https://www.cifraclub.com/jesse-joy/corre/"
+    },
+    "377388": {
+        "posicao": 366,
+        "nome": "Cactus",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/cactus/"
+    },
+    "47988": {
+        "posicao": 367,
+        "nome": "Tan Enamorados",
+        "artista": "Ricardo Montaner",
+        "url": "https://www.cifraclub.com/ricardo-montaner/tan-enamorados/"
+    },
+    "20655": {
+        "posicao": 368,
+        "nome": "Putita",
+        "artista": "Babasónicos",
+        "url": "https://www.cifraclub.com/babasonicos/putita/"
+    },
+    "52762": {
+        "posicao": 369,
+        "nome": "Bésame Mucho",
+        "artista": "Los Panchos",
+        "url": "https://www.cifraclub.com/trio-los-panchos/besame-mucho/"
+    },
+    "3209912": {
+        "posicao": 370,
+        "nome": "Tramuntana",
+        "artista": "Guitarricadelafuente",
+        "url": "https://www.cifraclub.com/guitarricadelafuente/tramuntana/"
+    },
+    "685054": {
+        "posicao": 371,
+        "nome": "Amor Salvaje",
+        "artista": "Chaqueño Palavecino",
+        "url": "https://www.cifraclub.com/chaqueno-palavecino/amor-salvaje/"
+    },
+    "593962": {
+        "posicao": 372,
+        "nome": "Arre Borriquito",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/arre-borriquito/"
+    },
+    "84643": {
+        "posicao": 373,
+        "nome": "Back To Black",
+        "artista": "Amy Winehouse",
+        "url": "https://www.cifraclub.com/amy-winehouse/back-to-black/"
+    },
+    "436146": {
+        "posicao": 374,
+        "nome": "Flaco",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/flaco/"
+    },
+    "3104022": {
+        "posicao": 375,
+        "nome": "Fiel",
+        "artista": "Majo y Dan",
+        "url": "https://www.cifraclub.com/majo-y-dan/fiel/"
+    },
+    "1038687": {
+        "posicao": 376,
+        "nome": "Quan Somrius",
+        "artista": "Josep Thió",
+        "url": "https://www.cifraclub.com/josep-thio/quan-somrius/"
+    },
+    "15182": {
+        "posicao": 377,
+        "nome": "Es Por Ti",
+        "artista": "Juanes",
+        "url": "https://www.cifraclub.com/juanes/es-por-ti/"
+    },
+    "729740": {
+        "posicao": 378,
+        "nome": "Ganas de Verte",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/ganas-de-verte/"
+    },
+    "450932": {
+        "posicao": 379,
+        "nome": "Lo Harás Otra Vez",
+        "artista": "Elevation Worship",
+        "url": "https://www.cifraclub.com/elevation-worship/lo-haras-otra-vez/"
+    },
+    "3129080": {
+        "posicao": 380,
+        "nome": "Toda Lengua Y Toda Nación (part. TOMATULUGAR, Jan Earle)",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/toda-lengua-y-toda-nacion/"
+    },
+    "652313": {
+        "posicao": 381,
+        "nome": "Los Muros Caerán",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/los-muros-caeran/"
+    },
+    "274634": {
+        "posicao": 382,
+        "nome": "No Me Olvides",
+        "artista": "Abel Pintos",
+        "url": "https://www.cifraclub.com/abel-pintos/no-me-olvides/"
+    },
+    "593950": {
+        "posicao": 383,
+        "nome": "A la nanita nana",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/a-la-nanita-nana/"
+    },
+    "1664": {
+        "posicao": 384,
+        "nome": "Kiss Me",
+        "artista": "Sixpence None The Richer",
+        "url": "https://www.cifraclub.com/sixpence-none-the-richer/kiss-me/"
+    },
+    "3103855": {
+        "posicao": 385,
+        "nome": "Un x100to (part. Grupo Frontera)",
+        "artista": "Bad Bunny",
+        "url": "https://www.cifraclub.com/bad-bunny/un-x100to-part-grupo-frontera/"
+    },
+    "369043": {
+        "posicao": 386,
+        "nome": "Ella Dijo",
+        "artista": "Estelares",
+        "url": "https://www.cifraclub.com/estelares/ella-dijo/"
+    },
+    "633141": {
+        "posicao": 387,
+        "nome": "Zamba Para Un Bohemio Guitarrero",
+        "artista": "Peteco Carabajal",
+        "url": "https://www.cifraclub.com/peteco-carabajal/zamba-para-un-bohemio-guitarrero/"
+    },
+    "69412": {
+        "posicao": 388,
+        "nome": "Amar Y Querer",
+        "artista": "José José",
+        "url": "https://www.cifraclub.com/jose-jose/amar-querer/"
+    },
+    "145208": {
+        "posicao": 389,
+        "nome": "A Puro Dolor",
+        "artista": "Son By Four",
+        "url": "https://www.cifraclub.com/son-by-four/a-puro-dolor/"
+    },
+    "487": {
+        "posicao": 390,
+        "nome": "If I Fell",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/if-fell/"
+    },
+    "65069": {
+        "posicao": 391,
+        "nome": "Sabor a Mi",
+        "artista": "Luis Miguel",
+        "url": "https://www.cifraclub.com/luis-miguel/sabor-mi/"
+    },
+    "8779": {
+        "posicao": 392,
+        "nome": "Clavado En Um Bar",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/clavado-en-um-bar/"
+    },
+    "343004": {
+        "posicao": 393,
+        "nome": "Tan Lejos",
+        "artista": "No Te Va Gustar",
+        "url": "https://www.cifraclub.com/no-te-va-gustar/tan-lejos/"
+    },
+    "65266": {
+        "posicao": 394,
+        "nome": "A La Nanita Nana",
+        "artista": "Cheetah Girls",
+        "url": "https://www.cifraclub.com/cheetah-girls/a-la-nanita-nana/"
+    },
+    "450533": {
+        "posicao": 395,
+        "nome": "La Tierra Canta",
+        "artista": "Barak",
+        "url": "https://www.cifraclub.com/barak/la-tierra-canta/"
+    },
+    "3116465": {
+        "posicao": 396,
+        "nome": "Navidad Es Jesús",
+        "artista": "Rojo Y Marcos Witt.",
+        "url": "https://www.cifraclub.com/rojo-y-marcos-witt/navidad-es-jesus/"
+    },
+    "43537": {
+        "posicao": 397,
+        "nome": "He Barrido El Sol",
+        "artista": "Los Tres",
+        "url": "https://www.cifraclub.com/los-tres/he-barrido-el-sol/"
+    },
+    "372905": {
+        "posicao": 398,
+        "nome": "Rey de Reyes",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/rey-de-reyes/"
+    },
+    "594107": {
+        "posicao": 399,
+        "nome": "Ya viene el niñito",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/ya-viene-el-ninito/"
+    },
+    "167131": {
+        "posicao": 400,
+        "nome": "Despues de Ti",
+        "artista": "Alejandro Lerner",
+        "url": "https://www.cifraclub.com/lerner-alejandro/despues-de-ti/"
+    },
+    "595788": {
+        "posicao": 401,
+        "nome": "Tumbas a Jardines (Feat. Brandon Lake)",
+        "artista": "Elevation Worship",
+        "url": "https://www.cifraclub.com/elevation-worship/tumbas-a-jardines/"
+    },
+    "593261": {
+        "posicao": 402,
+        "nome": "Un Millón de Primaveras",
+        "artista": "Vicente Fernández",
+        "url": "https://www.cifraclub.com/vicente-fernandez/un-millon-de-primaveras/"
+    },
+    "2648": {
+        "posicao": 403,
+        "nome": "Fake Plastic Trees",
+        "artista": "Radiohead",
+        "url": "https://www.cifraclub.com/radiohead/fake-plastic-trees/"
+    },
+    "272761": {
+        "posicao": 404,
+        "nome": "A Dios Sea La Gloria",
+        "artista": "Danny Berrios",
+        "url": "https://www.cifraclub.com/danny-berrios/a-dios-sea-la-gloria/"
+    },
+    "589652": {
+        "posicao": 405,
+        "nome": "Venid, fieles todos",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/venid-fieles-todos/"
+    },
+    "433976": {
+        "posicao": 406,
+        "nome": "La Jardinera",
+        "artista": "Violeta Parra",
+        "url": "https://www.cifraclub.com/parra-violeta/la-jardinera/"
+    },
+    "3276043": {
+        "posicao": 407,
+        "nome": "My One And Only Love (feat. Natalia Lafourcade & Silvana Estrada)",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/my-one-and-only-love-feat-natalia-lafourcade-silvana-estrada/"
+    },
+    "440727": {
+        "posicao": 408,
+        "nome": "El Poderoso de Israel",
+        "artista": "Juan Carlos Alvarado",
+        "url": "https://www.cifraclub.com/juan-carlos-alvarado/el-poderoso-de-israel/"
+    },
+    "319625": {
+        "posicao": 409,
+        "nome": "Dígale",
+        "artista": "David Bisbal",
+        "url": "https://www.cifraclub.com/david-bisbal/digale/"
+    },
+    "506149": {
+        "posicao": 410,
+        "nome": "El Tesoro",
+        "artista": "El Mató a un Policía Motorizado",
+        "url": "https://www.cifraclub.com/el-mato-un-policia-motorizado/el-tesoro/"
+    },
+    "3144067": {
+        "posicao": 411,
+        "nome": "Que Ruja el León",
+        "artista": "TOMATULUGAR",
+        "url": "https://www.cifraclub.com/toma-tu-lugar/que-ruja-el-leon/"
+    },
+    "483": {
+        "posicao": 412,
+        "nome": "Here Comes The Sun",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/here-comes-the-sun-483/"
+    },
+    "602808": {
+        "posicao": 413,
+        "nome": "Amor de Contramano",
+        "artista": "Los Gardelitos",
+        "url": "https://www.cifraclub.com/los-gardelitos/amor-de-contramano/"
+    },
+    "54024": {
+        "posicao": 414,
+        "nome": "El Fantasma",
+        "artista": "Árbol",
+        "url": "https://www.cifraclub.com/arbol/el-fantasma/"
+    },
+    "325272": {
+        "posicao": 415,
+        "nome": "All Of Me",
+        "artista": "John Legend",
+        "url": "https://www.cifraclub.com/john-legend/all-of-me/"
+    },
+    "665020": {
+        "posicao": 416,
+        "nome": "Eres fiel",
+        "artista": "Coalo Zamorano",
+        "url": "https://www.cifraclub.com/coalo-zamorano/eres-fiel/"
+    },
+    "1032987": {
+        "posicao": 417,
+        "nome": "Los Brazos De Papá",
+        "artista": "Grupo Grace",
+        "url": "https://www.cifraclub.com/grupo-grace/los-brazos-de-papa/"
+    },
+    "495818": {
+        "posicao": 418,
+        "nome": "Heather",
+        "artista": "Conan Gray",
+        "url": "https://www.cifraclub.com/conan-gray/heather/"
+    },
+    "13296": {
+        "posicao": 419,
+        "nome": "Hasta Que Me Olvides",
+        "artista": "Luis Miguel",
+        "url": "https://www.cifraclub.com/luis-miguel/hasta-que-me-olvides/"
+    },
+    "457186": {
+        "posicao": 420,
+        "nome": "Ven Espíritu Ven",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/ven-espiritu-ven/"
+    },
+    "1579": {
+        "posicao": 421,
+        "nome": "Californication",
+        "artista": "Red Hot Chili Peppers",
+        "url": "https://www.cifraclub.com/red-hot-chili-peppers/californication/"
+    },
+    "80138": {
+        "posicao": 422,
+        "nome": "Mi Enfermedad",
+        "artista": "Fabiana Cantilo",
+        "url": "https://www.cifraclub.com/fabiana-cantilo/mi-enfermedad/"
+    },
+    "1430": {
+        "posicao": 423,
+        "nome": "Stand By Me",
+        "artista": "Oasis",
+        "url": "https://www.cifraclub.com/oasis/stand-by-me/"
+    },
+    "3108085": {
+        "posicao": 424,
+        "nome": "From The Start",
+        "artista": "Laufey",
+        "url": "https://www.cifraclub.com/laufey/from-the-start/"
+    },
+    "5162": {
+        "posicao": 425,
+        "nome": "Time",
+        "artista": "Pink Floyd",
+        "url": "https://www.cifraclub.com/pink-floyd/time/"
+    },
+    "814875": {
+        "posicao": 426,
+        "nome": "Duvet",
+        "artista": "bôa",
+        "url": "https://www.cifraclub.com/boa-inglesa/duvet/"
+    },
+    "3146937": {
+        "posicao": 427,
+        "nome": "La Bondad de Dios",
+        "artista": "Blanca",
+        "url": "https://www.cifraclub.com/esential-worship-blanca/la-bondad-de-dios/"
+    },
+    "211098": {
+        "posicao": 428,
+        "nome": "In My Life",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/in-my-life/"
+    },
+    "593988": {
+        "posicao": 429,
+        "nome": "Dime niño de quien eres",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/dime-nino-de-quien-eres/"
+    },
+    "229": {
+        "posicao": 430,
+        "nome": "Nutshell",
+        "artista": "Alice In Chains",
+        "url": "https://www.cifraclub.com/alice-in-chains/nutshell/"
+    },
+    "407361": {
+        "posicao": 431,
+        "nome": "Despacito",
+        "artista": "Luis Fonsi",
+        "url": "https://www.cifraclub.com/luis-fonsi/despacito/"
+    },
+    "685118": {
+        "posicao": 432,
+        "nome": "La ley y la trampa",
+        "artista": "Chaqueño Palavecino",
+        "url": "https://www.cifraclub.com/chaqueno-palavecino/la-ley-y-la-trampa/"
+    },
+    "14348": {
+        "posicao": 433,
+        "nome": "Dust In The Wind",
+        "artista": "Kansas",
+        "url": "https://www.cifraclub.com/kansas/dust-in-the-wind/"
+    },
+    "4909": {
+        "posicao": 434,
+        "nome": "Don't Speak",
+        "artista": "No Doubt",
+        "url": "https://www.cifraclub.com/no-doubt/dont-speak/"
+    },
+    "38373": {
+        "posicao": 435,
+        "nome": "Solo Aqui",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/solo-aqui/"
+    },
+    "52074": {
+        "posicao": 436,
+        "nome": "Por Mujeres Como Tu",
+        "artista": "Pepe Aguilar",
+        "url": "https://www.cifraclub.com/pepe-aguilar/por-mujeres-como-tu/"
+    },
+    "430088": {
+        "posicao": 437,
+        "nome": "La Niña de Tus Ojos",
+        "artista": "Daniel Calveti",
+        "url": "https://www.cifraclub.com/daniel-calveti/la-nia-de-tus-ojos/"
+    },
+    "331416": {
+        "posicao": 438,
+        "nome": "Nada Nuevo Bajo El Sol",
+        "artista": "Los Bunkers",
+        "url": "https://www.cifraclub.com/los-bunkers/nada-nuevo-bajo-el-sol/"
+    },
+    "435603": {
+        "posicao": 439,
+        "nome": "La Peregrinacion",
+        "artista": "Ariel Ramírez",
+        "url": "https://www.cifraclub.com/ariel-ramirez/la-peregrinacion/"
+    },
+    "445464": {
+        "posicao": 440,
+        "nome": "Disfruto",
+        "artista": "Carla Morrison",
+        "url": "https://www.cifraclub.com/carla-morrison/disfruto/"
+    },
+    "721203": {
+        "posicao": 441,
+        "nome": "Cara a Cara",
+        "artista": "Marcos Vidal",
+        "url": "https://www.cifraclub.com/marcos-vidal/cara-a-cara/"
+    },
+    "49825": {
+        "posicao": 442,
+        "nome": "La Camisa Negra",
+        "artista": "Juanes",
+        "url": "https://www.cifraclub.com/juanes/la-camisa-negra/"
+    },
+    "7564": {
+        "posicao": 443,
+        "nome": "While My Guitar Gently Weeps",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/while-my-guitar-gently-weeps/"
+    },
+    "3239034": {
+        "posicao": 444,
+        "nome": "Destello...",
+        "artista": "Kidd Voodoo",
+        "url": "https://www.cifraclub.com/kidd-voodoo/destello/"
+    },
+    "70251": {
+        "posicao": 445,
+        "nome": "Te Alabare Mi Buen Jesus",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/te-alabare-mi-buen-jesus/"
+    },
+    "897253": {
+        "posicao": 446,
+        "nome": "Veo En Tí La Luz",
+        "artista": "DANNA",
+        "url": "https://www.cifraclub.com/danna-paola/veo-en-ti-la-luz/"
+    },
+    "386861": {
+        "posicao": 447,
+        "nome": "Treat You Better",
+        "artista": "Shawn Mendes",
+        "url": "https://www.cifraclub.com/shawn-mendes/treat-you-better/"
+    },
+    "3395563": {
+        "posicao": 448,
+        "nome": "Desde Que Te Tengo",
+        "artista": "Carín León",
+        "url": "https://www.cifraclub.com/carin-leon/desde-que-te-tengo/"
+    },
+    "103773": {
+        "posicao": 449,
+        "nome": "De Tal Manera",
+        "artista": "Abel Zavala",
+        "url": "https://www.cifraclub.com/abel-zavala/de-tal-manera/"
+    },
+    "371862": {
+        "posicao": 450,
+        "nome": "Brillas",
+        "artista": "León Larregui",
+        "url": "https://www.cifraclub.com/leon-larregui/brillas/"
+    },
+    "266187": {
+        "posicao": 451,
+        "nome": "Tú Sin Mi",
+        "artista": "Dread Mar I",
+        "url": "https://www.cifraclub.com/dread-mar-i/tu-sin-mi/"
+    },
+    "3390577": {
+        "posicao": 452,
+        "nome": "less",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/less/"
+    },
+    "694235": {
+        "posicao": 453,
+        "nome": "Yo Navegaré",
+        "artista": "Dahiara",
+        "url": "https://www.cifraclub.com/dahiara/yo-navegare/"
+    },
+    "341489": {
+        "posicao": 454,
+        "nome": "Photograph",
+        "artista": "Ed Sheeran",
+        "url": "https://www.cifraclub.com/ed-sheeran/photograph/"
+    },
+    "351098": {
+        "posicao": 455,
+        "nome": "Cuando No Estás",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/cuando-no-estas/"
+    },
+    "476202": {
+        "posicao": 456,
+        "nome": "Oncemil",
+        "artista": "Abel Pintos",
+        "url": "https://www.cifraclub.com/abel-pintos/oncemil/"
+    },
+    "175486": {
+        "posicao": 457,
+        "nome": "Tu Poeta",
+        "artista": "Alex Campos",
+        "url": "https://www.cifraclub.com/alex-campos/tu-poeta/"
+    },
+    "169294": {
+        "posicao": 458,
+        "nome": "Viva La Vida",
+        "artista": "Coldplay",
+        "url": "https://www.cifraclub.com/coldplay/viva-la-vida/"
+    },
+    "594094": {
+        "posicao": 459,
+        "nome": "Vamos pastores vamos",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/vamos-pastores-vamos/"
+    },
+    "70614": {
+        "posicao": 460,
+        "nome": "Piano Man",
+        "artista": "Billy Joel",
+        "url": "https://www.cifraclub.com/billy-joel/piano-man/"
+    },
+    "593977": {
+        "posicao": 461,
+        "nome": "Claveles y Rosas",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/claveles-y-rosas/"
+    },
+    "130003": {
+        "posicao": 462,
+        "nome": "Vasos Vacíos",
+        "artista": "Los Fabulosos Cadillacs",
+        "url": "https://www.cifraclub.com/los-fabulosos-cadillacs/vasos-vacios/"
+    },
+    "17266": {
+        "posicao": 463,
+        "nome": "Mariposa Traicionera",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/mariposa-traicionera/"
+    },
+    "21156": {
+        "posicao": 464,
+        "nome": "Boulevard Of Broken Dreams",
+        "artista": "Green Day",
+        "url": "https://www.cifraclub.com/green-day/boulevard-of-broken-dreams/"
+    },
+    "650274": {
+        "posicao": 465,
+        "nome": "Suenen dulces himnos",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/suenen-dulces-himnos/"
+    },
+    "889069": {
+        "posicao": 466,
+        "nome": "Ji Ji Ji",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/jijiji/"
+    },
+    "478637": {
+        "posicao": 467,
+        "nome": "La Llorona",
+        "artista": "Ángela Aguilar",
+        "url": "https://www.cifraclub.com/angela-aguilar/la-llorona/"
+    },
+    "429335": {
+        "posicao": 468,
+        "nome": "Nunca Es Suficiente",
+        "artista": "Natalia Lafourcade",
+        "url": "https://www.cifraclub.com/natalia-lafourcade/nunca-es-suficiente/"
+    },
+    "391228": {
+        "posicao": 469,
+        "nome": "Gloria En Lo Alto",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/gloria-en-lo-alto/"
+    },
+    "442061": {
+        "posicao": 470,
+        "nome": "Zamba Y Acuarela",
+        "artista": "Raly Barrionuevo",
+        "url": "https://www.cifraclub.com/raly-barrionuevo/zamba-y-acuarela/"
+    },
+    "79403": {
+        "posicao": 471,
+        "nome": "El Sensei",
+        "artista": "Las Pastillas del Abuelo",
+        "url": "https://www.cifraclub.com/las-pastillas-del-abuelo/el-sensei/"
+    },
+    "63485": {
+        "posicao": 472,
+        "nome": "Pra Dizer Adeus",
+        "artista": "João Neto & Frederico",
+        "url": "https://www.cifraclub.com/joao-neto-frederico/pra-dizer-adeus/"
+    },
+    "486908": {
+        "posicao": 473,
+        "nome": "Motivos",
+        "artista": "Abel Pintos",
+        "url": "https://www.cifraclub.com/abel-pintos/motivos/"
+    },
+    "710024": {
+        "posicao": 474,
+        "nome": "Hosanna",
+        "artista": "Hillsong en Español",
+        "url": "https://www.cifraclub.com/hillsong-en-espaol/hosanna/"
+    },
+    "14015": {
+        "posicao": 475,
+        "nome": "La Bamba",
+        "artista": "Los Lobos",
+        "url": "https://www.cifraclub.com/los-lobos/la-bamba/"
+    },
+    "190359": {
+        "posicao": 476,
+        "nome": "Tengo Hambre de Tí",
+        "artista": "Jesús Adrián Romero",
+        "url": "https://www.cifraclub.com/jesus-adrian-romero/tengo-hambre-de-ti/"
+    },
+    "3108189": {
+        "posicao": 477,
+        "nome": "Inexplicable",
+        "artista": "Denicher Pol",
+        "url": "https://www.cifraclub.com/danicher-pol/inexplicable/"
+    },
+    "316190": {
+        "posicao": 478,
+        "nome": "Oceanos",
+        "artista": "Evan Craft",
+        "url": "https://www.cifraclub.com/evan-craft/oceanos/"
+    },
+    "3460793": {
+        "posicao": 479,
+        "nome": "Otra Mitad",
+        "artista": "Kidd Voodoo",
+        "url": "https://www.cifraclub.com/kidd-voodoo/otra-mitad/"
+    },
+    "4309": {
+        "posicao": 480,
+        "nome": "Redemption Song",
+        "artista": "Bob Marley",
+        "url": "https://www.cifraclub.com/bob-marley/redemption-song/"
+    },
+    "479083": {
+        "posicao": 481,
+        "nome": "Bienvenido Espíritu Santo (Part. Marco Barrientos)",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/bienvenido-espiritu-santo/"
+    },
+    "312492": {
+        "posicao": 482,
+        "nome": "Ese Maldito Momento",
+        "artista": "No Te Va Gustar",
+        "url": "https://www.cifraclub.com/no-te-va-gustar/esse-maldito-momento/"
+    },
+    "3390055": {
+        "posicao": 483,
+        "nome": "stupid song",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/stupid-song/"
+    },
+    "655578": {
+        "posicao": 484,
+        "nome": "Seductora",
+        "artista": "Daniel Betancourt",
+        "url": "https://www.cifraclub.com/daniel-betancourt/seductora/"
+    },
+    "48795": {
+        "posicao": 485,
+        "nome": "Me Dedique a Perderte",
+        "artista": "Alejandro Fernández",
+        "url": "https://www.cifraclub.com/alejandro-fernandez/me-dedique-perderte/"
+    },
+    "7813": {
+        "posicao": 486,
+        "nome": "Take On Me",
+        "artista": "a-ha",
+        "url": "https://www.cifraclub.com/a-ha/take-on-me/"
+    },
+    "290054": {
+        "posicao": 487,
+        "nome": "Reyes de La Noche",
+        "artista": "Guasones",
+        "url": "https://www.cifraclub.com/guasones/reyes-de-la-noche/"
+    },
+    "619721": {
+        "posicao": 488,
+        "nome": "Gloria en las alturas",
+        "artista": "Jonathan & Sarah Jerez",
+        "url": "https://www.cifraclub.com/jonathan-e-sarah-jerez/gloria-en-las-alturas/"
+    },
+    "3107425": {
+        "posicao": 489,
+        "nome": "Fiesta En El Desierto",
+        "artista": "Monte Santo",
+        "url": "https://www.cifraclub.com/monte-santo/fiesta-en-el-desierto/"
+    },
+    "57910": {
+        "posicao": 490,
+        "nome": "Almohada",
+        "artista": "José José",
+        "url": "https://www.cifraclub.com/jose-jose/almohada/"
+    },
+    "221385": {
+        "posicao": 491,
+        "nome": "Tómalo",
+        "artista": "Hillsong UNITED",
+        "url": "https://www.cifraclub.com/hillsong-united/tomalo/"
+    },
+    "3251907": {
+        "posicao": 492,
+        "nome": "Bajo De La Piel",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/bajo-de-la-piel/"
+    },
+    "633625": {
+        "posicao": 493,
+        "nome": "Vine hasta aqui",
+        "artista": "Los Piojos",
+        "url": "https://www.cifraclub.com/los-piojos/vine-hasta-aqui/"
+    },
+    "94369": {
+        "posicao": 494,
+        "nome": "Entra En Mi Vida",
+        "artista": "Sin Bandera",
+        "url": "https://www.cifraclub.com/sin-bandera/entra-en-mi-vida/"
+    },
+    "474203": {
+        "posicao": 495,
+        "nome": "Admirable",
+        "artista": "Cristine D'Clario",
+        "url": "https://www.cifraclub.com/cristine-dclario/admirable/"
+    },
+    "398370": {
+        "posicao": 496,
+        "nome": "Vivamos El Momento",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/vivamos-el-momento/"
+    },
+    "620734": {
+        "posicao": 497,
+        "nome": "El reloj",
+        "artista": "José José",
+        "url": "https://www.cifraclub.com/jose-jose/el-reloj/"
+    },
+    "47974": {
+        "posicao": 498,
+        "nome": "Prófugos",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/profugos/"
+    },
+    "372245": {
+        "posicao": 499,
+        "nome": "Love Yourself",
+        "artista": "Justin Bieber",
+        "url": "https://www.cifraclub.com/justin-bieber/love-yourself/"
+    },
+    "167123": {
+        "posicao": 500,
+        "nome": "Solo le pido a Dios",
+        "artista": "León Gieco",
+        "url": "https://www.cifraclub.com/leon-gieco/solo-le-pido-dios/"
+    },
+    "318506": {
+        "posicao": 501,
+        "nome": "Zona de Promesas",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/zona-de-promesas/"
+    },
+    "207740": {
+        "posicao": 502,
+        "nome": "The Only Exception",
+        "artista": "Paramore",
+        "url": "https://www.cifraclub.com/paramore/the-only-exception/"
+    },
+    "843": {
+        "posicao": 503,
+        "nome": "Sultans of Swing",
+        "artista": "Dire Straits",
+        "url": "https://www.cifraclub.com/dire-straits/sultans-of-swing/"
+    },
+    "66713": {
+        "posicao": 504,
+        "nome": "Lucha de Gigantes",
+        "artista": "Nacha Pop",
+        "url": "https://www.cifraclub.com/nacha-pop/lucha-de-gigantes/"
+    },
+    "466278": {
+        "posicao": 505,
+        "nome": "Del Río",
+        "artista": "Ed Maverick",
+        "url": "https://www.cifraclub.com/ed-maverick/del-rio/"
+    },
+    "708697": {
+        "posicao": 506,
+        "nome": "Lava",
+        "artista": "Disney",
+        "url": "https://www.cifraclub.com/disney/lava-i-lava-you/"
+    },
+    "238701": {
+        "posicao": 507,
+        "nome": "Juntos a La Par",
+        "artista": "Pappo",
+        "url": "https://www.cifraclub.com/pappo/juntos-la-par/"
+    },
+    "372185": {
+        "posicao": 508,
+        "nome": "Digno y Santo",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/digno-y-santo/"
+    },
+    "400041": {
+        "posicao": 509,
+        "nome": "Bajos Instintos",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/bajos-instintos/"
+    },
+    "377682": {
+        "posicao": 510,
+        "nome": "Lago En El Cielo",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/lago-en-el-cielo/"
+    },
+    "57548": {
+        "posicao": 511,
+        "nome": "Homero",
+        "artista": "Viejas Locas",
+        "url": "https://www.cifraclub.com/viejas-locas/homero/"
+    },
+    "450314": {
+        "posicao": 512,
+        "nome": "Culpable o No",
+        "artista": "Luis Miguel",
+        "url": "https://www.cifraclub.com/luis-miguel/culpable-o-no/"
+    },
+    "939": {
+        "posicao": 513,
+        "nome": "Patience",
+        "artista": "Guns N' Roses",
+        "url": "https://www.cifraclub.com/guns-n-roses/patience/"
+    },
+    "177603": {
+        "posicao": 514,
+        "nome": "Fly Me To The Moon",
+        "artista": "Frank Sinatra",
+        "url": "https://www.cifraclub.com/frank-sinatra/fly-me-to-the-moon/"
+    },
+    "276136": {
+        "posicao": 515,
+        "nome": "Lábios Rotos",
+        "artista": "Zoé",
+        "url": "https://www.cifraclub.com/zoe/labios-rotos/"
+    },
+    "82799": {
+        "posicao": 516,
+        "nome": "Luna Tucumana",
+        "artista": "Atahualpa Yupanqui",
+        "url": "https://www.cifraclub.com/atahualpa-yupanqui/luna-tucumana/"
+    },
+    "400223": {
+        "posicao": 517,
+        "nome": "Que Se Abra El Cielo (part. Marcos Brunet)",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/que-se-abra-el-cielo/"
+    },
+    "126130": {
+        "posicao": 518,
+        "nome": "Secreto De Amor",
+        "artista": "Joan Sebastian",
+        "url": "https://www.cifraclub.com/joan-sebastian/secreto-de-amor/"
+    },
+    "70231": {
+        "posicao": 519,
+        "nome": "Muchacha Ojos de Papel",
+        "artista": "Luis Alberto Spinetta",
+        "url": "https://www.cifraclub.com/luis-alberto-spinetta/muchacha-ojos-de-papel/"
+    },
+    "35128": {
+        "posicao": 520,
+        "nome": "Yo te Busco",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/yo-te-busco/"
+    },
+    "2651": {
+        "posicao": 521,
+        "nome": "Karma Police",
+        "artista": "Radiohead",
+        "url": "https://www.cifraclub.com/radiohead/karma-police/"
+    },
+    "3117623": {
+        "posicao": 522,
+        "nome": "Noche de Paz",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/noche-de-paz/"
+    },
+    "8019": {
+        "posicao": 523,
+        "nome": "Billie Jean",
+        "artista": "Michael Jackson",
+        "url": "https://www.cifraclub.com/michael-jackson/billie-jean/"
+    },
+    "26535": {
+        "posicao": 524,
+        "nome": "Fix You",
+        "artista": "Coldplay",
+        "url": "https://www.cifraclub.com/coldplay/fix-you/"
+    },
+    "637915": {
+        "posicao": 525,
+        "nome": "Oleo de una mujer con sombrero",
+        "artista": "Silvio Rodriguez",
+        "url": "https://www.cifraclub.com/silvio-rodriguez/oleo-de-una-mujer-con-sombrero/"
+    },
+    "3113471": {
+        "posicao": 526,
+        "nome": "Confortas Pero Dañas (part. Resonancia Etérea)",
+        "artista": "Kidd Voodoo",
+        "url": "https://www.cifraclub.com/kidd-voodoo/confortas-pero-danas/"
+    },
+    "725545": {
+        "posicao": 527,
+        "nome": "Vuelvo a Casa",
+        "artista": "Generación 12",
+        "url": "https://www.cifraclub.com/generacion-12/vuelvo-a-casa/"
+    },
+    "3846": {
+        "posicao": 528,
+        "nome": "Tears in Heaven",
+        "artista": "Eric Clapton",
+        "url": "https://www.cifraclub.com/eric-clapton/tears-in-heaven/"
+    },
+    "3399895": {
+        "posicao": 529,
+        "nome": "Mírenlo",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/mirenlo/"
+    },
+    "158885": {
+        "posicao": 530,
+        "nome": "Eso Y Más",
+        "artista": "Joan Sebastian",
+        "url": "https://www.cifraclub.com/joan-sebastian/eso-mas/"
+    },
+    "1027833": {
+        "posicao": 531,
+        "nome": "Algo Contigo",
+        "artista": "Rita Payés",
+        "url": "https://www.cifraclub.com/rita-payes/algo-contigo/"
+    },
+    "360700": {
+        "posicao": 532,
+        "nome": "Fiesta",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/fiesta/"
+    },
+    "4741": {
+        "posicao": 533,
+        "nome": "Inevitable",
+        "artista": "Shakira",
+        "url": "https://www.cifraclub.com/shakira/inevitable/"
+    },
+    "619285": {
+        "posicao": 534,
+        "nome": "Un idiota",
+        "artista": "Joan Sebastian",
+        "url": "https://www.cifraclub.com/joan-sebastian/un-idiota/"
+    },
+    "372005": {
+        "posicao": 535,
+        "nome": "Quizás, Porque",
+        "artista": "Sui Generis",
+        "url": "https://www.cifraclub.com/sui-generis/quizas-porque/"
+    },
+    "376550": {
+        "posicao": 536,
+        "nome": "Pescador de Hombres",
+        "artista": "Músicas Católicas",
+        "url": "https://www.cifraclub.com/catolicas/pescador-de-hombres/"
+    },
+    "631075": {
+        "posicao": 537,
+        "nome": "Gualicho",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/gualicho/"
+    },
+    "641264": {
+        "posicao": 538,
+        "nome": "Perdido",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/perdido/"
+    },
+    "97220": {
+        "posicao": 539,
+        "nome": "Un Hombre Lobo En Paris",
+        "artista": "La Unión",
+        "url": "https://www.cifraclub.com/union-la/un-hombre-lobo-en-paris/"
+    },
+    "472988": {
+        "posicao": 540,
+        "nome": "Promesas Sobre El Bidet",
+        "artista": "Charly García",
+        "url": "https://www.cifraclub.com/charly-garcia/promesas-sobre-el-bidet/"
+    },
+    "3096592": {
+        "posicao": 541,
+        "nome": "El Bolero (part. Yami Safdie)",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/el-bolero/"
+    },
+    "89270": {
+        "posicao": 542,
+        "nome": "Maldito Duende",
+        "artista": "Héroes Del Silencio",
+        "url": "https://www.cifraclub.com/heroes-del-silencio/maldito-duende/"
+    },
+    "83065": {
+        "posicao": 543,
+        "nome": "Rosa Pastel",
+        "artista": "Belanova",
+        "url": "https://www.cifraclub.com/belanova/rosa-pastel/"
+    },
+    "414619": {
+        "posicao": 544,
+        "nome": "Ven Espiritu Santo",
+        "artista": "Banda Barak",
+        "url": "https://www.cifraclub.com/banda-barak/ven-espiritu-santo/"
+    },
+    "458727": {
+        "posicao": 545,
+        "nome": "Always Remember Us This Way",
+        "artista": "Lady Gaga",
+        "url": "https://www.cifraclub.com/lady-gaga/always-remember-us-this-way/"
+    },
+    "685087": {
+        "posicao": 546,
+        "nome": "Déjame que me vaya",
+        "artista": "Chaqueño Palavecino",
+        "url": "https://www.cifraclub.com/chaqueno-palavecino/dejame-que-me-vaya/"
+    },
+    "267340": {
+        "posicao": 547,
+        "nome": "Chau",
+        "artista": "No Te Va Gustar",
+        "url": "https://www.cifraclub.com/no-te-va-gustar/chau/"
+    },
+    "66247": {
+        "posicao": 548,
+        "nome": "Crimenes Perfectos",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/crimenes-perfectos/"
+    },
+    "58073": {
+        "posicao": 549,
+        "nome": "Space Oddity",
+        "artista": "David Bowie",
+        "url": "https://www.cifraclub.com/david-bowie/a-space-oddity/"
+    },
+    "59152": {
+        "posicao": 550,
+        "nome": "Esa Estrella Era Mi Lujo",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/esa-estrella-era-mi-lujo/"
+    },
+    "180028": {
+        "posicao": 551,
+        "nome": "Loco Por Volverla a Ver",
+        "artista": "Las Pastillas del Abuelo",
+        "url": "https://www.cifraclub.com/las-pastillas-del-abuelo/loco-por-volverla-ver/"
+    },
+    "467375": {
+        "posicao": 552,
+        "nome": "Preciosa Sangre",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/preciosa-sangre/"
+    },
+    "663514": {
+        "posicao": 553,
+        "nome": "La noche perfecta",
+        "artista": "El Chapo De Sinaloa",
+        "url": "https://www.cifraclub.com/el-chapo-de-sinaloa/la-noche-perfecta/"
+    },
+    "74311": {
+        "posicao": 554,
+        "nome": "Por Una Cabeza",
+        "artista": "Carlos Gardel",
+        "url": "https://www.cifraclub.com/carlos-gardel/por-una-cabeza/"
+    },
+    "8151": {
+        "posicao": 555,
+        "nome": "Michelle",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/michelle/"
+    },
+    "594052": {
+        "posicao": 556,
+        "nome": "Los Campanilleros",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/los-campanilleros/"
+    },
+    "9551": {
+        "posicao": 557,
+        "nome": "Do You Want To Know A Secret",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/do-you-want-to-know-secret/"
+    },
+    "243319": {
+        "posicao": 558,
+        "nome": "Desde Mi Interior",
+        "artista": "Hillsong UNITED",
+        "url": "https://www.cifraclub.com/hillsong-united/desde-mi-interior/"
+    },
+    "3435691": {
+        "posicao": 559,
+        "nome": "Quiero Arder En Fuego",
+        "artista": "New Wine",
+        "url": "https://www.cifraclub.com/new-wine/quiero-arder-en-fuego/"
+    },
+    "158967": {
+        "posicao": 560,
+        "nome": "Señor Eres Fiel",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/seor-eres-fiel/"
+    },
+    "618923": {
+        "posicao": 561,
+        "nome": "Yo me rindo a el",
+        "artista": "Jesús Adrián Romero",
+        "url": "https://www.cifraclub.com/jesus-adrian-romero/yo-me-rindo-a-el/"
+    },
+    "386566": {
+        "posicao": 562,
+        "nome": "Ya Me Enteré",
+        "artista": "Reik",
+        "url": "https://www.cifraclub.com/reik/ya-me-entere/"
+    },
+    "309888": {
+        "posicao": 563,
+        "nome": "Dios Incomparable",
+        "artista": "Generación 12",
+        "url": "https://www.cifraclub.com/generacion-12/dios-incomparable/"
+    },
+    "584986": {
+        "posicao": 564,
+        "nome": "Fue Amor",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/fue-por-amor/"
+    },
+    "495238": {
+        "posicao": 565,
+        "nome": "No Podrás",
+        "artista": "Cristian Castro",
+        "url": "https://www.cifraclub.com/castro-cristian/no-podras/"
+    },
+    "42113": {
+        "posicao": 566,
+        "nome": "Cuando Pase El Temblor",
+        "artista": "Soda Stereo",
+        "url": "https://www.cifraclub.com/soda-stereo/cuando-pase-el-temblor/"
+    },
+    "499187": {
+        "posicao": 567,
+        "nome": "El Mismo Aire",
+        "artista": "Camilo",
+        "url": "https://www.cifraclub.com/camilo-echeverry/el-mismo-aire/"
+    },
+    "468900": {
+        "posicao": 568,
+        "nome": "El Color de Tus Ojos",
+        "artista": "Banda MS de Sergio Lizárraga",
+        "url": "https://www.cifraclub.com/banda-ms/el-color-de-tus-ojos/"
+    },
+    "412208": {
+        "posicao": 569,
+        "nome": "Lo Mejor Para Los Dos (Todo de Cabeza)",
+        "artista": "Kaleth Morales",
+        "url": "https://www.cifraclub.com/kaleth-morales/todo-de-cabeza/"
+    },
+    "3212108": {
+        "posicao": 570,
+        "nome": "Digno de Adorar",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/digno-de-adorar/"
+    },
+    "650230": {
+        "posicao": 571,
+        "nome": "Poderoso Dios",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/poderoso-dios/"
+    },
+    "594100": {
+        "posicao": 572,
+        "nome": "Versos para pedir posada",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/versos-para-pedir-posada/"
+    },
+    "81049": {
+        "posicao": 573,
+        "nome": "505",
+        "artista": "Arctic Monkeys",
+        "url": "https://www.cifraclub.com/arctic-monkeys/505/"
+    },
+    "444097": {
+        "posicao": 574,
+        "nome": "Dios Poderoso",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/dios-poderoso/"
+    },
+    "505540": {
+        "posicao": 575,
+        "nome": "Amor Eterno",
+        "artista": "Juan Gabriel",
+        "url": "https://www.cifraclub.com/juan-gabriel/amor-eterno/"
+    },
+    "36242": {
+        "posicao": 576,
+        "nome": "Nada Fue Un Error",
+        "artista": "Coti",
+        "url": "https://www.cifraclub.com/coti/nada-fue-un-error/"
+    },
+    "475110": {
+        "posicao": 577,
+        "nome": "Loca",
+        "artista": "Tan Bionica",
+        "url": "https://www.cifraclub.com/tan-bionica/loca/"
+    },
+    "590096": {
+        "posicao": 578,
+        "nome": "Y mientras tanto el sol se muere",
+        "artista": "Indio Solari",
+        "url": "https://www.cifraclub.com/indio-solari/y-mientras-tanto-el-sol-se-muere/"
+    },
+    "3458699": {
+        "posicao": 579,
+        "nome": "Epifanía Final",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/epifania-final/"
+    },
+    "118088": {
+        "posicao": 580,
+        "nome": "Mariposas",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/mariposas/"
+    },
+    "56414": {
+        "posicao": 581,
+        "nome": "Sin Documentos",
+        "artista": "Los Rodríguez",
+        "url": "https://www.cifraclub.com/los-rodriguez/sin-documentos/"
+    },
+    "176046": {
+        "posicao": 582,
+        "nome": "Hay Momentos",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/hay-momentos/"
+    },
+    "502495": {
+        "posicao": 583,
+        "nome": "Vida En Abundancia",
+        "artista": "Coro Pascua Joven San Isidro",
+        "url": "https://www.cifraclub.com/coro-pascua-joven-san-isidro/vida-en-abundancia/"
+    },
+    "3374595": {
+        "posicao": 584,
+        "nome": "Que Vuelva Lo Santo Al Altar (Part. Montesanto)",
+        "artista": "Grupo Grace",
+        "url": "https://www.cifraclub.com/grupo-grace/que-vuelva-lo-santo-al-altar-part-montesanto/"
+    },
+    "433817": {
+        "posicao": 585,
+        "nome": "Caminando Por La Vida",
+        "artista": "Melendi",
+        "url": "https://www.cifraclub.com/melendi/caminando-por-la-vida/"
+    },
+    "36264": {
+        "posicao": 586,
+        "nome": "Me Voy",
+        "artista": "Julieta Venegas",
+        "url": "https://www.cifraclub.com/venegas-julieta/me-voy/"
+    },
+    "489023": {
+        "posicao": 587,
+        "nome": "Pa' Dónde Se Fue",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/pa-donde-se-fue/"
+    },
+    "11717": {
+        "posicao": 588,
+        "nome": "Let Down",
+        "artista": "Radiohead",
+        "url": "https://www.cifraclub.com/radiohead/let-down/"
+    },
+    "412047": {
+        "posicao": 589,
+        "nome": "Como Te Voy a Olvidar",
+        "artista": "Los Ángeles Azules",
+        "url": "https://www.cifraclub.com/los-angeles-azules/como-te-voy-a-olvidad/"
+    },
+    "3139973": {
+        "posicao": 590,
+        "nome": "Hecha Pa' Mí",
+        "artista": "Grupo Frontera",
+        "url": "https://www.cifraclub.com/grupo-frontera/hecha-pa-mi/"
+    },
+    "87559": {
+        "posicao": 591,
+        "nome": "Amores Lejanos",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/amores-lejanos/"
+    },
+    "172945": {
+        "posicao": 592,
+        "nome": "Te He Prometido",
+        "artista": "Leo Dan",
+        "url": "https://www.cifraclub.com/leo-dan/te-he-prometido/"
+    },
+    "475942": {
+        "posicao": 593,
+        "nome": "Nana Triste",
+        "artista": "Natalia Lacunza",
+        "url": "https://www.cifraclub.com/natalia-lacunza/nana-triste/"
+    },
+    "17536": {
+        "posicao": 594,
+        "nome": "Todo Cambia",
+        "artista": "Mercedes Sosa",
+        "url": "https://www.cifraclub.com/mercedes-sosa/todo-cambia/"
+    },
+    "442990": {
+        "posicao": 595,
+        "nome": "Corazón Pesebre",
+        "artista": "Rescate",
+        "url": "https://www.cifraclub.com/rescate/corazon-pesebre/"
+    },
+    "39427": {
+        "posicao": 596,
+        "nome": "Hasta Que Te Conocí",
+        "artista": "Juan Gabriel",
+        "url": "https://www.cifraclub.com/juan-gabriel/hasta-que-te-conoci/"
+    },
+    "498860": {
+        "posicao": 597,
+        "nome": "Chacarera Del Rancho",
+        "artista": "Los Nocheros",
+        "url": "https://www.cifraclub.com/los-nocheros/chacarera-del-rancho/"
+    },
+    "594066": {
+        "posicao": 598,
+        "nome": "No sé niño hermoso",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/no-se-nino-hermoso/"
+    },
+    "3114290": {
+        "posicao": 599,
+        "nome": "Bautizados En Fuego",
+        "artista": "Montesanto",
+        "url": "https://www.cifraclub.com/montesanto/bautizados-en-fuego/"
+    },
+    "711467": {
+        "posicao": 600,
+        "nome": "El Fin Del Mundo (Part. Olaya Axolotes Mexicanos)",
+        "artista": "La La Love You",
+        "url": "https://www.cifraclub.com/la-la-love-you/el-fin-del-mundo/"
+    },
+    "502468": {
+        "posicao": 601,
+        "nome": "Todo Se Lo Debo a El",
+        "artista": "Marcos Yaroide",
+        "url": "https://www.cifraclub.com/marcos-yaroide/todo-se-lo-debo-a-el/"
+    },
+    "688303": {
+        "posicao": 602,
+        "nome": "El Olvidao",
+        "artista": "Nestor Garnica",
+        "url": "https://www.cifraclub.com/nestor-garnica/el-olvidao/"
+    },
+    "784488": {
+        "posicao": 603,
+        "nome": "Christmas Kids",
+        "artista": "Roar",
+        "url": "https://www.cifraclub.com/roar/christmas-kids/"
+    },
+    "6003": {
+        "posicao": 604,
+        "nome": "Where Is My Mind",
+        "artista": "Pixies",
+        "url": "https://www.cifraclub.com/pixies/where-is-my-mind/"
+    },
+    "55302": {
+        "posicao": 605,
+        "nome": "Zafar",
+        "artista": "La Vela Puerca",
+        "url": "https://www.cifraclub.com/la-vela-puerca/zafar/"
+    },
+    "484": {
+        "posicao": 606,
+        "nome": "Here, There and Everywhere",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/here-there-and-everywhere/"
+    },
+    "8972": {
+        "posicao": 607,
+        "nome": "Don't Dream It's Over",
+        "artista": "Crowded House",
+        "url": "https://www.cifraclub.com/crowded-house/dont-dream-its-over/"
+    },
+    "52367": {
+        "posicao": 608,
+        "nome": "No Dejes Que",
+        "artista": "Caifanes",
+        "url": "https://www.cifraclub.com/caifanes/no-dejes-que/"
+    },
+    "65306": {
+        "posicao": 609,
+        "nome": "Yo Vengo a Ofrecer Mi Corazón",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/yo-vengo-ofrecer-mi-corazon/"
+    },
+    "397758": {
+        "posicao": 610,
+        "nome": "Rey",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/rey/"
+    },
+    "649793": {
+        "posicao": 611,
+        "nome": "La Cosecha",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/la-cosecha/"
+    },
+    "111620": {
+        "posicao": 612,
+        "nome": "Todo Cambio",
+        "artista": "Camila",
+        "url": "https://www.cifraclub.com/camila/todo-cambio/"
+    },
+    "258919": {
+        "posicao": 613,
+        "nome": "Soñe",
+        "artista": "Zoé",
+        "url": "https://www.cifraclub.com/zoe/soe/"
+    },
+    "622762": {
+        "posicao": 614,
+        "nome": "Que nadie sepa mi sufrir",
+        "artista": "Julio Jaramillo",
+        "url": "https://www.cifraclub.com/julio-jaramillo/que-nadie-sepa-mi-sufrir/"
+    },
+    "415430": {
+        "posicao": 615,
+        "nome": "Aprender a Quererte",
+        "artista": "Morat",
+        "url": "https://www.cifraclub.com/morat/aprender-a-quererte/"
+    },
+    "451568": {
+        "posicao": 616,
+        "nome": "Ex de Verdade",
+        "artista": "Ha*Ash",
+        "url": "https://www.cifraclub.com/ha-ash-musicas/ex-de-verdade/"
+    },
+    "42578": {
+        "posicao": 617,
+        "nome": "Tren Al Sur",
+        "artista": "Los Prisioneros",
+        "url": "https://www.cifraclub.com/los-prisioneros/tren-al-sur/"
+    },
+    "593949": {
+        "posicao": 618,
+        "nome": "A Belén pastores",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/a-belen-pastores/"
+    },
+    "3274888": {
+        "posicao": 619,
+        "nome": "Melancolía",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/melancolia/"
+    },
+    "43711": {
+        "posicao": 620,
+        "nome": "La Playa",
+        "artista": "La Oreja de Van Gogh",
+        "url": "https://www.cifraclub.com/la-oreja-de-van-gogh-musicas/la-playa/"
+    },
+    "142570": {
+        "posicao": 621,
+        "nome": "Still Loving You",
+        "artista": "Scorpions",
+        "url": "https://www.cifraclub.com/scorpions/still-lovin-you/"
+    },
+    "324981": {
+        "posicao": 622,
+        "nome": "Sweater Weather",
+        "artista": "The Neighbourhood",
+        "url": "https://www.cifraclub.com/the-neighbourhood/sweater-weather/"
+    },
+    "3235975": {
+        "posicao": 623,
+        "nome": "Dime",
+        "artista": "Silvana Estrada",
+        "url": "https://www.cifraclub.com/silvana-estrada/dime/"
+    },
+    "3118046": {
+        "posicao": 624,
+        "nome": "Huracán",
+        "artista": "Hakuna Group Music",
+        "url": "https://www.cifraclub.com/hakuna-group-music/huracan/"
+    },
+    "129991": {
+        "posicao": 625,
+        "nome": "Un Osito De Peluche De Taiwan",
+        "artista": "Los Auténticos Decadentes",
+        "url": "https://www.cifraclub.com/los-autenticos-decadentes/un-osito-de-peluche-de-taiwan/"
+    },
+    "313653": {
+        "posicao": 626,
+        "nome": "En Tu Luz",
+        "artista": "En Espiritu Y En Verdad",
+        "url": "https://www.cifraclub.com/en-espiritu-en-verdad/en-tu-luz/"
+    },
+    "937686": {
+        "posicao": 627,
+        "nome": "Dios Está Aquí",
+        "artista": "Cindy Barrera",
+        "url": "https://www.cifraclub.com/cindy-barrera/dios-esta-aqui/"
+    },
+    "38885": {
+        "posicao": 628,
+        "nome": "I'm Yours",
+        "artista": "Jason Mraz",
+        "url": "https://www.cifraclub.com/jason-mraz/im-yours/"
+    },
+    "735645": {
+        "posicao": 629,
+        "nome": "Danzando (part. Christine D'Clario, Travy Joe y Daniel Calveti)",
+        "artista": "Gateway Worship Español",
+        "url": "https://www.cifraclub.com/gateway-worship-espanol/danzando-part-christine-d-clario-travy-joe-y-daniel-calveti/"
+    },
+    "3414067": {
+        "posicao": 630,
+        "nome": "LA GRACIOSA (part. Elvis Crespo)",
+        "artista": "Quevedo",
+        "url": "https://www.cifraclub.com/quevedo/la-graciosa-part-elvis-crespo/"
+    },
+    "170836": {
+        "posicao": 631,
+        "nome": "El Borde de Su Manto",
+        "artista": "Alvarado",
+        "url": "https://www.cifraclub.com/alvarado/el-borde-de-su-manto/"
+    },
+    "887": {
+        "posicao": 632,
+        "nome": "Everlong",
+        "artista": "Foo Fighters",
+        "url": "https://www.cifraclub.com/foo-fighters/everlong/"
+    },
+    "3330591": {
+        "posicao": 633,
+        "nome": "Puñaladas (Part. Lauta y Tote)",
+        "artista": "Amigo de Artistas",
+        "url": "https://www.cifraclub.com/amigo-de-artistas/punaladas/"
+    },
+    "14607": {
+        "posicao": 634,
+        "nome": "Bamboléo",
+        "artista": "Gipsy Kings",
+        "url": "https://www.cifraclub.com/gipsy-kings/bamboleo/"
+    },
+    "220265": {
+        "posicao": 635,
+        "nome": "Temprano Yo Te Buscaré",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/temprano-yo-te-buscare/"
+    },
+    "43973": {
+        "posicao": 636,
+        "nome": "Se Vos",
+        "artista": "Almafuerte",
+        "url": "https://www.cifraclub.com/almafuerte/se-vos/"
+    },
+    "462742": {
+        "posicao": 637,
+        "nome": "O Holy Night",
+        "artista": "Hillsong Worship",
+        "url": "https://www.cifraclub.com/hillsong-worship/o-holy-night/"
+    },
+    "590204": {
+        "posicao": 638,
+        "nome": "El poder de tu amor",
+        "artista": "Ingrid Rosario",
+        "url": "https://www.cifraclub.com/ingrid-rosario/el-poder-de-tu-amor/"
+    },
+    "478683": {
+        "posicao": 639,
+        "nome": "Si Supieras",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/si-supieras/"
+    },
+    "508313": {
+        "posicao": 640,
+        "nome": "Fuiste Lo Mejor",
+        "artista": "Intoxicados",
+        "url": "https://www.cifraclub.com/intoxicados/fuiste-lo-mejor/"
+    },
+    "458648": {
+        "posicao": 641,
+        "nome": "Un Poco Loco",
+        "artista": "Disney",
+        "url": "https://www.cifraclub.com/disney/un-poco-loco/"
+    },
+    "3116441": {
+        "posicao": 642,
+        "nome": "Carencias de Cordura",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/carencias-de-cordura/"
+    },
+    "8679": {
+        "posicao": 643,
+        "nome": "Vivir Sin Aire",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/vivir-sin-aire/"
+    },
+    "41426": {
+        "posicao": 644,
+        "nome": "Todo Un Palo",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/todo-un-palo/"
+    },
+    "609492": {
+        "posicao": 645,
+        "nome": "Lindo Adorno Pa´ Mi Apero",
+        "artista": "Lázaro Caballero",
+        "url": "https://www.cifraclub.com/lazaro-caballero/lindo-adorno-pa-mi-apero/"
+    },
+    "729037": {
+        "posicao": 646,
+        "nome": "Supermercado",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/supermercado/"
+    },
+    "653461": {
+        "posicao": 647,
+        "nome": "El niño del tambor",
+        "artista": "Moderatto",
+        "url": "https://www.cifraclub.com/moderatto/el-nino-del-tambor/"
+    },
+    "56804": {
+        "posicao": 648,
+        "nome": "Vuelos",
+        "artista": "Bersuit Vergarabat",
+        "url": "https://www.cifraclub.com/bersuit-vergarabat/vuelos/"
+    },
+    "18577": {
+        "posicao": 649,
+        "nome": "Dejaria Todo",
+        "artista": "Chayanne",
+        "url": "https://www.cifraclub.com/chayanne/dejaria-todo/"
+    },
+    "121099": {
+        "posicao": 650,
+        "nome": "Careless Whisper",
+        "artista": "George Michael",
+        "url": "https://www.cifraclub.com/george-michael/careless-whisper/"
+    },
+    "3098523": {
+        "posicao": 651,
+        "nome": "¿Quién Podrá?",
+        "artista": "Averly Morillo",
+        "url": "https://www.cifraclub.com/averly-morillo/quien-podra/"
+    },
+    "170276": {
+        "posicao": 652,
+        "nome": "Puesto",
+        "artista": "Babasónicos",
+        "url": "https://www.cifraclub.com/babasonicos/puesto/"
+    },
+    "704988": {
+        "posicao": 653,
+        "nome": "Drivers License",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/drivers-license/"
+    },
+    "388022": {
+        "posicao": 654,
+        "nome": "Pupilas Lejanas",
+        "artista": "Los Pericos",
+        "url": "https://www.cifraclub.com/los-pericos/pupilas-lejanas/"
+    },
+    "45462": {
+        "posicao": 655,
+        "nome": "Confesiones de Invierno",
+        "artista": "Sui Generis",
+        "url": "https://www.cifraclub.com/sui-generis/confesiones-de-invierno/"
+    },
+    "237968": {
+        "posicao": 656,
+        "nome": "The One That Got Away",
+        "artista": "Katy Perry",
+        "url": "https://www.cifraclub.com/katy-perry/the-one-that-got-away/"
+    },
+    "482": {
+        "posicao": 657,
+        "nome": "Help!",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/help/"
+    },
+    "8727": {
+        "posicao": 658,
+        "nome": "Angels",
+        "artista": "Robbie Williams",
+        "url": "https://www.cifraclub.com/robbie-williams/angels/"
+    },
+    "28641": {
+        "posicao": 659,
+        "nome": "Kilometros",
+        "artista": "Sin Bandera",
+        "url": "https://www.cifraclub.com/sin-bandera/kilometros/"
+    },
+    "38201": {
+        "posicao": 660,
+        "nome": "Te Quiero Tanto",
+        "artista": "Ov7",
+        "url": "https://www.cifraclub.com/ov7/te-quiero-tanto/"
+    },
+    "63978": {
+        "posicao": 661,
+        "nome": "La Guitarra",
+        "artista": "Los Auténticos Decadentes",
+        "url": "https://www.cifraclub.com/los-autenticos-decadentes/la-guitarra/"
+    },
+    "70707": {
+        "posicao": 662,
+        "nome": "La Casa de Dios",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/la-casa-de-dios/"
+    },
+    "606319": {
+        "posicao": 663,
+        "nome": "Es Navidad",
+        "artista": "Tercer Cielo",
+        "url": "https://www.cifraclub.com/tercer-cielo/es-navidad/"
+    },
+    "605329": {
+        "posicao": 664,
+        "nome": "Vivo",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/vivo/"
+    },
+    "50835": {
+        "posicao": 665,
+        "nome": "El Che Y Los Rolling Stones",
+        "artista": "Los Rancheros",
+        "url": "https://www.cifraclub.com/los-rancheros/el-che-los-rolling-stones/"
+    },
+    "653810": {
+        "posicao": 666,
+        "nome": "Amárrame",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/amarrame/"
+    },
+    "468938": {
+        "posicao": 667,
+        "nome": "De Ellos Aprendí",
+        "artista": "David Rees",
+        "url": "https://www.cifraclub.com/david-rees/de-ellos-aprendi/"
+    },
+    "615815": {
+        "posicao": 668,
+        "nome": "Lo que un día fue no será",
+        "artista": "Macha y El Bloque Depresivo",
+        "url": "https://www.cifraclub.com/bloque-depresivo/lo-que-un-dia-fue-no-sera/"
+    },
+    "651938": {
+        "posicao": 669,
+        "nome": "Entre a mi pago sin golpear",
+        "artista": "Mercedes Sosa",
+        "url": "https://www.cifraclub.com/mercedes-sosa/entre-a-mi-pago-sin-golpear/"
+    },
+    "159269": {
+        "posicao": 670,
+        "nome": "Aunque No Sea Conmigo",
+        "artista": "Bunbury",
+        "url": "https://www.cifraclub.com/enrique-bunbury/aunque-no-sea-conmigo/"
+    },
+    "457220": {
+        "posicao": 671,
+        "nome": "Si Puedes Perdonar",
+        "artista": "El Libro de La Vida",
+        "url": "https://www.cifraclub.com/el-libro-de-la-vida/si-puedes-perdonar/"
+    },
+    "478486": {
+        "posicao": 672,
+        "nome": "No Se Va",
+        "artista": "Morat",
+        "url": "https://www.cifraclub.com/morat/no-se-va/"
+    },
+    "276963": {
+        "posicao": 673,
+        "nome": "Solamente Tú",
+        "artista": "Pablo Alborán",
+        "url": "https://www.cifraclub.com/pablo-alboran/solamente-tu/"
+    },
+    "424731": {
+        "posicao": 674,
+        "nome": "Odiame",
+        "artista": "Julio Jaramillo",
+        "url": "https://www.cifraclub.com/julio-jaramillo/odiame/"
+    },
+    "494659": {
+        "posicao": 675,
+        "nome": "Puente Carretero",
+        "artista": "Los Manseros Santiagueños",
+        "url": "https://www.cifraclub.com/los-manseros-santiagueos/puente-carretero/"
+    },
+    "295502": {
+        "posicao": 676,
+        "nome": "Creo En Tí",
+        "artista": "Reik",
+        "url": "https://www.cifraclub.com/reik/creo-en-ti/"
+    },
+    "690195": {
+        "posicao": 677,
+        "nome": "Te Juro Que Te Amo",
+        "artista": "Los Terricolas",
+        "url": "https://www.cifraclub.com/los-terricolas/te-juro-que-te-amo/"
+    },
+    "411425": {
+        "posicao": 678,
+        "nome": "Hay Libertad",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/hay-libertad/"
+    },
+    "438231": {
+        "posicao": 679,
+        "nome": "La Incondicional",
+        "artista": "Luis Miguel",
+        "url": "https://www.cifraclub.com/luis-miguel/la-incondicional/"
+    },
+    "3170214": {
+        "posicao": 680,
+        "nome": "Otra Noche de Llorar",
+        "artista": "Mon Laferte",
+        "url": "https://www.cifraclub.com/mon-laferte/otra-noche-de-llorar/"
+    },
+    "3101683": {
+        "posicao": 681,
+        "nome": "Gratitud / Gracias (Medley)",
+        "artista": "Generación 12",
+        "url": "https://www.cifraclub.com/generacion-12/gratitud-gracias-medley/"
+    },
+    "280916": {
+        "posicao": 682,
+        "nome": "No Soy De Aqui",
+        "artista": "Facundo Cabral",
+        "url": "https://www.cifraclub.com/facundo-cabral/no-soy-de-aqui/"
+    },
+    "1512": {
+        "posicao": 683,
+        "nome": "Comfortably Numb",
+        "artista": "Pink Floyd",
+        "url": "https://www.cifraclub.com/pink-floyd/comfortably-numb/"
+    },
+    "93285": {
+        "posicao": 684,
+        "nome": "Hey There Delilah",
+        "artista": "Plain White T's",
+        "url": "https://www.cifraclub.com/plain-white-ts/hey-there-delilah/"
+    },
+    "106276": {
+        "posicao": 685,
+        "nome": "Paloma",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/paloma/"
+    },
+    "395009": {
+        "posicao": 686,
+        "nome": "Dios El Más Grande",
+        "artista": "Juan Carlos Alvarado",
+        "url": "https://www.cifraclub.com/juan-carlos-alvarado/dios-el-mas-grande/"
+    },
+    "438497": {
+        "posicao": 687,
+        "nome": "Amiga",
+        "artista": "Miguel Bosé",
+        "url": "https://www.cifraclub.com/bose-miguel/amiga/"
+    },
+    "4740": {
+        "posicao": 688,
+        "nome": "Si Te Vas",
+        "artista": "Shakira",
+        "url": "https://www.cifraclub.com/shakira/si-te-vas/"
+    },
+    "389984": {
+        "posicao": 689,
+        "nome": "Hoja En Blanco",
+        "artista": "Dread Mar I",
+        "url": "https://www.cifraclub.com/dread-mar-i/hoja-en-blanco/"
+    },
+    "6603": {
+        "posicao": 690,
+        "nome": "Your Song",
+        "artista": "Elton John",
+        "url": "https://www.cifraclub.com/elton-john/your-song/"
+    },
+    "663739": {
+        "posicao": 691,
+        "nome": "Tu Amor",
+        "artista": "Charly García",
+        "url": "https://www.cifraclub.com/charly-garcia/tu-amor/"
+    },
+    "21483": {
+        "posicao": 692,
+        "nome": "Historia de un Amor",
+        "artista": "Los Panchos",
+        "url": "https://www.cifraclub.com/trio-los-panchos/historia-de-un-amor/"
+    },
+    "685068": {
+        "posicao": 693,
+        "nome": "Chacarera Del Olvido",
+        "artista": "Chaqueño Palavecino",
+        "url": "https://www.cifraclub.com/chaqueno-palavecino/chacarera-del-olvido/"
+    },
+    "626700": {
+        "posicao": 694,
+        "nome": "Es Navidad",
+        "artista": "Rojo",
+        "url": "https://www.cifraclub.com/rojo/es-navidad/"
+    },
+    "22215": {
+        "posicao": 695,
+        "nome": "Take Me Home, Country Roads",
+        "artista": "John Denver",
+        "url": "https://www.cifraclub.com/john-denver/take-me-home-country-roads/"
+    },
+    "3095681": {
+        "posicao": 696,
+        "nome": "Hay Un Rey",
+        "artista": "TOMATULUGAR",
+        "url": "https://www.cifraclub.com/toma-tu-lugar/hay-un-rey/"
+    },
+    "33993": {
+        "posicao": 697,
+        "nome": "Pronta Entrega",
+        "artista": "Virus",
+        "url": "https://www.cifraclub.com/virus/pronta-entrega/"
+    },
+    "275845": {
+        "posicao": 698,
+        "nome": "A Thousand Years",
+        "artista": "Christina Perri",
+        "url": "https://www.cifraclub.com/christina-perri/a-thousand-years/"
+    },
+    "594067": {
+        "posicao": 699,
+        "nome": "Pastores Venid",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/pastores-venid/"
+    },
+    "649730": {
+        "posicao": 700,
+        "nome": "Dame De Beber",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/dame-de-beber/"
+    },
+    "3301993": {
+        "posicao": 701,
+        "nome": "Coritos de Noche Buena",
+        "artista": "Israel & New Breed",
+        "url": "https://www.cifraclub.com/israel-houghton-new-breed/coritos-de-noche-buena/"
+    },
+    "3125964": {
+        "posicao": 702,
+        "nome": "Lo Que Hay X Aquí",
+        "artista": "Rels B",
+        "url": "https://www.cifraclub.com/rels-b/lo-que-hay-x-aqui/"
+    },
+    "100660": {
+        "posicao": 703,
+        "nome": "Valerie",
+        "artista": "Amy Winehouse",
+        "url": "https://www.cifraclub.com/amy-winehouse/valerie/"
+    },
+    "407694": {
+        "posicao": 704,
+        "nome": "Como Te Atreves",
+        "artista": "Morat",
+        "url": "https://www.cifraclub.com/morat/como-te-atreves/"
+    },
+    "45815": {
+        "posicao": 705,
+        "nome": "Eres Todopoderoso",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/eres-todopoderoso/"
+    },
+    "649740": {
+        "posicao": 706,
+        "nome": "Dios De Lo Imposible",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/dios-de-lo-imposible/"
+    },
+    "723332": {
+        "posicao": 707,
+        "nome": "Manos de Tijera",
+        "artista": "Camilo",
+        "url": "https://www.cifraclub.com/camilo-echeverry/manos-de-tijera/"
+    },
+    "3133987": {
+        "posicao": 708,
+        "nome": "Amor",
+        "artista": "Emmanuel Cortes",
+        "url": "https://www.cifraclub.com/emanuel-cortes/amor/"
+    },
+    "473950": {
+        "posicao": 709,
+        "nome": "Confieso",
+        "artista": "Kany García",
+        "url": "https://www.cifraclub.com/kany-garcia/confieso/"
+    },
+    "294446": {
+        "posicao": 710,
+        "nome": "La de La Mala Suerte",
+        "artista": "Jesse & Joy",
+        "url": "https://www.cifraclub.com/jesse-joy/la-de-la-mala-suerte/"
+    },
+    "657218": {
+        "posicao": 711,
+        "nome": "El aire de la calle",
+        "artista": "Los Delinqüentes",
+        "url": "https://www.cifraclub.com/los-delinquentes/el-aire-de-la-calle/"
+    },
+    "3292544": {
+        "posicao": 712,
+        "nome": "Turista",
+        "artista": "Macha y El Bloque Depresivo",
+        "url": "https://www.cifraclub.com/bloque-depresivo/turista/"
+    },
+    "219812": {
+        "posicao": 713,
+        "nome": "Hallelujah (Aleluya)",
+        "artista": "Il Divo",
+        "url": "https://www.cifraclub.com/il-divo/hallelujah-aleluya/"
+    },
+    "38257": {
+        "posicao": 714,
+        "nome": "Un Vestido Y Un Amor",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/un-vestido-un-amor/"
+    },
+    "257963": {
+        "posicao": 715,
+        "nome": "Atrae Mi Corazón",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/atrae-mi-corazon/"
+    },
+    "354074": {
+        "posicao": 716,
+        "nome": "Que Se Llene Tu Casa",
+        "artista": "Ingrid Rosario",
+        "url": "https://www.cifraclub.com/ingrid-rosario/que-se-llene-tu-casa/"
+    },
+    "702925": {
+        "posicao": 717,
+        "nome": "It's Beginning To Look a Lot Like Christmas",
+        "artista": "Michael Bublé",
+        "url": "https://www.cifraclub.com/michael-buble/its-beginning-to-look-a-lot-like-christmas/"
+    },
+    "384031": {
+        "posicao": 718,
+        "nome": "Corazón",
+        "artista": "Los Auténticos Decadentes",
+        "url": "https://www.cifraclub.com/los-autenticos-decadentes/corazon/"
+    },
+    "49459": {
+        "posicao": 719,
+        "nome": "Remolineando",
+        "artista": "Fernel Monroy",
+        "url": "https://www.cifraclub.com/fernel-monroy/remolineando/"
+    },
+    "729744": {
+        "posicao": 720,
+        "nome": "Va a Ser Difícil Olvidar",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/va-a-ser-dificil-olvidar/"
+    },
+    "3256674": {
+        "posicao": 721,
+        "nome": "Dios de Generaciones",
+        "artista": "David Scarpeta",
+        "url": "https://www.cifraclub.com/david-scarpeta/dios-de-generaciones/"
+    },
+    "60590": {
+        "posicao": 722,
+        "nome": "Mi Primer Dia Sin Ti",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/mi-primer-dia-sin-ti/"
+    },
+    "3407893": {
+        "posicao": 723,
+        "nome": "Great Expectation",
+        "artista": "SIENNA SPIRO",
+        "url": "https://www.cifraclub.com/sienna-spiro/great-expectation/"
+    },
+    "124759": {
+        "posicao": 724,
+        "nome": "No Tengo Ganas",
+        "artista": "Intoxicados",
+        "url": "https://www.cifraclub.com/intoxicados/no-tengo-ganas/"
+    },
+    "722284": {
+        "posicao": 725,
+        "nome": "Incomprensible Amor",
+        "artista": "New Wine",
+        "url": "https://www.cifraclub.com/new-wine/incomprensible-amor/"
+    },
+    "25424": {
+        "posicao": 726,
+        "nome": "Feel Good Inc.",
+        "artista": "Gorillaz",
+        "url": "https://www.cifraclub.com/gorillaz/feel-good-inc/"
+    },
+    "3192948": {
+        "posicao": 727,
+        "nome": "Cuidado Que Te Supero",
+        "artista": "Sharon y los Camperos del Chamame",
+        "url": "https://www.cifraclub.com/sharon-y-los-camperos-del-chamame/cuidado-que-te-supero/"
+    },
+    "428989": {
+        "posicao": 728,
+        "nome": "La Melodia de Dios",
+        "artista": "Tan Bionica",
+        "url": "https://www.cifraclub.com/tan-bionica/la-melodia-de-dios/"
+    },
+    "420097": {
+        "posicao": 729,
+        "nome": "Canción de Las Simples Cosas",
+        "artista": "Mercedes Sosa",
+        "url": "https://www.cifraclub.com/mercedes-sosa/cancion-de-las-simples-cosas/"
+    },
+    "402208": {
+        "posicao": 730,
+        "nome": "Santa Tell Me",
+        "artista": "Ariana Grande",
+        "url": "https://www.cifraclub.com/ariana-grande/santa-tell-me/"
+    },
+    "212141": {
+        "posicao": 731,
+        "nome": "Balderrama",
+        "artista": "Mercedes Sosa",
+        "url": "https://www.cifraclub.com/mercedes-sosa/balderrama/"
+    },
+    "304448": {
+        "posicao": 732,
+        "nome": "Brindis",
+        "artista": "Soledad",
+        "url": "https://www.cifraclub.com/soledad-pastorutti/brindis/"
+    },
+    "34803": {
+        "posicao": 733,
+        "nome": "El Problema",
+        "artista": "Ricardo Arjona",
+        "url": "https://www.cifraclub.com/arjona-ricardo/el-problema/"
+    },
+    "440053": {
+        "posicao": 734,
+        "nome": "Me Quedo Aquí",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/me-quedo-aqui/"
+    },
+    "79068": {
+        "posicao": 735,
+        "nome": "Perfecta",
+        "artista": "Miranda!",
+        "url": "https://www.cifraclub.com/miranda/perfecta/"
+    },
+    "3151583": {
+        "posicao": 736,
+        "nome": "LAS NOCHES",
+        "artista": "Junior H",
+        "url": "https://www.cifraclub.com/junior-h/las-noches/"
+    },
+    "337330": {
+        "posicao": 737,
+        "nome": "Abrázame Muy Fuerte",
+        "artista": "Juan Gabriel",
+        "url": "https://www.cifraclub.com/juan-gabriel/abrazame-muy-fuerte/"
+    },
+    "3132605": {
+        "posicao": 738,
+        "nome": "Sailor Song",
+        "artista": "Gigi Perez",
+        "url": "https://www.cifraclub.com/gigi-perez/sailor-song/"
+    },
+    "9576": {
+        "posicao": 739,
+        "nome": "Across The Universe",
+        "artista": "The Beatles",
+        "url": "https://www.cifraclub.com/the-beatles/across-the-universe/"
+    },
+    "390488": {
+        "posicao": 740,
+        "nome": "Bajo El Agua",
+        "artista": "Manuel Medrano",
+        "url": "https://www.cifraclub.com/manuel-medrano/bajo-el-agua/"
+    },
+    "915": {
+        "posicao": 741,
+        "nome": "Basket Case",
+        "artista": "Green Day",
+        "url": "https://www.cifraclub.com/green-day/basket-case/"
+    },
+    "33645": {
+        "posicao": 742,
+        "nome": "Tabaco y Chanel",
+        "artista": "Bacilos",
+        "url": "https://www.cifraclub.com/bacilos/tabaco-chanel/"
+    },
+    "3139801": {
+        "posicao": 743,
+        "nome": "Si Supieran",
+        "artista": "Serko",
+        "url": "https://www.cifraclub.com/serko/si-supieran/"
+    },
+    "290645": {
+        "posicao": 744,
+        "nome": "Mi Corazón Encantado",
+        "artista": "Dragon Ball GT",
+        "url": "https://www.cifraclub.com/dragon-ball-gt/mi-corazon-encantado/"
+    },
+    "173643": {
+        "posicao": 745,
+        "nome": "A Rodar Mi Vida",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/a-rodar-mi-vida/"
+    },
+    "403590": {
+        "posicao": 746,
+        "nome": "Yo Quería",
+        "artista": "Cristian Castro",
+        "url": "https://www.cifraclub.com/castro-cristian/yo-queria/"
+    },
+    "589644": {
+        "posicao": 747,
+        "nome": "Oh noche divina!",
+        "artista": "Adoración La IBI",
+        "url": "https://www.cifraclub.com/la-ibi/oh-noche-divina/"
+    },
+    "29043": {
+        "posicao": 748,
+        "nome": "Color Esperanza",
+        "artista": "Diego Torres",
+        "url": "https://www.cifraclub.com/diego-torres-musicas/color-esperanza/"
+    },
+    "311393": {
+        "posicao": 749,
+        "nome": "Supe Que Me Amabas",
+        "artista": "Marcela Gandara",
+        "url": "https://www.cifraclub.com/marcela-gandara/supe-que-me-amabas/"
+    },
+    "3128030": {
+        "posicao": 750,
+        "nome": "Dijiste Sí (part. La Anunciación)",
+        "artista": "LUISPO",
+        "url": "https://www.cifraclub.com/luispo/dijiste-si-part-la-anunciacion/"
+    },
+    "18047": {
+        "posicao": 751,
+        "nome": "There Is A Light That Never Goes Out",
+        "artista": "The Smiths",
+        "url": "https://www.cifraclub.com/the-smiths/there-is-light-that-never-goes-out/"
+    },
+    "6973": {
+        "posicao": 752,
+        "nome": "Stop Crying Your Heart Out",
+        "artista": "Oasis",
+        "url": "https://www.cifraclub.com/oasis/stop-crying-your-heart-out/"
+    },
+    "243535": {
+        "posicao": 753,
+        "nome": "Amor Eterno",
+        "artista": "Rocío Durcal",
+        "url": "https://www.cifraclub.com/rocio-durcal/amor-eterno/"
+    },
+    "290175": {
+        "posicao": 754,
+        "nome": "Una Nueva Noche Fria",
+        "artista": "Callejeros",
+        "url": "https://www.cifraclub.com/callejeros/una-nueva-noche-fria/"
+    },
+    "412614": {
+        "posicao": 755,
+        "nome": "Adios Amor",
+        "artista": "Christian Nodal",
+        "url": "https://www.cifraclub.com/christian-nodal/adios-amor/"
+    },
+    "3116912": {
+        "posicao": 756,
+        "nome": "Bienvenido Seas",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/bienvenido-seas/"
+    },
+    "9909": {
+        "posicao": 757,
+        "nome": "Father And Son",
+        "artista": "Cat Stevens",
+        "url": "https://www.cifraclub.com/cat-stevens/father-and-son/"
+    },
+    "15699": {
+        "posicao": 758,
+        "nome": "A Horse With No Name",
+        "artista": "America",
+        "url": "https://www.cifraclub.com/america/a-horse-with-no-name/"
+    },
+    "3298227": {
+        "posicao": 759,
+        "nome": "Fum, Fum, Fum (25 de Diciembre)",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/fum-fum-fum-25-de-diciembre/"
+    },
+    "50830": {
+        "posicao": 760,
+        "nome": "Rasguña Las Piedras",
+        "artista": "Sui Generis",
+        "url": "https://www.cifraclub.com/sui-generis/rasgua-las-piedras/"
+    },
+    "424537": {
+        "posicao": 761,
+        "nome": "¿Qué es Dios?",
+        "artista": "Las Pastillas del Abuelo",
+        "url": "https://www.cifraclub.com/las-pastillas-del-abuelo/que-es-dios/"
+    },
+    "333764": {
+        "posicao": 762,
+        "nome": "Arruinarse",
+        "artista": "Tan Bionica",
+        "url": "https://www.cifraclub.com/tan-bionica/arruinarse/"
+    },
+    "469273": {
+        "posicao": 763,
+        "nome": "Dios Imparable",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/dios-imparable/"
+    },
+    "482170": {
+        "posicao": 764,
+        "nome": "Vampi",
+        "artista": "Babasónicos",
+        "url": "https://www.cifraclub.com/babasonicos/vampi/"
+    },
+    "450786": {
+        "posicao": 765,
+        "nome": "Laura No Está",
+        "artista": "Nek (IT)",
+        "url": "https://www.cifraclub.com/nek/laura-no-esta/"
+    },
+    "701686": {
+        "posicao": 766,
+        "nome": "Jesús mi fiel amigo",
+        "artista": "Abel Zabala",
+        "url": "https://www.cifraclub.com/abel-zabala/jesus-mi-fiel-amigo/"
+    },
+    "4881": {
+        "posicao": 767,
+        "nome": "Highway To Hell",
+        "artista": "AC/DC",
+        "url": "https://www.cifraclub.com/ac-dc/highway-to-hell/"
+    },
+    "390020": {
+        "posicao": 768,
+        "nome": "Lo Único Que Quiero",
+        "artista": "Marco Barrientos",
+        "url": "https://www.cifraclub.com/marco-barrientos/lo-nico-que-quiero/"
+    },
+    "506090": {
+        "posicao": 769,
+        "nome": "Aqui Te Espero",
+        "artista": "Abel Pintos",
+        "url": "https://www.cifraclub.com/abel-pintos/aqui-te-espero/"
+    },
+    "588588": {
+        "posicao": 770,
+        "nome": "Algo está pasando",
+        "artista": "Oasis Ministry",
+        "url": "https://www.cifraclub.com/oasis-ministry/algo-esta-pasando/"
+    },
+    "608096": {
+        "posicao": 771,
+        "nome": "Amor Violento",
+        "artista": "Los Tres",
+        "url": "https://www.cifraclub.com/los-tres/amor-violento/"
+    },
+    "267451": {
+        "posicao": 772,
+        "nome": "Bendito Jesús",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/bendito-jesus/"
+    },
+    "317763": {
+        "posicao": 773,
+        "nome": "El Nos Ama",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/el-nos-ama/"
+    },
+    "486910": {
+        "posicao": 774,
+        "nome": "Prohibido",
+        "artista": "Callejeros",
+        "url": "https://www.cifraclub.com/callejeros/prohibido/"
+    },
+    "70774": {
+        "posicao": 775,
+        "nome": "Te Quiero Igual",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/te-quiero-igual/"
+    },
+    "615804": {
+        "posicao": 776,
+        "nome": "Aunque no sea conmigo",
+        "artista": "Macha y El Bloque Depresivo",
+        "url": "https://www.cifraclub.com/bloque-depresivo/aunque-no-sea-conmigo/"
+    },
+    "44390": {
+        "posicao": 777,
+        "nome": "Purple Rain",
+        "artista": "Prince",
+        "url": "https://www.cifraclub.com/prince/purple-rain/"
+    },
+    "237686": {
+        "posicao": 778,
+        "nome": "Ángel",
+        "artista": "Elefante",
+        "url": "https://www.cifraclub.com/elefante/angel/"
+    },
+    "490325": {
+        "posicao": 779,
+        "nome": "Un Ramito de Violetas",
+        "artista": "Cecilia",
+        "url": "https://www.cifraclub.com/cecilia/un-ramito-de-violetas/"
+    },
+    "1849": {
+        "posicao": 780,
+        "nome": "With Or Without You",
+        "artista": "U2",
+        "url": "https://www.cifraclub.com/u2/with-or-without-you/"
+    },
+    "480056": {
+        "posicao": 781,
+        "nome": "Talismán",
+        "artista": "Rata Blanca",
+        "url": "https://www.cifraclub.com/rata-blanca/talisman/"
+    },
+    "21286": {
+        "posicao": 782,
+        "nome": "If I Ain't Got You",
+        "artista": "Alicia Keys",
+        "url": "https://www.cifraclub.com/alicia-keys/if-aint-got-you/"
+    },
+    "593969": {
+        "posicao": 783,
+        "nome": "Ay del Chiquirritin",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/ay-del-chiquirritin/"
+    },
+    "619469": {
+        "posicao": 784,
+        "nome": "Estar Contigo",
+        "artista": "Job Gonzalez",
+        "url": "https://www.cifraclub.com/job-gonzalez/estar-contigo/"
+    },
+    "642625": {
+        "posicao": 785,
+        "nome": "Me muero por conocerte",
+        "artista": "Alex Ubago",
+        "url": "https://www.cifraclub.com/alex-ubago/me-muero-por-conocerte/"
+    },
+    "3107763": {
+        "posicao": 786,
+        "nome": "Fiesta En El Desierto",
+        "artista": "Montesanto",
+        "url": "https://www.cifraclub.com/montesanto/fiesta-en-el-desierto/"
+    },
+    "3433519": {
+        "posicao": 787,
+        "nome": "Stop The Wedding!",
+        "artista": "Ashe",
+        "url": "https://www.cifraclub.com/ashe/stop-the-wedding/"
+    },
+    "474773": {
+        "posicao": 788,
+        "nome": "Garganta Con Arena",
+        "artista": "Cacho Castaña",
+        "url": "https://www.cifraclub.com/cacho-castaa/garganta-con-arena/"
+    },
+    "360441": {
+        "posicao": 789,
+        "nome": "Un Pacto Con Dios",
+        "artista": "Rabito",
+        "url": "https://www.cifraclub.com/rabito/un-pacto-con-dios/"
+    },
+    "67149": {
+        "posicao": 790,
+        "nome": "Un Poco De Amor Francés",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/un-poco-de-amor-frances/"
+    },
+    "221404": {
+        "posicao": 791,
+        "nome": "9 de Julio",
+        "artista": "Callejeros",
+        "url": "https://www.cifraclub.com/callejeros/9-de-julio/"
+    },
+    "704669": {
+        "posicao": 792,
+        "nome": "Abrazado a Ti",
+        "artista": "Kevin Kaarl",
+        "url": "https://www.cifraclub.com/kevin-kaarl/abrazado-a-ti/"
+    },
+    "7718": {
+        "posicao": 793,
+        "nome": "Angie",
+        "artista": "The Rolling Stones",
+        "url": "https://www.cifraclub.com/the-rolling-stones/angie/"
+    },
+    "242666": {
+        "posicao": 794,
+        "nome": "Va a Escampar",
+        "artista": "La Vela Puerca",
+        "url": "https://www.cifraclub.com/la-vela-puerca/va-escampar/"
+    },
+    "171982": {
+        "posicao": 795,
+        "nome": "Magia Blanca",
+        "artista": "Turf",
+        "url": "https://www.cifraclub.com/turf/magia-blanca/"
+    },
+    "3124490": {
+        "posicao": 796,
+        "nome": "Y Lloro",
+        "artista": "Junior H",
+        "url": "https://www.cifraclub.com/junior-h/y-lloro/"
+    },
+    "1568": {
+        "posicao": 797,
+        "nome": "Under The Bridge",
+        "artista": "Red Hot Chili Peppers",
+        "url": "https://www.cifraclub.com/red-hot-chili-peppers/under-the-bridge/"
+    },
+    "50832": {
+        "posicao": 798,
+        "nome": "Donde Manda Marinero",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/donde-manda-marinero/"
+    },
+    "11360": {
+        "posicao": 799,
+        "nome": "Paramar",
+        "artista": "Los Prisioneros",
+        "url": "https://www.cifraclub.com/los-prisioneros/paramar/"
+    },
+    "47950": {
+        "posicao": 800,
+        "nome": "Vienna",
+        "artista": "Billy Joel",
+        "url": "https://www.cifraclub.com/billy-joel/vienna/"
+    },
+    "426787": {
+        "posicao": 801,
+        "nome": "Océanos (Donde Mis Pies Pueden Fallar)",
+        "artista": "Hillsong UNITED",
+        "url": "https://www.cifraclub.com/hillsong-united/oceanos-donde-mis-pies-pueden-fallar/"
+    },
+    "376279": {
+        "posicao": 802,
+        "nome": "Deseable",
+        "artista": "Marcos Brunet",
+        "url": "https://www.cifraclub.com/marcos-brunet/deseable/"
+    },
+    "427529": {
+        "posicao": 803,
+        "nome": "En Totalidad a Ti",
+        "artista": "Vino Nuevo",
+        "url": "https://www.cifraclub.com/vino-nuevo/en-totalidad-a-ti/"
+    },
+    "14953": {
+        "posicao": 804,
+        "nome": "Hurt",
+        "artista": "Johnny Cash",
+        "url": "https://www.cifraclub.com/johnny-cash/hurt/"
+    },
+    "71044": {
+        "posicao": 805,
+        "nome": "Esta Saliendo El Sol",
+        "artista": "Intoxicados",
+        "url": "https://www.cifraclub.com/intoxicados/esta-saliendo-el-sol/"
+    },
+    "329383": {
+        "posicao": 806,
+        "nome": "Jingle Bells",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/jingle-bells/"
+    },
+    "213155": {
+        "posicao": 807,
+        "nome": "Can't Take My Eyes Off You",
+        "artista": "Frankie Valli",
+        "url": "https://www.cifraclub.com/frank-valli/cant-take-my-eyes-off-you/"
+    },
+    "303395": {
+        "posicao": 808,
+        "nome": "Navidad",
+        "artista": "José Luis Perales",
+        "url": "https://www.cifraclub.com/jose-luis-perales/navidad/"
+    },
+    "593018": {
+        "posicao": 809,
+        "nome": "A mi Manera",
+        "artista": "Vicente Fernández",
+        "url": "https://www.cifraclub.com/vicente-fernandez/a-mi-manera/"
+    },
+    "1045647": {
+        "posicao": 810,
+        "nome": "La Virgen Sueña Caminos",
+        "artista": "Coro Santa Bernardita",
+        "url": "https://www.cifraclub.com/coro-santa-bernardita/la-virgen-suena-caminos/"
+    },
+    "3280832": {
+        "posicao": 811,
+        "nome": "La Perla (part. Yahritza Y Su Esencia)",
+        "artista": "ROSALÍA",
+        "url": "https://www.cifraclub.com/rosalia/la-perla-part-yahritza-y-su-esencia/"
+    },
+    "636927": {
+        "posicao": 812,
+        "nome": "Cinema Verité",
+        "artista": "Serú Girán",
+        "url": "https://www.cifraclub.com/seru-giran/cinema-verite/"
+    },
+    "679960": {
+        "posicao": 813,
+        "nome": "Costumbres Argentinas",
+        "artista": "Abuelos de la Nada",
+        "url": "https://www.cifraclub.com/abuelos-de-la-nada/costumbres-argentinas/"
+    },
+    "46672": {
+        "posicao": 814,
+        "nome": "Angel de los perdedores",
+        "artista": "El Soldado",
+        "url": "https://www.cifraclub.com/el-soldado/angel-de-los-perdedores/"
+    },
+    "88123": {
+        "posicao": 815,
+        "nome": "Por La Boca Vive El Pez",
+        "artista": "Fito & Fitipaldis",
+        "url": "https://www.cifraclub.com/fito-fitipaldis/por-la-boca-vive-el-pez/"
+    },
+    "593177": {
+        "posicao": 816,
+        "nome": "Mujeres Divinas",
+        "artista": "Vicente Fernández",
+        "url": "https://www.cifraclub.com/vicente-fernandez/mujeres-divinas/"
+    },
+    "485747": {
+        "posicao": 817,
+        "nome": "Idilio",
+        "artista": "Willie Colón",
+        "url": "https://www.cifraclub.com/colon-willie/idilio/"
+    },
+    "45814": {
+        "posicao": 818,
+        "nome": "El Es El Rey",
+        "artista": "Danilo Montero",
+        "url": "https://www.cifraclub.com/danilo-montero/el-es-el-rey/"
+    },
+    "3266138": {
+        "posicao": 819,
+        "nome": "Radamel (part. Milo J)",
+        "artista": "Radamel",
+        "url": "https://www.cifraclub.com/radamel/radamel-part-milo-j/"
+    },
+    "483503": {
+        "posicao": 820,
+        "nome": "Te Quiero",
+        "artista": "Amen",
+        "url": "https://www.cifraclub.com/amen/te-quiero/"
+    },
+    "3376251": {
+        "posicao": 821,
+        "nome": "begged",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/begged/"
+    },
+    "623353": {
+        "posicao": 822,
+        "nome": "Hazme Entender",
+        "artista": "Ráfaga",
+        "url": "https://www.cifraclub.com/rafaga/hazme-entender/"
+    },
+    "713956": {
+        "posicao": 823,
+        "nome": "Traitor",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/traitor/"
+    },
+    "590510": {
+        "posicao": 824,
+        "nome": "El señor es mi rey",
+        "artista": "Inspiracion",
+        "url": "https://www.cifraclub.com/inspiracion/el-senor-es-mi-rey/"
+    },
+    "205686": {
+        "posicao": 825,
+        "nome": "Tanto La Quería",
+        "artista": "Andy & Lucas",
+        "url": "https://www.cifraclub.com/andy-e-lucas/tanto-la-queria/"
+    },
+    "594061": {
+        "posicao": 826,
+        "nome": "Niño Lindo",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/nino-lindo/"
+    },
+    "4643": {
+        "posicao": 827,
+        "nome": "We Wish You a Merry Christmas",
+        "artista": "Natal",
+        "url": "https://www.cifraclub.com/natal/we-wish-you-merry-christmas/"
+    },
+    "477539": {
+        "posicao": 828,
+        "nome": "Como Si Fueras a Morir Mañana",
+        "artista": "Leiva",
+        "url": "https://www.cifraclub.com/leiva/como-si-fueras-a-morir-maana/"
+    },
+    "142847": {
+        "posicao": 829,
+        "nome": "Como La Flor",
+        "artista": "Selena",
+        "url": "https://www.cifraclub.com/selena/como-la-flor/"
+    },
+    "616493": {
+        "posicao": 830,
+        "nome": "Que no quede huella",
+        "artista": "Bronco",
+        "url": "https://www.cifraclub.com/bronco/que-no-quede-huella/"
+    },
+    "3106380": {
+        "posicao": 831,
+        "nome": "Vampire",
+        "artista": "Olivia Rodrigo",
+        "url": "https://www.cifraclub.com/olivia-rodrigo/vampire/"
+    },
+    "70994": {
+        "posicao": 832,
+        "nome": "Miño",
+        "artista": "Los Bunkers",
+        "url": "https://www.cifraclub.com/los-bunkers/mio/"
+    },
+    "177558": {
+        "posicao": 833,
+        "nome": "No Me Doy Por Vencido",
+        "artista": "Luis Fonsi",
+        "url": "https://www.cifraclub.com/luis-fonsi/no-me-doy-por-vencido/"
+    },
+    "459721": {
+        "posicao": 834,
+        "nome": "En El Nombre de Jesús",
+        "artista": "Ingrid Rosario",
+        "url": "https://www.cifraclub.com/ingrid-rosario/en-el-nombre-de-jesus/"
+    },
+    "429818": {
+        "posicao": 835,
+        "nome": "Cristo",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/cristo/"
+    },
+    "41421": {
+        "posicao": 836,
+        "nome": "La Bestia Pop",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/la-bestia-pop/"
+    },
+    "471708": {
+        "posicao": 837,
+        "nome": "Cristina",
+        "artista": "Sebastian Yatra",
+        "url": "https://www.cifraclub.com/sebastian-yatra/cristina/"
+    },
+    "597859": {
+        "posicao": 838,
+        "nome": "Tu Calorro",
+        "artista": "Estopa",
+        "url": "https://www.cifraclub.com/estopa/tu-calorro/"
+    },
+    "3104395": {
+        "posicao": 839,
+        "nome": "La Salvación",
+        "artista": "Arde Bogotá",
+        "url": "https://www.cifraclub.com/arde-bogota/la-salvacion/"
+    },
+    "3100971": {
+        "posicao": 840,
+        "nome": "Rodeado (part. Tba Worship, Misael J y Carolina Ponciano)",
+        "artista": "Grupo Hope",
+        "url": "https://www.cifraclub.com/grupo-hope/rodeado-part-tba-worship-misael-j-y-carolina-ponciano/"
+    },
+    "18996": {
+        "posicao": 841,
+        "nome": "Shape Of My Heart",
+        "artista": "Sting",
+        "url": "https://www.cifraclub.com/sting/shape-of-my-heart/"
+    },
+    "479164": {
+        "posicao": 842,
+        "nome": "Quiero",
+        "artista": "Ed Maverick",
+        "url": "https://www.cifraclub.com/ed-maverick/quiero/"
+    },
+    "432835": {
+        "posicao": 843,
+        "nome": "Soledad Y El Mar",
+        "artista": "Natalia Lafourcade",
+        "url": "https://www.cifraclub.com/natalia-lafourcade/soledad-y-el-mar/"
+    },
+    "3448193": {
+        "posicao": 844,
+        "nome": "Corazón de Melón",
+        "artista": "Andrey Serrano",
+        "url": "https://www.cifraclub.com/andrey-serrano/corazon-de-melon/"
+    },
+    "159053": {
+        "posicao": 845,
+        "nome": "Lloviendo Estrellas",
+        "artista": "Cristian Castro",
+        "url": "https://www.cifraclub.com/castro-cristian/lloviendo-estrellas/"
+    },
+    "256038": {
+        "posicao": 846,
+        "nome": "Rolling In The Deep",
+        "artista": "Adele",
+        "url": "https://www.cifraclub.com/adele/rolling-in-the-deep/"
+    },
+    "1285": {
+        "posicao": 847,
+        "nome": "About a Girl",
+        "artista": "Nirvana",
+        "url": "https://www.cifraclub.com/nirvana/about-girl/"
+    },
+    "1177": {
+        "posicao": 848,
+        "nome": "Enter Sandman",
+        "artista": "Metallica",
+        "url": "https://www.cifraclub.com/metallica/enter-sandman/"
+    },
+    "12317": {
+        "posicao": 849,
+        "nome": "Seven Nation Army",
+        "artista": "The White Stripes",
+        "url": "https://www.cifraclub.com/the-white-stripes/seven-nation-army/"
+    },
+    "91239": {
+        "posicao": 850,
+        "nome": "Como Un Perro",
+        "artista": "Libido",
+        "url": "https://www.cifraclub.com/libido/como-un-perro/"
+    },
+    "469913": {
+        "posicao": 851,
+        "nome": "Al Que Es Digno",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/al-que-es-digno/"
+    },
+    "191332": {
+        "posicao": 852,
+        "nome": "Vivir Así Es Morir de Amor",
+        "artista": "Camilo Sesto",
+        "url": "https://www.cifraclub.com/sesto-camilo/vivir-asi-es-morir-de-amor/"
+    },
+    "664388": {
+        "posicao": 853,
+        "nome": "Nació Jesús",
+        "artista": "Christine D'Clario",
+        "url": "https://www.cifraclub.com/christine-dclario/nacio-jesus/"
+    },
+    "59898": {
+        "posicao": 854,
+        "nome": "Y Nos Dieron Las Diez",
+        "artista": "Joaquín Sabina",
+        "url": "https://www.cifraclub.com/joaquin-sabina/y-nos-dieron-las-diez/"
+    },
+    "93027": {
+        "posicao": 855,
+        "nome": "Desconfio",
+        "artista": "Pappo",
+        "url": "https://www.cifraclub.com/pappo/desconfio/"
+    },
+    "660896": {
+        "posicao": 856,
+        "nome": "Estrellita",
+        "artista": "Canciones Infantiles",
+        "url": "https://www.cifraclub.com/canciones-para-nios/estrellita/"
+    },
+    "61793": {
+        "posicao": 857,
+        "nome": "Clara",
+        "artista": "No Te Va Gustar",
+        "url": "https://www.cifraclub.com/no-te-va-gustar/clara/"
+    },
+    "63351": {
+        "posicao": 858,
+        "nome": "Enamórame",
+        "artista": "Abel Zavala",
+        "url": "https://www.cifraclub.com/abel-zavala/enamorame/"
+    },
+    "21163": {
+        "posicao": 859,
+        "nome": "Wake Me Up When September Ends",
+        "artista": "Green Day",
+        "url": "https://www.cifraclub.com/green-day/wake-me-up-when-september-ends/"
+    },
+    "4537": {
+        "posicao": 860,
+        "nome": "Please, Please, Please, Let Me Get What I Want",
+        "artista": "The Smiths",
+        "url": "https://www.cifraclub.com/the-smiths/please-please-please-let-me-get-what-want-4537/"
+    },
+    "471064": {
+        "posicao": 861,
+        "nome": "Al Estar Ante Tí",
+        "artista": "Alejandro Del Bosque",
+        "url": "https://www.cifraclub.com/alejandro-del-bosque/al-estar-ante-ti/"
+    },
+    "447699": {
+        "posicao": 862,
+        "nome": "A Danzar",
+        "artista": "Barak",
+        "url": "https://www.cifraclub.com/barak/a-danzar/"
+    },
+    "689042": {
+        "posicao": 863,
+        "nome": "Más Allá",
+        "artista": "Gloria Estefan",
+        "url": "https://www.cifraclub.com/gloria-estefan/mas-alla/"
+    },
+    "1190": {
+        "posicao": 864,
+        "nome": "Master Of Puppets",
+        "artista": "Metallica",
+        "url": "https://www.cifraclub.com/metallica/master-of-puppets/"
+    },
+    "427525": {
+        "posicao": 865,
+        "nome": "Aunque No Sea Conmmigo",
+        "artista": "Macha y El Bloque Depresivo",
+        "url": "https://www.cifraclub.com/bloque-depresivo/aunque-no-sea-conmmigo/"
+    },
+    "340821": {
+        "posicao": 866,
+        "nome": "Thinking Out Loud",
+        "artista": "Ed Sheeran",
+        "url": "https://www.cifraclub.com/ed-sheeran/thinking-out-loud/"
+    },
+    "111510": {
+        "posicao": 867,
+        "nome": "La Celula Que Explota By Caifanes",
+        "artista": "Caifanes",
+        "url": "https://www.cifraclub.com/caifanes/la-celula-que-explota-by-caifanes/"
+    },
+    "170565": {
+        "posicao": 868,
+        "nome": "El Espiritu De Dios Esta En Este Lugar",
+        "artista": "Alabanzas Llamada Final",
+        "url": "https://www.cifraclub.com/alabanzas-llamada-final/el-espiritu-de-dios-esta-en-este-lugar/"
+    },
+    "229382": {
+        "posicao": 869,
+        "nome": "Mientes",
+        "artista": "Camila",
+        "url": "https://www.cifraclub.com/camila/mientes/"
+    },
+    "433476": {
+        "posicao": 870,
+        "nome": "Hay Una Uncion Aqui",
+        "artista": "Danny Berrios",
+        "url": "https://www.cifraclub.com/danny-berrios/hay-una-uncion-aqui/"
+    },
+    "8703": {
+        "posicao": 871,
+        "nome": "Aerials",
+        "artista": "System Of A Down",
+        "url": "https://www.cifraclub.com/system-of-a-down/aerials/"
+    },
+    "274850": {
+        "posicao": 872,
+        "nome": "Mistletoe",
+        "artista": "Justin Bieber",
+        "url": "https://www.cifraclub.com/justin-bieber/mistletoe/"
+    },
+    "373598": {
+        "posicao": 873,
+        "nome": "All I Ask",
+        "artista": "Adele",
+        "url": "https://www.cifraclub.com/adele/all-i-ask/"
+    },
+    "375975": {
+        "posicao": 874,
+        "nome": "Himno de Victoria",
+        "artista": "Danny Berrios",
+        "url": "https://www.cifraclub.com/danny-berrios/himno-de-victoria/"
+    },
+    "310773": {
+        "posicao": 875,
+        "nome": "Mirenla",
+        "artista": "Ciro y los Persas",
+        "url": "https://www.cifraclub.com/ciro-los-persas/mirenla/"
+    },
+    "5412": {
+        "posicao": 876,
+        "nome": "High And Dry",
+        "artista": "Radiohead",
+        "url": "https://www.cifraclub.com/radiohead/high-and-dry/"
+    },
+    "730849": {
+        "posicao": 877,
+        "nome": "Júbilo (part. Maverick City Música)",
+        "artista": "Miel San Marcos",
+        "url": "https://www.cifraclub.com/miel-san-marcos/jubilo-part-maverick-city-musica/"
+    },
+    "78952": {
+        "posicao": 878,
+        "nome": "Aún Estás En Mis Sueños",
+        "artista": "Rata Blanca",
+        "url": "https://www.cifraclub.com/rata-blanca/aun-estas-en-mi-sueos/"
+    },
+    "622688": {
+        "posicao": 879,
+        "nome": "Ayer y hoy",
+        "artista": "Julio Jaramillo",
+        "url": "https://www.cifraclub.com/julio-jaramillo/ayer-y-hoy/"
+    },
+    "3265767": {
+        "posicao": 880,
+        "nome": "Llora Llora (part. AKRIILA)",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/llora-llora-part-akriila/"
+    },
+    "466722": {
+        "posicao": 881,
+        "nome": "Un Año",
+        "artista": "Sebastian Yatra",
+        "url": "https://www.cifraclub.com/sebastian-yatra/un-ao/"
+    },
+    "680291": {
+        "posicao": 882,
+        "nome": "Como Zaqueo",
+        "artista": "Alexis Peña",
+        "url": "https://www.cifraclub.com/alexis-pena/como-zaqueo/"
+    },
+    "201714": {
+        "posicao": 883,
+        "nome": "Negra Murguera",
+        "artista": "Bersuit Vergarabat",
+        "url": "https://www.cifraclub.com/bersuit-vergarabat/negra-murguera/"
+    },
+    "328007": {
+        "posicao": 884,
+        "nome": "Another love",
+        "artista": "Tom Odell",
+        "url": "https://www.cifraclub.com/tom-odell/another-love/"
+    },
+    "477067": {
+        "posicao": 885,
+        "nome": "Alguien Como Tú",
+        "artista": "Jósean Log",
+        "url": "https://www.cifraclub.com/josean-log/alguien-como-tu/"
+    },
+    "3111635": {
+        "posicao": 886,
+        "nome": "Si No Estás",
+        "artista": "iñigo quintero",
+        "url": "https://www.cifraclub.com/inigo-quintero/si-no-estas/"
+    },
+    "664075": {
+        "posicao": 887,
+        "nome": "Déjame decirte algo",
+        "artista": "Chico Trujillo",
+        "url": "https://www.cifraclub.com/chico-trujillo/dejame-decirte-algo/"
+    },
+    "506956": {
+        "posicao": 888,
+        "nome": "La Distancia",
+        "artista": "Manuel Medrano",
+        "url": "https://www.cifraclub.com/manuel-medrano/la-distancia/"
+    },
+    "511029": {
+        "posicao": 889,
+        "nome": "En El Monte Calvario",
+        "artista": "Tercer Cielo",
+        "url": "https://www.cifraclub.com/tercer-cielo/en-el-monte-calvario/"
+    },
+    "1577": {
+        "posicao": 890,
+        "nome": "Otherside",
+        "artista": "Red Hot Chili Peppers",
+        "url": "https://www.cifraclub.com/red-hot-chili-peppers/otherside/"
+    },
+    "212070": {
+        "posicao": 891,
+        "nome": "Que Seria De Mi",
+        "artista": "Jesús Adrián Romero",
+        "url": "https://www.cifraclub.com/jesus-adrian-romero/que-seria-de-mi/"
+    },
+    "260487": {
+        "posicao": 892,
+        "nome": "El Proximo Viernes",
+        "artista": "Espinoza Paz",
+        "url": "https://www.cifraclub.com/espinoza-paz/el-proximo-viernes/"
+    },
+    "3234554": {
+        "posicao": 893,
+        "nome": "Milagro Del Tiempo",
+        "artista": "Duo Orellana Lucca",
+        "url": "https://www.cifraclub.com/duo-orellana-lucca/milagro-del-tiempo/"
+    },
+    "620359": {
+        "posicao": 894,
+        "nome": "Mujer, niña y amiga",
+        "artista": "Jorge Rojas",
+        "url": "https://www.cifraclub.com/jorge-rojas/mujer-nina-y-amiga/"
+    },
+    "51185": {
+        "posicao": 895,
+        "nome": "Te Recuerdo Amanda",
+        "artista": "Victor Jara",
+        "url": "https://www.cifraclub.com/victor-jara/te-recuerdo-amanda/"
+    },
+    "603652": {
+        "posicao": 896,
+        "nome": "No Me Arrepiento de Este Amor",
+        "artista": "Gilda",
+        "url": "https://www.cifraclub.com/gilda/no-me-arrepiento-de-este-amor/"
+    },
+    "143792": {
+        "posicao": 897,
+        "nome": "Quien Fuera",
+        "artista": "Silvio Rodriguez",
+        "url": "https://www.cifraclub.com/silvio-rodriguez/quien-fuera/"
+    },
+    "378448": {
+        "posicao": 898,
+        "nome": "Quien Fuera",
+        "artista": "Los Bunkers",
+        "url": "https://www.cifraclub.com/los-bunkers/quien-fuera/"
+    },
+    "404934": {
+        "posicao": 899,
+        "nome": "El Rey",
+        "artista": "Vicente Fernández",
+        "url": "https://www.cifraclub.com/vicente-fernandez/el-rey/"
+    },
+    "594028": {
+        "posicao": 900,
+        "nome": "Gozos al niño",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/gozos-al-nino/"
+    },
+    "615642": {
+        "posicao": 901,
+        "nome": "Glorioso",
+        "artista": "BJ Putnam",
+        "url": "https://www.cifraclub.com/bj-putnam/glorioso/"
+    },
+    "3116246": {
+        "posicao": 902,
+        "nome": "fantasmas",
+        "artista": "HUMBE",
+        "url": "https://www.cifraclub.com/humbe/fantasmas/"
+    },
+    "13089": {
+        "posicao": 903,
+        "nome": "La Barca",
+        "artista": "Luis Miguel",
+        "url": "https://www.cifraclub.com/luis-miguel/la-barca/"
+    },
+    "633122": {
+        "posicao": 904,
+        "nome": "Perfume De Carnaval",
+        "artista": "Peteco Carabajal",
+        "url": "https://www.cifraclub.com/peteco-carabajal/perfume-de-carnaval/"
+    },
+    "3439693": {
+        "posicao": 905,
+        "nome": "Noches Frías",
+        "artista": "Jasiel Nuñez",
+        "url": "https://www.cifraclub.com/jasiel-nunez/noches-frias/"
+    },
+    "14848": {
+        "posicao": 906,
+        "nome": "Bachata Rosa",
+        "artista": "Juan Luis Guerra 4.40",
+        "url": "https://www.cifraclub.com/juan-luis-guerra/te-regalo-una-rosa/"
+    },
+    "584979": {
+        "posicao": 907,
+        "nome": "El Amor Después Del Amor",
+        "artista": "Fito Páez",
+        "url": "https://www.cifraclub.com/fito-paez/el-amor-despues-del-amor/"
+    },
+    "594032": {
+        "posicao": 908,
+        "nome": "Gloria Cantan",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/gloria-cantan/"
+    },
+    "3281889": {
+        "posicao": 909,
+        "nome": "So Easy (To Fall In Love)",
+        "artista": "Olivia Dean",
+        "url": "https://www.cifraclub.com/olivia-dean/so-easy-to-fall-in-love/"
+    },
+    "685126": {
+        "posicao": 910,
+        "nome": "La sin corazón",
+        "artista": "Chaqueño Palavecino",
+        "url": "https://www.cifraclub.com/chaqueno-palavecino/la-sin-corazon/"
+    },
+    "615227": {
+        "posicao": 911,
+        "nome": "La Soledad",
+        "artista": "Bersuit Vergarabat",
+        "url": "https://www.cifraclub.com/bersuit-vergarabat/la-soledad/"
+    },
+    "3130723": {
+        "posicao": 912,
+        "nome": "Si Antes Te Hubiera Conocido",
+        "artista": "KAROL G",
+        "url": "https://www.cifraclub.com/karol-g/si-antes-te-hubiera-conocido/"
+    },
+    "3229829": {
+        "posicao": 913,
+        "nome": "Declaro a Cristo",
+        "artista": "Factor de Cambio",
+        "url": "https://www.cifraclub.com/factor-de-cambio/declaro-a-cristo/"
+    },
+    "57972": {
+        "posicao": 914,
+        "nome": "Hoy",
+        "artista": "Gloria Estefan",
+        "url": "https://www.cifraclub.com/gloria-estefan/hoy/"
+    },
+    "84147": {
+        "posicao": 915,
+        "nome": "Espacio Sideral",
+        "artista": "Jesse & Joy",
+        "url": "https://www.cifraclub.com/jesse-joy/espacio-sideral/"
+    },
+    "417608": {
+        "posicao": 916,
+        "nome": "Irresponsables",
+        "artista": "Babasónicos",
+        "url": "https://www.cifraclub.com/babasonicos/irresponsables/"
+    },
+    "33346": {
+        "posicao": 917,
+        "nome": "Mi Enfermedad",
+        "artista": "Andrés Calamaro",
+        "url": "https://www.cifraclub.com/andres-calamaro/mi-enfermedad/"
+    },
+    "265526": {
+        "posicao": 918,
+        "nome": "Estrella Blanca",
+        "artista": "Fondo Flamenco",
+        "url": "https://www.cifraclub.com/fondo-flamenco/estrella-blanca/"
+    },
+    "67313": {
+        "posicao": 919,
+        "nome": "Rockin' Around The Christmas Tree",
+        "artista": "Brenda Lee",
+        "url": "https://www.cifraclub.com/brenda-lee/rockin-around-the-christmas-tree-67313/"
+    },
+    "45516": {
+        "posicao": 920,
+        "nome": "Hacelo Por Mi",
+        "artista": "Attaque 77",
+        "url": "https://www.cifraclub.com/attaque-77/hacelo-por-mi/"
+    },
+    "3268448": {
+        "posicao": 921,
+        "nome": "Ama De Mi Sol",
+        "artista": "Milo j",
+        "url": "https://www.cifraclub.com/milo-j/ama-de-mi-sol/"
+    },
+    "452897": {
+        "posicao": 922,
+        "nome": "No Hay Otro Nombre",
+        "artista": "Hillsong Worship",
+        "url": "https://www.cifraclub.com/hillsong-worship/no-hay-otro-nombre/"
+    },
+    "298850": {
+        "posicao": 923,
+        "nome": "Just Give Me a Reason",
+        "artista": "P!nk",
+        "url": "https://www.cifraclub.com/pink/just-give-me-a-reason/"
+    },
+    "499361": {
+        "posicao": 924,
+        "nome": "Selfless",
+        "artista": "The Strokes",
+        "url": "https://www.cifraclub.com/the-strokes/selfless/"
+    },
+    "631712": {
+        "posicao": 925,
+        "nome": "Cielito Lindo",
+        "artista": "Pedro Infante",
+        "url": "https://www.cifraclub.com/pedro-infante/cielito-lindo/"
+    },
+    "366769": {
+        "posicao": 926,
+        "nome": "On My Own",
+        "artista": "Ross Lynch",
+        "url": "https://www.cifraclub.com/ross-lynch/on-my-own/"
+    },
+    "35712": {
+        "posicao": 927,
+        "nome": "Historia De Taxi",
+        "artista": "Ricardo Arjona",
+        "url": "https://www.cifraclub.com/arjona-ricardo/historia-de-taxi/"
+    },
+    "387704": {
+        "posicao": 928,
+        "nome": "Bastará",
+        "artista": "Los Cafres",
+        "url": "https://www.cifraclub.com/los-cafres/bastara/"
+    },
+    "646631": {
+        "posicao": 929,
+        "nome": "Chance",
+        "artista": "Attaque 77",
+        "url": "https://www.cifraclub.com/attaque-77/chance/"
+    },
+    "3321645": {
+        "posicao": 930,
+        "nome": "Lo Que Necesito",
+        "artista": "Enoc Parra",
+        "url": "https://www.cifraclub.com/enoc-parra/lo-que-necesito/"
+    },
+    "60246": {
+        "posicao": 931,
+        "nome": "Volver",
+        "artista": "Carlos Gardel",
+        "url": "https://www.cifraclub.com/carlos-gardel/volver/"
+    },
+    "93006": {
+        "posicao": 932,
+        "nome": "Los Malaventurados No Lloran",
+        "artista": "Panda",
+        "url": "https://www.cifraclub.com/panda/los-malaventurados-no-lloran/"
+    },
+    "729949": {
+        "posicao": 933,
+        "nome": "Babydoll",
+        "artista": "Dominic Fike",
+        "url": "https://www.cifraclub.com/dominic-fike/babydoll/"
+    },
+    "179483": {
+        "posicao": 934,
+        "nome": "Sí Tu No Estás Aqui",
+        "artista": "Rosana",
+        "url": "https://www.cifraclub.com/rosana/si-tu-no-estas-aqui/"
+    },
+    "726491": {
+        "posicao": 935,
+        "nome": "Dos Oruguitas",
+        "artista": "Sebastian Yatra",
+        "url": "https://www.cifraclub.com/sebastian-yatra/dos-oruguitas/"
+    },
+    "737061": {
+        "posicao": 936,
+        "nome": "Ojos Marrones",
+        "artista": "Lasso",
+        "url": "https://www.cifraclub.com/lasso/ojos-marrones/"
+    },
+    "45344": {
+        "posicao": 937,
+        "nome": "Pajaros de Barro",
+        "artista": "Manolo Garcia",
+        "url": "https://www.cifraclub.com/manolo-garcia/pajaros-de-barro/"
+    },
+    "51099": {
+        "posicao": 938,
+        "nome": "Para Tu Amor",
+        "artista": "Juanes",
+        "url": "https://www.cifraclub.com/juanes/para-tu-amor/"
+    },
+    "443443": {
+        "posicao": 939,
+        "nome": "Silencio",
+        "artista": "Los Tipitos",
+        "url": "https://www.cifraclub.com/los-tipitos/silncio/"
+    },
+    "3130119": {
+        "posicao": 940,
+        "nome": "Sueños",
+        "artista": "Un Corazón",
+        "url": "https://www.cifraclub.com/un-corazon/suenos/"
+    },
+    "451130": {
+        "posicao": 941,
+        "nome": "Consejo de Amor (part. Morat)",
+        "artista": "TINI",
+        "url": "https://www.cifraclub.com/martina-stoessel/consejo-de-amor/"
+    },
+    "449074": {
+        "posicao": 942,
+        "nome": "La Promesa",
+        "artista": "Melendi",
+        "url": "https://www.cifraclub.com/melendi/la-promesa/"
+    },
+    "648768": {
+        "posicao": 943,
+        "nome": "Entra a mi hogar",
+        "artista": "Los Manseros Santiagueños",
+        "url": "https://www.cifraclub.com/los-manseros-santiagueos/entra-a-mi-hogar/"
+    },
+    "650249": {
+        "posicao": 944,
+        "nome": "Quiero llenar tu trono de alabanzas",
+        "artista": "Marcos Witt",
+        "url": "https://www.cifraclub.com/marcos-witt/quiero-llenar-tu-trono-de-alabanzas/"
+    },
+    "3143428": {
+        "posicao": 945,
+        "nome": "Diez Días Después",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/diez-dias-despues/"
+    },
+    "439136": {
+        "posicao": 946,
+        "nome": "Cantare Al Señor Por Siempre",
+        "artista": "Juan Carlos Alvarado",
+        "url": "https://www.cifraclub.com/juan-carlos-alvarado/cantare-al-seor-por-siempre/"
+    },
+    "111511": {
+        "posicao": 947,
+        "nome": "Viento",
+        "artista": "Caifanes",
+        "url": "https://www.cifraclub.com/caifanes/viento/"
+    },
+    "3125668": {
+        "posicao": 948,
+        "nome": "El Hombre Pájaro",
+        "artista": "Robe",
+        "url": "https://www.cifraclub.com/robe-iniesta/el-hombre-pajaro/"
+    },
+    "681088": {
+        "posicao": 949,
+        "nome": "Hablemos",
+        "artista": "Ariel Camacho",
+        "url": "https://www.cifraclub.com/ariel-camacho/hablemos/"
+    },
+    "3379269": {
+        "posicao": 950,
+        "nome": "Vale La Pena",
+        "artista": "Enoc Parra",
+        "url": "https://www.cifraclub.com/enoc-parra/vale-la-pena/"
+    },
+    "10492": {
+        "posicao": 951,
+        "nome": "Eres Mi Religión",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/eres-mi-religion/"
+    },
+    "78055": {
+        "posicao": 952,
+        "nome": "Como Yo Nadie Te Ha Amado",
+        "artista": "Bon Jovi",
+        "url": "https://www.cifraclub.com/bon-jovi/como-yo-nadie-te-amado/"
+    },
+    "661411": {
+        "posicao": 953,
+        "nome": "La pucha con el hombre",
+        "artista": "Los Carabajal",
+        "url": "https://www.cifraclub.com/los-carabajal/la-pucha-con-el-hombre/"
+    },
+    "3296820": {
+        "posicao": 954,
+        "nome": "Asuntos Pendientes",
+        "artista": "AIRBAG",
+        "url": "https://www.cifraclub.com/airbag/asuntos-pendientes/"
+    },
+    "411316": {
+        "posicao": 955,
+        "nome": "Amor Con Hielo",
+        "artista": "Morat",
+        "url": "https://www.cifraclub.com/morat/amor-con-hielo/"
+    },
+    "125436": {
+        "posicao": 956,
+        "nome": "El Lado Oscuro",
+        "artista": "Jarabe de Palo",
+        "url": "https://www.cifraclub.com/jarabe-de-palo/el-lado-oscuro/"
+    },
+    "3167927": {
+        "posicao": 957,
+        "nome": "Penurias",
+        "artista": "Los Vaguens",
+        "url": "https://www.cifraclub.com/los-vaguens/penurias/"
+    },
+    "268314": {
+        "posicao": 958,
+        "nome": "Durazno Sangrando",
+        "artista": "Luis Alberto Spinetta",
+        "url": "https://www.cifraclub.com/luis-alberto-spinetta/durazno-sangrando/"
+    },
+    "445208": {
+        "posicao": 959,
+        "nome": "El Gran Tirano",
+        "artista": "Macha y El Bloque Depresivo",
+        "url": "https://www.cifraclub.com/bloque-depresivo/el-gran-tirano/"
+    },
+    "3144176": {
+        "posicao": 960,
+        "nome": "Santo Por Siempre",
+        "artista": "ECCOS",
+        "url": "https://www.cifraclub.com/eccos/santo-por-siempre/"
+    },
+    "272617": {
+        "posicao": 961,
+        "nome": "Un Violinista En Tu Tejado",
+        "artista": "Melendi",
+        "url": "https://www.cifraclub.com/melendi/un-violinista-en-tu-tejado/"
+    },
+    "624303": {
+        "posicao": 962,
+        "nome": "La virgen gitana",
+        "artista": "Raya Real",
+        "url": "https://www.cifraclub.com/raya-real/la-virgen-gitana/"
+    },
+    "618878": {
+        "posicao": 963,
+        "nome": "Luces de colores",
+        "artista": "Jesús Adrián Romero",
+        "url": "https://www.cifraclub.com/jesus-adrian-romero/luces-de-colores/"
+    },
+    "631060": {
+        "posicao": 964,
+        "nome": "El pibe de los astilleros",
+        "artista": "Patricio Rey y Sus Redonditos de Ricota",
+        "url": "https://www.cifraclub.com/los-redonditos-de-ricota/el-pibe-de-los-astilleros/"
+    },
+    "422921": {
+        "posicao": 965,
+        "nome": "Igual Que Ayer",
+        "artista": "Los Enanitos Verdes",
+        "url": "https://www.cifraclub.com/enanitos-verdes/igual-que-ayer/"
+    },
+    "476246": {
+        "posicao": 966,
+        "nome": "Té Para Tres",
+        "artista": "Gustavo Cerati",
+        "url": "https://www.cifraclub.com/gustavo-cerati/te-para-tres/"
+    },
+    "174368": {
+        "posicao": 967,
+        "nome": "Siguiendo La Luna",
+        "artista": "Los Fabulosos Cadillacs",
+        "url": "https://www.cifraclub.com/los-fabulosos-cadillacs/siguiendo-la-luna/"
+    },
+    "244806": {
+        "posicao": 968,
+        "nome": "Afortunada",
+        "artista": "Francisca Valenzuela",
+        "url": "https://www.cifraclub.com/francisca-valenzuela/afortunada/"
+    },
+    "376278": {
+        "posicao": 969,
+        "nome": "Como Mirarte",
+        "artista": "Sebastian Yatra",
+        "url": "https://www.cifraclub.com/sebastian-yatra/como-mirarte/"
+    },
+    "363476": {
+        "posicao": 970,
+        "nome": "Prometiste",
+        "artista": "Pepe Aguilar",
+        "url": "https://www.cifraclub.com/pepe-aguilar/prometiste-unplugged/"
+    },
+    "3128983": {
+        "posicao": 971,
+        "nome": "Tú Proveerás (part. Christine D'Clario)",
+        "artista": "Majo y Dan",
+        "url": "https://www.cifraclub.com/majo-y-dan/tu-proveeras-part-christine-d-clario/"
+    },
+    "593997": {
+        "posicao": 972,
+        "nome": "El niño carpintero",
+        "artista": "Villancicos",
+        "url": "https://www.cifraclub.com/villancicos/el-nino-carpintero/"
+    },
+    "3128928": {
+        "posicao": 973,
+        "nome": "Estoy Convencido",
+        "artista": "Averly Morillo",
+        "url": "https://www.cifraclub.com/averly-morillo/estoy-convencido/"
+    },
+    "83092": {
+        "posicao": 974,
+        "nome": "Mi Caramelo",
+        "artista": "Bersuit Vergarabat",
+        "url": "https://www.cifraclub.com/bersuit-vergarabat/mi-caramelo/"
+    },
+    "45058": {
+        "posicao": 975,
+        "nome": "Manda Una Señal",
+        "artista": "Maná",
+        "url": "https://www.cifraclub.com/mana/manda-una-seal/"
+    },
+    "191748": {
+        "posicao": 976,
+        "nome": "Carolina",
+        "artista": "M-Clan",
+        "url": "https://www.cifraclub.com/m-clan/carolina/"
+    },
+    "474805": {
+        "posicao": 977,
+        "nome": "Cariñito",
+        "artista": "Los Hijos del Sol",
+        "url": "https://www.cifraclub.com/los-hijos-del-sol/cariito/"
+    },
+    "615256": {
+        "posicao": 978,
+        "nome": "Toco y me voy",
+        "artista": "Bersuit Vergarabat",
+        "url": "https://www.cifraclub.com/bersuit-vergarabat/toco-y-me-voy/"
+    },
+    "3121868": {
+        "posicao": 979,
+        "nome": "End Of Beginning",
+        "artista": "Djo",
+        "url": "https://www.cifraclub.com/djo/end-of-beginning/"
+    },
+    "17949": {
+        "posicao": 980,
+        "nome": "Don't Stop Me Now",
+        "artista": "Queen",
+        "url": "https://www.cifraclub.com/queen/dont-stop-me-now/"
+    },
+    "729929": {
+        "posicao": 981,
+        "nome": "Until I Found You",
+        "artista": "Stephen Sanchez",
+        "url": "https://www.cifraclub.com/stephen-sanchez/until-i-found-you/"
+    },
+    "3114452": {
+        "posicao": 982,
+        "nome": "Lagrimas Negras",
+        "artista": "Buena Vista Social Club",
+        "url": "https://www.cifraclub.com/buena-vista-social-club/lagrimas-negras/"
+    },
+    "3211136": {
+        "posicao": 983,
+        "nome": "Como Un Pájaro (Las Luces)",
+        "artista": "Silvana Estrada",
+        "url": "https://www.cifraclub.com/silvana-estrada/como-un-pajaro-las-luces/"
+    },
+    "456671": {
+        "posicao": 984,
+        "nome": "Salmo 23 (part. Marco Barrientos)",
+        "artista": "Un Corazón",
+        "url": "https://www.cifraclub.com/un-corazon/salmo-23-part-marco-barrientos/"
+    },
+    "496910": {
+        "posicao": 985,
+        "nome": "Tú Y Solo Tú",
+        "artista": "UPPERROOM",
+        "url": "https://www.cifraclub.com/upper-room-music/tu-y-solo-tu/"
+    },
+    "480823": {
+        "posicao": 986,
+        "nome": "Those Eyes",
+        "artista": "New West",
+        "url": "https://www.cifraclub.com/new-west/those-eyes/"
+    },
+    "594258": {
+        "posicao": 987,
+        "nome": "Bye Bye",
+        "artista": "Vilma Palma e Vampiros",
+        "url": "https://www.cifraclub.com/vilma-palma-e-vampiros/bye-bye/"
+    },
+    "5114": {
+        "posicao": 988,
+        "nome": "Crazy Little Thing Called Love",
+        "artista": "Queen",
+        "url": "https://www.cifraclub.com/queen/crazy-little-thing-called-love/"
+    },
+    "456149": {
+        "posicao": 989,
+        "nome": "Hoy Tengo Ganas de Ti (feat. Christina Aguilera)",
+        "artista": "Alejandro Fernández",
+        "url": "https://www.cifraclub.com/alejandro-fernandez/hoy-tengo-ganas-de-ti-feat-christina-aguilera/"
+    },
+    "506759": {
+        "posicao": 990,
+        "nome": "Una Calle Nos Separa",
+        "artista": "Nestor En Bloque (N-blq)",
+        "url": "https://www.cifraclub.com/nestor-en-bloque/una-calle-nos-separa/"
+    },
+    "620812": {
+        "posicao": 991,
+        "nome": "Preso",
+        "artista": "José José",
+        "url": "https://www.cifraclub.com/jose-jose/preso/"
+    },
+    "725412": {
+        "posicao": 992,
+        "nome": "Pablo Y Silas",
+        "artista": "Oasis Ministry",
+        "url": "https://www.cifraclub.com/oasis-ministry/pablo-y-silas/"
+    },
+    "504484": {
+        "posicao": 993,
+        "nome": "Y Volveré",
+        "artista": "Los Angeles Negros",
+        "url": "https://www.cifraclub.com/los-angeles-negros/y-volvere/"
+    },
+    "667280": {
+        "posicao": 994,
+        "nome": "A donde iré",
+        "artista": "Neway Music",
+        "url": "https://www.cifraclub.com/neway/a-donde-ire/"
+    },
+    "471904": {
+        "posicao": 995,
+        "nome": "Porque Te Vas",
+        "artista": "Jeanette",
+        "url": "https://www.cifraclub.com/jeanette/porque-te-vas/"
+    },
+    "615479": {
+        "posicao": 996,
+        "nome": "Sobre alas de paloma",
+        "artista": "Billy Bunster",
+        "url": "https://www.cifraclub.com/billy-bunster/sobre-alas-de-paloma/"
+    },
+    "664099": {
+        "posicao": 997,
+        "nome": "Y si no fuera",
+        "artista": "Chico Trujillo",
+        "url": "https://www.cifraclub.com/chico-trujillo/y-si-no-fuera/"
+    },
+    "322728": {
+        "posicao": 998,
+        "nome": "I Wanna Be Yours",
+        "artista": "Arctic Monkeys",
+        "url": "https://www.cifraclub.com/arctic-monkeys/i-wanna-be-yours/"
+    },
+    "626574": {
+        "posicao": 999,
+        "nome": "Cariñito",
+        "artista": "Rodolfo Aicardi",
+        "url": "https://www.cifraclub.com/rodolfo-aicardi/carinito/"
+    },
+    "43956": {
+        "posicao": 1000,
+        "nome": "Que Ves",
+        "artista": "Divididos",
+        "url": "https://www.cifraclub.com/divididos/que-ves/"
+    }
+}
